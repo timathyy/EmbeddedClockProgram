@@ -1,0 +1,2160 @@
+Component: ARM Compiler 5.06 update 6 (build 750) Tool: armlink [4d35ed]
+
+==============================================================================
+
+Section Cross References
+
+    main.o(i.Beep_AlarmStart) refers to main.o(i.Beep_On) for Beep_On
+    main.o(i.Beep_AlarmStart) refers to main.o(.data) for beep_active
+    main.o(i.Beep_AlarmStop) refers to main.o(i.Beep_Stop) for Beep_Stop
+    main.o(i.Beep_Init) refers to sysctl.o(i.SysCtlPeripheralEnable) for SysCtlPeripheralEnable
+    main.o(i.Beep_Init) refers to sysctl.o(i.SysCtlPeripheralReady) for SysCtlPeripheralReady
+    main.o(i.Beep_Init) refers to gpio.o(i.GPIOPinTypeGPIOOutput) for GPIOPinTypeGPIOOutput
+    main.o(i.Beep_Init) refers to main.o(i.Beep_Off) for Beep_Off
+    main.o(i.Beep_Init) refers to main.o(.data) for beep_active
+    main.o(i.Beep_IsActive) refers to main.o(.data) for beep_active
+    main.o(i.Beep_Off) refers to gpio.o(i.GPIOPinWrite) for GPIOPinWrite
+    main.o(i.Beep_Off) refers to main.o(.data) for beep_output
+    main.o(i.Beep_On) refers to gpio.o(i.GPIOPinWrite) for GPIOPinWrite
+    main.o(i.Beep_On) refers to main.o(.data) for beep_output
+    main.o(i.Beep_Start) refers to main.o(i.Beep_On) for Beep_On
+    main.o(i.Beep_Start) refers to main.o(.data) for beep_active
+    main.o(i.Beep_Stop) refers to main.o(i.Beep_Off) for Beep_Off
+    main.o(i.Beep_Stop) refers to main.o(.data) for beep_active
+    main.o(i.Beep_Task) refers to main.o(i.Tick_TimedOut) for Tick_TimedOut
+    main.o(i.Beep_Task) refers to main.o(i.Beep_Stop) for Beep_Stop
+    main.o(i.Beep_Task) refers to main.o(i.Beep_On) for Beep_On
+    main.o(i.Beep_Task) refers to main.o(i.Beep_Off) for Beep_Off
+    main.o(i.Beep_Task) refers to main.o(.data) for beep_active
+    main.o(i.Boot_Init) refers to main.o(i.Boot_Reset) for Boot_Reset
+    main.o(i.Boot_IsDone) refers to main.o(.data) for boot_done
+    main.o(i.Boot_Reset) refers to main.o(.data) for boot_stage
+    main.o(i.Boot_Run) refers to main.o(i.Display_SetStr) for Display_SetStr
+    main.o(i.Boot_Run) refers to main.o(i.LED_SetDirect) for LED_SetDirect
+    main.o(i.Boot_Run) refers to main.o(i.Tick_TimedOut) for Tick_TimedOut
+    main.o(i.Boot_Run) refers to main.o(.data) for boot_done
+    main.o(i.Clock_AlarmStop) refers to main.o(i.LED_SetAlarm) for LED_SetAlarm
+    main.o(i.Clock_AlarmStop) refers to main.o(.data) for g_alarm
+    main.o(i.Clock_CheckDate) refers to main.o(i.Clock_GetMonthDays) for Clock_GetMonthDays
+    main.o(i.Clock_Display) refers to main.o(i.Clock_FormatTime) for Clock_FormatTime
+    main.o(i.Clock_Display) refers to main.o(i.Display_SetStr) for Display_SetStr
+    main.o(i.Clock_DisplayToggle) refers to main.o(i.Clock_Display) for Clock_Display
+    main.o(i.Clock_DisplayToggle) refers to main.o(.data) for display_mode
+    main.o(i.Clock_FormatTime) refers to main.o(.data) for display_mode
+    main.o(i.Clock_GetMonthDays) refers to main.o(i.Clock_IsLeapYear) for Clock_IsLeapYear
+    main.o(i.Clock_GetMonthDays) refers to main.o(.constdata) for month_days
+    main.o(i.Clock_Init) refers to main.o(i.LED_SetAlarm) for LED_SetAlarm
+    main.o(i.Clock_Init) refers to main.o(.data) for g_date
+    main.o(i.Clock_SetAlarm) refers to main.o(i.Clock_CheckTime) for Clock_CheckTime
+    main.o(i.Clock_SetAlarm) refers to main.o(i.LED_SetAlarm) for LED_SetAlarm
+    main.o(i.Clock_SetAlarm) refers to main.o(.data) for g_alarm
+    main.o(i.Clock_SetDate) refers to main.o(i.Clock_CheckDate) for Clock_CheckDate
+    main.o(i.Clock_SetDate) refers to main.o(.data) for g_date
+    main.o(i.Clock_SetTime) refers to main.o(i.Clock_CheckTime) for Clock_CheckTime
+    main.o(i.Clock_SetTime) refers to main.o(.data) for g_time
+    main.o(i.Clock_Task) refers to main.o(i.Tick_TimedOut) for Tick_TimedOut
+    main.o(i.Clock_Task) refers to main.o(i.Clock_Tick1s) for Clock_Tick1s
+    main.o(i.Clock_Task) refers to main.o(i.Clock_AlarmStop) for Clock_AlarmStop
+    main.o(i.Clock_Task) refers to main.o(.data) for clock_last_tick
+    main.o(i.Clock_Tick1s) refers to main.o(i.Clock_GetMonthDays) for Clock_GetMonthDays
+    main.o(i.Clock_Tick1s) refers to main.o(i.Protocol_IsNightMode) for Protocol_IsNightMode
+    main.o(i.Clock_Tick1s) refers to main.o(i.Weather_HasData) for Weather_HasData
+    main.o(i.Clock_Tick1s) refers to main.o(i.Weather_GetCode) for Weather_GetCode
+    main.o(i.Clock_Tick1s) refers to main.o(i.LED_SetAlarm) for LED_SetAlarm
+    main.o(i.Clock_Tick1s) refers to main.o(.data) for g_time
+    main.o(i.Convert_Name2Num) refers to main.o(i.Utils_StrCaseEq) for Utils_StrCaseEq
+    main.o(i.Display_GetDpBitmap) refers to main.o(i.Boot_IsDone) for Boot_IsDone
+    main.o(i.Display_GetDpBitmap) refers to main.o(i.Protocol_IsNightMode) for Protocol_IsNightMode
+    main.o(i.Display_GetDpBitmap) refers to main.o(.data) for disp_dp
+    main.o(i.Display_GetStr) refers to main.o(i.Boot_IsDone) for Boot_IsDone
+    main.o(i.Display_GetStr) refers to main.o(i.Protocol_IsNightMode) for Protocol_IsNightMode
+    main.o(i.Display_GetStr) refers to main.o(.bss) for disp_text
+    main.o(i.Display_GetStr) refers to main.o(.data) for disp_blink_mask
+    main.o(i.Display_Init) refers to main.o(i.S800_I2C0_Init) for S800_I2C0_Init
+    main.o(i.Display_Init) refers to main.o(.data) for disp_on
+    main.o(i.Display_Refresh) refers to main.o(i.Boot_IsDone) for Boot_IsDone
+    main.o(i.Display_Refresh) refers to main.o(i.Protocol_IsNightMode) for Protocol_IsNightMode
+    main.o(i.Display_Refresh) refers to main.o(i.I2C0_WriteByte) for I2C0_WriteByte
+    main.o(i.Display_Refresh) refers to main.o(.data) for display_pos
+    main.o(i.Display_Refresh) refers to main.o(.constdata) for display_pos_table
+    main.o(i.Display_SetFormat) refers to main.o(i.Scroll_IsActive) for Scroll_IsActive
+    main.o(i.Display_SetFormat) refers to main.o(i.Scroll_UpdateWindow) for Scroll_UpdateWindow
+    main.o(i.Display_SetFormat) refers to main.o(i.Clock_Display) for Clock_Display
+    main.o(i.Display_SetFormat) refers to main.o(.data) for g_format
+    main.o(i.Display_SetOn) refers to main.o(i.Display_GetDpBitmap) for Display_GetDpBitmap
+    main.o(i.Display_SetOn) refers to main.o(i.Display_GetStr) for Display_GetStr
+    main.o(i.Display_SetOn) refers to main.o(i.Protocol_SendEventDisp) for Protocol_SendEventDisp
+    main.o(i.Display_SetOn) refers to main.o(.data) for disp_on
+    main.o(i.Display_SetRaw) refers to main.o(.data) for disp_buf
+    main.o(i.Display_SetStr) refers to rt_memclr_w.o(.text) for __aeabi_memclr4
+    main.o(i.Display_SetStr) refers to main.o(i.Display_CharToSeg) for Display_CharToSeg
+    main.o(i.Display_SetStr) refers to main.o(i.Display_GetStr) for Display_GetStr
+    main.o(i.Display_SetStr) refers to strncpy.o(.text) for strncpy
+    main.o(i.Display_SetStr) refers to main.o(i.Display_GetDpBitmap) for Display_GetDpBitmap
+    main.o(i.Display_SetStr) refers to strcmpv7m.o(.text) for strcmp
+    main.o(i.Display_SetStr) refers to main.o(i.Protocol_SendEventDisp) for Protocol_SendEventDisp
+    main.o(i.Display_SetStr) refers to main.o(.bss) for disp_text
+    main.o(i.Display_SetStr) refers to main.o(.data) for disp_buf
+    main.o(i.Display_ToggleFormat) refers to main.o(i.Display_SetFormat) for Display_SetFormat
+    main.o(i.Display_ToggleFormat) refers to main.o(.data) for g_format
+    main.o(i.FSM_AddField) refers to main.o(i.Clock_GetMonthDays) for Clock_GetMonthDays
+    main.o(i.FSM_AddField) refers to main.o(i.FSM_UpdateDisplay) for FSM_UpdateDisplay
+    main.o(i.FSM_AddField) refers to main.o(.data) for g_tick_ms
+    main.o(i.FSM_Enter) refers to main.o(i.LED_SetEdit) for LED_SetEdit
+    main.o(i.FSM_Enter) refers to main.o(i.FSM_UpdateDisplay) for FSM_UpdateDisplay
+    main.o(i.FSM_Enter) refers to main.o(.data) for g_edit_state
+    main.o(i.FSM_ExitCancel) refers to main.o(i.LED_SetEdit) for LED_SetEdit
+    main.o(i.FSM_ExitCancel) refers to main.o(.data) for g_edit_state
+    main.o(i.FSM_ExitSave) refers to main.o(i.Clock_SetDate) for Clock_SetDate
+    main.o(i.FSM_ExitSave) refers to main.o(i.Clock_SetTime) for Clock_SetTime
+    main.o(i.FSM_ExitSave) refers to main.o(i.Clock_SetAlarm) for Clock_SetAlarm
+    main.o(i.FSM_ExitSave) refers to main.o(i.LED_SetEdit) for LED_SetEdit
+    main.o(i.FSM_ExitSave) refers to main.o(.data) for g_edit_state
+    main.o(i.FSM_GetBlinkMask) refers to main.o(.data) for edit_blink_mask
+    main.o(i.FSM_HandleKey) refers to main.o(i.FSM_Enter) for FSM_Enter
+    main.o(i.FSM_HandleKey) refers to main.o(i.FSM_ExitSave) for FSM_ExitSave
+    main.o(i.FSM_HandleKey) refers to main.o(i.FSM_ExitCancel) for FSM_ExitCancel
+    main.o(i.FSM_HandleKey) refers to main.o(i.FSM_UpdateDisplay) for FSM_UpdateDisplay
+    main.o(i.FSM_HandleKey) refers to main.o(i.FSM_AddField) for FSM_AddField
+    main.o(i.FSM_HandleKey) refers to main.o(.data) for g_tick_ms
+    main.o(i.FSM_Init) refers to main.o(i.LED_SetEdit) for LED_SetEdit
+    main.o(i.FSM_Init) refers to main.o(.data) for g_edit_state
+    main.o(i.FSM_IsEditing) refers to main.o(.data) for g_edit_state
+    main.o(i.FSM_Task) refers to main.o(i.Tick_TimedOut) for Tick_TimedOut
+    main.o(i.FSM_Task) refers to main.o(i.FSM_ExitCancel) for FSM_ExitCancel
+    main.o(i.FSM_Task) refers to main.o(.data) for g_edit_state
+    main.o(i.FSM_UpdateDisplay) refers to main.o(i.Display_SetStr) for Display_SetStr
+    main.o(i.FSM_UpdateDisplay) refers to main.o(.data) for g_edit_state
+    main.o(i.I2C0_ReadByte) refers to i2c.o(i.I2CMasterBusy) for I2CMasterBusy
+    main.o(i.I2C0_ReadByte) refers to i2c.o(i.I2CMasterSlaveAddrSet) for I2CMasterSlaveAddrSet
+    main.o(i.I2C0_ReadByte) refers to i2c.o(i.I2CMasterDataPut) for I2CMasterDataPut
+    main.o(i.I2C0_ReadByte) refers to i2c.o(i.I2CMasterControl) for I2CMasterControl
+    main.o(i.I2C0_ReadByte) refers to i2c.o(i.I2CMasterErr) for I2CMasterErr
+    main.o(i.I2C0_ReadByte) refers to i2c.o(i.I2CMasterDataGet) for I2CMasterDataGet
+    main.o(i.I2C0_WriteByte) refers to i2c.o(i.I2CMasterBusy) for I2CMasterBusy
+    main.o(i.I2C0_WriteByte) refers to i2c.o(i.I2CMasterSlaveAddrSet) for I2CMasterSlaveAddrSet
+    main.o(i.I2C0_WriteByte) refers to i2c.o(i.I2CMasterDataPut) for I2CMasterDataPut
+    main.o(i.I2C0_WriteByte) refers to i2c.o(i.I2CMasterControl) for I2CMasterControl
+    main.o(i.I2C0_WriteByte) refers to i2c.o(i.I2CMasterErr) for I2CMasterErr
+    main.o(i.Init) refers to main.o(i.Display_Init) for Display_Init
+    main.o(i.Init) refers to main.o(i.LED_Init) for LED_Init
+    main.o(i.Init) refers to main.o(i.Key_Init) for Key_Init
+    main.o(i.Init) refers to main.o(i.Serial_Init) for Serial_Init
+    main.o(i.Init) refers to main.o(i.Clock_Init) for Clock_Init
+    main.o(i.Init) refers to main.o(i.Scroll_Init) for Scroll_Init
+    main.o(i.Init) refers to main.o(i.Beep_Init) for Beep_Init
+    main.o(i.Init) refers to main.o(i.FSM_Init) for FSM_Init
+    main.o(i.Init) refers to main.o(i.Weather_Init) for Weather_Init
+    main.o(i.Init) refers to main.o(i.NTP_Init) for NTP_Init
+    main.o(i.Init) refers to main.o(i.Protocol_Init) for Protocol_Init
+    main.o(i.Init) refers to main.o(i.Boot_Init) for Boot_Init
+    main.o(i.Init) refers to main.o(i.Tick_Init) for Tick_Init
+    main.o(i.Init) refers to main.o(.data) for g_sys_clock
+    main.o(i.Key_GetEvent) refers to main.o(.data) for key_queue_head
+    main.o(i.Key_GetEvent) refers to main.o(.bss) for key_queue
+    main.o(i.Key_GetVirtual) refers to main.o(.data) for key_queue_head
+    main.o(i.Key_GetVirtual) refers to main.o(.bss) for key_queue
+    main.o(i.Key_Init) refers to sysctl.o(i.SysCtlPeripheralEnable) for SysCtlPeripheralEnable
+    main.o(i.Key_Init) refers to sysctl.o(i.SysCtlPeripheralReady) for SysCtlPeripheralReady
+    main.o(i.Key_Init) refers to gpio.o(i.GPIOPinTypeGPIOInput) for GPIOPinTypeGPIOInput
+    main.o(i.Key_Init) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    main.o(i.Key_Init) refers to main.o(.data) for key_last_raw
+    main.o(i.Key_Init) refers to main.o(.bss) for key_down_tick
+    main.o(i.Key_PushEvent) refers to main.o(.data) for key_queue_tail
+    main.o(i.Key_PushEvent) refers to main.o(.bss) for key_queue
+    main.o(i.Key_ReadRaw) refers to main.o(i.I2C0_ReadByte) for I2C0_ReadByte
+    main.o(i.Key_ReadRaw) refers to gpio.o(i.GPIOPinRead) for GPIOPinRead
+    main.o(i.Key_Scan) refers to main.o(i.Key_ReadRaw) for Key_ReadRaw
+    main.o(i.Key_Scan) refers to main.o(i.Tick_TimedOut) for Tick_TimedOut
+    main.o(i.Key_Scan) refers to main.o(i.Key_PushEvent) for Key_PushEvent
+    main.o(i.Key_Scan) refers to main.o(.data) for key_last_raw
+    main.o(i.Key_Scan) refers to main.o(.bss) for key_down_tick
+    main.o(i.LED_GetState) refers to main.o(.data) for led_state
+    main.o(i.LED_Init) refers to main.o(i.I2C0_WriteByte) for I2C0_WriteByte
+    main.o(i.LED_Init) refers to main.o(.data) for led_state
+    main.o(i.LED_SetAlarm) refers to main.o(.data) for led_alarm_enabled
+    main.o(i.LED_SetDirect) refers to main.o(i.LED_Update) for LED_Update
+    main.o(i.LED_SetDirect) refers to main.o(.data) for led_direct_enable
+    main.o(i.LED_SetEdit) refers to main.o(.data) for led_editing
+    main.o(i.LED_UartPulse) refers to main.o(.data) for g_tick_ms
+    main.o(i.LED_Update) refers to main.o(i.Boot_IsDone) for Boot_IsDone
+    main.o(i.LED_Update) refers to main.o(i.Weather_HasData) for Weather_HasData
+    main.o(i.LED_Update) refers to main.o(i.Weather_GetTemp) for Weather_GetTemp
+    main.o(i.LED_Update) refers to main.o(i.Protocol_IsNightMode) for Protocol_IsNightMode
+    main.o(i.LED_Update) refers to main.o(i.I2C0_WriteByte) for I2C0_WriteByte
+    main.o(i.LED_Update) refers to main.o(i.Tick_TimedOut) for Tick_TimedOut
+    main.o(i.LED_Update) refers to main.o(i.Protocol_SecretlySendEventLed) for Protocol_SecretlySendEventLed
+    main.o(i.LED_Update) refers to main.o(i.Protocol_SendEventLed) for Protocol_SendEventLed
+    main.o(i.LED_Update) refers to main.o(.data) for g_alarm
+    main.o(i.NTP_GetSyncAgeHour) refers to main.o(.data) for ntp_sync_tick
+    main.o(i.NTP_Init) refers to main.o(.data) for g_ntp_state
+    main.o(i.NTP_SetSynced) refers to main.o(i.NTP_UpdateLed) for NTP_UpdateLed
+    main.o(i.NTP_SetSynced) refers to main.o(.data) for g_ntp_state
+    main.o(i.NTP_SetUnsynced) refers to main.o(i.NTP_UpdateLed) for NTP_UpdateLed
+    main.o(i.NTP_SetUnsynced) refers to main.o(.data) for g_ntp_state
+    main.o(i.NTP_ShowOver) refers to main.o(.data) for g_tick_ms
+    main.o(i.NTP_ShowState) refers to main.o(i.NTP_GetSyncAgeHour) for NTP_GetSyncAgeHour
+    main.o(i.NTP_ShowState) refers to main.o(i.NTP_StateToStr) for NTP_StateToStr
+    main.o(i.NTP_ShowState) refers to main.o(i.Display_SetStr) for Display_SetStr
+    main.o(i.NTP_ShowState) refers to main.o(.data) for g_ntp_state
+    main.o(i.NTP_Task) refers to main.o(i.Tick_TimedOut) for Tick_TimedOut
+    main.o(i.NTP_Task) refers to main.o(i.NTP_UpdateLed) for NTP_UpdateLed
+    main.o(i.NTP_Task) refers to main.o(.data) for g_ntp_state
+    main.o(i.NTP_UpdateLed) refers to main.o(.data) for ntp_led
+    main.o(i.Protocol_ApplyMode) refers to main.o(i.Clock_AlarmStop) for Clock_AlarmStop
+    main.o(i.Protocol_ApplyMode) refers to main.o(i.Clock_SetAlarm) for Clock_SetAlarm
+    main.o(i.Protocol_ApplyMode) refers to main.o(i.Display_GetDpBitmap) for Display_GetDpBitmap
+    main.o(i.Protocol_ApplyMode) refers to main.o(i.Display_GetStr) for Display_GetStr
+    main.o(i.Protocol_ApplyMode) refers to main.o(i.Protocol_SendEventDisp) for Protocol_SendEventDisp
+    main.o(i.Protocol_ApplyMode) refers to main.o(i.LED_GetState) for LED_GetState
+    main.o(i.Protocol_ApplyMode) refers to main.o(i.Protocol_SendEventLed) for Protocol_SendEventLed
+    main.o(i.Protocol_ApplyMode) refers to main.o(.data) for g_alarm
+    main.o(i.Protocol_HandleGet) refers to main.o(i.Utils_Trim) for Utils_Trim
+    main.o(i.Protocol_HandleGet) refers to main.o(i.Utils_StrCaseEq) for Utils_StrCaseEq
+    main.o(i.Protocol_HandleGet) refers to main.o(i.Protocol_SendDate) for Protocol_SendDate
+    main.o(i.Protocol_HandleGet) refers to main.o(i.Protocol_SendTime) for Protocol_SendTime
+    main.o(i.Protocol_HandleGet) refers to main.o(i.Protocol_SendAlarm) for Protocol_SendAlarm
+    main.o(i.Protocol_HandleGet) refers to main.o(i.Serial_SendLine) for Serial_SendLine
+    main.o(i.Protocol_HandleGet) refers to main.o(i.Protocol_SendError) for Protocol_SendError
+    main.o(i.Protocol_HandleGet) refers to main.o(.data) for g_format
+    main.o(i.Protocol_HandleSet) refers to main.o(i.Utils_Trim) for Utils_Trim
+    main.o(i.Protocol_HandleSet) refers to main.o(i.Protocol_FindChar) for Protocol_FindChar
+    main.o(i.Protocol_HandleSet) refers to main.o(i.Utils_StrCaseEq) for Utils_StrCaseEq
+    main.o(i.Protocol_HandleSet) refers to main.o(i.Protocol_SetDate) for Protocol_SetDate
+    main.o(i.Protocol_HandleSet) refers to main.o(i.Protocol_SetTime) for Protocol_SetTime
+    main.o(i.Protocol_HandleSet) refers to main.o(i.Protocol_SetAlarm) for Protocol_SetAlarm
+    main.o(i.Protocol_HandleSet) refers to main.o(i.Utils_NextToken) for Utils_NextToken
+    main.o(i.Protocol_HandleSet) refers to main.o(i.Display_SetOn) for Display_SetOn
+    main.o(i.Protocol_HandleSet) refers to main.o(i.Protocol_SendOK) for Protocol_SendOK
+    main.o(i.Protocol_HandleSet) refers to main.o(i.Protocol_SendError) for Protocol_SendError
+    main.o(i.Protocol_HandleSet) refers to main.o(i.Display_SetFormat) for Display_SetFormat
+    main.o(i.Protocol_HandleSet) refers to main.o(i.Scroll_Set) for Scroll_Set
+    main.o(i.Protocol_HandleSet) refers to main.o(i.Utils_StrToInt) for Utils_StrToInt
+    main.o(i.Protocol_HandleSet) refers to main.o(i.Beep_Start) for Beep_Start
+    main.o(i.Protocol_HandleSet) refers to main.o(i.Utils_HexToByte) for Utils_HexToByte
+    main.o(i.Protocol_HandleSet) refers to main.o(i.LED_SetDirect) for LED_SetDirect
+    main.o(i.Protocol_HandleSet) refers to main.o(i.Weather_ParseCode) for Weather_ParseCode
+    main.o(i.Protocol_HandleSet) refers to main.o(i.Weather_Set) for Weather_Set
+    main.o(i.Protocol_HandleSet) refers to main.o(i.Protocol_SetModeNight) for Protocol_SetModeNight
+    main.o(i.Protocol_HandleSet) refers to main.o(i.Protocol_SetKey) for Protocol_SetKey
+    main.o(i.Protocol_Init) refers to main.o(i.Protocol_SetModeNight) for Protocol_SetModeNight
+    main.o(i.Protocol_Init) refers to main.o(.data) for protocol_alarm_enabled
+    main.o(i.Protocol_IsNightMode) refers to main.o(.data) for protocol_mode_night
+    main.o(i.Protocol_ParseLine) refers to rt_memclr_w.o(.text) for __aeabi_memclr4
+    main.o(i.Protocol_ParseLine) refers to main.o(i.Protocol_SendError) for Protocol_SendError
+    main.o(i.Protocol_ParseLine) refers to main.o(i.Utils_Trim) for Utils_Trim
+    main.o(i.Protocol_ParseLine) refers to main.o(i.Utils_NormalizeCmd) for Utils_NormalizeCmd
+    main.o(i.Protocol_ParseLine) refers to main.o(i.Utils_StrCaseEq) for Utils_StrCaseEq
+    main.o(i.Protocol_ParseLine) refers to main.o(i.Protocol_SendPong) for Protocol_SendPong
+    main.o(i.Protocol_ParseLine) refers to main.o(i.Display_SetOn) for Display_SetOn
+    main.o(i.Protocol_ParseLine) refers to main.o(i.Display_SetFormat) for Display_SetFormat
+    main.o(i.Protocol_ParseLine) refers to main.o(i.LED_SetDirect) for LED_SetDirect
+    main.o(i.Protocol_ParseLine) refers to main.o(i.Clock_Init) for Clock_Init
+    main.o(i.Protocol_ParseLine) refers to main.o(i.Protocol_SetModeNight) for Protocol_SetModeNight
+    main.o(i.Protocol_ParseLine) refers to main.o(i.Protocol_SendOK) for Protocol_SendOK
+    main.o(i.Protocol_ParseLine) refers to main.o(i.Utils_StrStartsWithCase) for Utils_StrStartsWithCase
+    main.o(i.Protocol_ParseLine) refers to main.o(i.Protocol_FindChar) for Protocol_FindChar
+    main.o(i.Protocol_ParseLine) refers to main.o(i.Protocol_HandleGet) for Protocol_HandleGet
+    main.o(i.Protocol_ParseLine) refers to main.o(i.Protocol_HandleSet) for Protocol_HandleSet
+    main.o(i.Protocol_ParseLine) refers to main.o(i.NTP_SetSynced) for NTP_SetSynced
+    main.o(i.Protocol_ParseLine) refers to main.o(.data) for protocol_alarm_enabled
+    main.o(i.Protocol_SecretlySendEventLed) refers to main.o(i.Utils_ByteToHex) for Utils_ByteToHex
+    main.o(i.Protocol_SecretlySendEventLed) refers to main.o(i.Serial_SecretlySendString) for Serial_SecretlySendString
+    main.o(i.Protocol_SecretlySendEventLed) refers to main.o(i.Serial_SecretlySendLine) for Serial_SecretlySendLine
+    main.o(i.Protocol_Send1Second) refers to main.o(i.LED_GetState) for LED_GetState
+    main.o(i.Protocol_Send1Second) refers to main.o(i.Protocol_SendEventLed) for Protocol_SendEventLed
+    main.o(i.Protocol_Send1Second) refers to main.o(i.Display_GetDpBitmap) for Display_GetDpBitmap
+    main.o(i.Protocol_Send1Second) refers to main.o(i.Display_GetStr) for Display_GetStr
+    main.o(i.Protocol_Send1Second) refers to main.o(i.Protocol_SendEventDisp) for Protocol_SendEventDisp
+    main.o(i.Protocol_Send1Second) refers to main.o(.data) for disp_on
+    main.o(i.Protocol_SendAlarm) refers to rt_memclr_w.o(.text) for __aeabi_memclr4
+    main.o(i.Protocol_SendAlarm) refers to main.o(i.Serial_SendLine) for Serial_SendLine
+    main.o(i.Protocol_SendAlarm) refers to main.o(.data) for g_format
+    main.o(i.Protocol_SendDate) refers to main.o(i.Serial_SendLine) for Serial_SendLine
+    main.o(i.Protocol_SendDate) refers to main.o(.data) for g_format
+    main.o(i.Protocol_SendError) refers to main.o(i.Serial_SendString) for Serial_SendString
+    main.o(i.Protocol_SendError) refers to main.o(i.Serial_SendLine) for Serial_SendLine
+    main.o(i.Protocol_SendEventAlarm) refers to main.o(i.Serial_SendLine) for Serial_SendLine
+    main.o(i.Protocol_SendEventDisp) refers to main.o(i.Utils_ByteToHex) for Utils_ByteToHex
+    main.o(i.Protocol_SendEventDisp) refers to main.o(i.Serial_SendString) for Serial_SendString
+    main.o(i.Protocol_SendEventDisp) refers to main.o(i.Serial_SendChar) for Serial_SendChar
+    main.o(i.Protocol_SendEventDisp) refers to main.o(i.Serial_SendLine) for Serial_SendLine
+    main.o(i.Protocol_SendEventKey) refers to main.o(i.Serial_SendString) for Serial_SendString
+    main.o(i.Protocol_SendEventKey) refers to main.o(i.Serial_SendLine) for Serial_SendLine
+    main.o(i.Protocol_SendEventLed) refers to main.o(i.Utils_ByteToHex) for Utils_ByteToHex
+    main.o(i.Protocol_SendEventLed) refers to main.o(i.Serial_SendString) for Serial_SendString
+    main.o(i.Protocol_SendEventLed) refers to main.o(i.Serial_SendLine) for Serial_SendLine
+    main.o(i.Protocol_SendOK) refers to main.o(i.Serial_SendLine) for Serial_SendLine
+    main.o(i.Protocol_SendPong) refers to rt_memclr_w.o(.text) for __aeabi_memclr4
+    main.o(i.Protocol_SendPong) refers to main.o(i.Serial_SendString) for Serial_SendString
+    main.o(i.Protocol_SendPong) refers to main.o(i.Serial_SendChar) for Serial_SendChar
+    main.o(i.Protocol_SendPong) refers to main.o(.data) for g_tick_ms
+    main.o(i.Protocol_SendTime) refers to main.o(i.Serial_SendLine) for Serial_SendLine
+    main.o(i.Protocol_SendTime) refers to main.o(.data) for g_format
+    main.o(i.Protocol_SetAlarm) refers to rt_memclr_w.o(.text) for __aeabi_memclr4
+    main.o(i.Protocol_SetAlarm) refers to main.o(i.Utils_NextToken) for Utils_NextToken
+    main.o(i.Protocol_SetAlarm) refers to main.o(i.Utils_StrCaseEq) for Utils_StrCaseEq
+    main.o(i.Protocol_SetAlarm) refers to main.o(i.Clock_SetAlarm) for Clock_SetAlarm
+    main.o(i.Protocol_SetAlarm) refers to main.o(i.Protocol_ApplyMode) for Protocol_ApplyMode
+    main.o(i.Protocol_SetAlarm) refers to main.o(i.Protocol_SendOK) for Protocol_SendOK
+    main.o(i.Protocol_SetAlarm) refers to main.o(i.Protocol_SendError) for Protocol_SendError
+    main.o(i.Protocol_SetAlarm) refers to main.o(i.Utils_StrToUint) for Utils_StrToUint
+    main.o(i.Protocol_SetAlarm) refers to main.o(i.Clock_CheckTime) for Clock_CheckTime
+    main.o(i.Protocol_SetAlarm) refers to main.o(.data) for g_alarm
+    main.o(i.Protocol_SetDate) refers to rt_memclr_w.o(.text) for __aeabi_memclr4
+    main.o(i.Protocol_SetDate) refers to main.o(i.Utils_NextToken) for Utils_NextToken
+    main.o(i.Protocol_SetDate) refers to main.o(i.Protocol_SendError) for Protocol_SendError
+    main.o(i.Protocol_SetDate) refers to main.o(i.Utils_StrCaseEq) for Utils_StrCaseEq
+    main.o(i.Protocol_SetDate) refers to main.o(i.Utils_StrToUint) for Utils_StrToUint
+    main.o(i.Protocol_SetDate) refers to main.o(i.Clock_CheckDate) for Clock_CheckDate
+    main.o(i.Protocol_SetDate) refers to main.o(i.Clock_SetDate) for Clock_SetDate
+    main.o(i.Protocol_SetDate) refers to main.o(i.Protocol_SendOK) for Protocol_SendOK
+    main.o(i.Protocol_SetDate) refers to main.o(.data) for g_date
+    main.o(i.Protocol_SetKey) refers to main.o(i.Utils_NextToken) for Utils_NextToken
+    main.o(i.Protocol_SetKey) refers to main.o(i.Protocol_SendError) for Protocol_SendError
+    main.o(i.Protocol_SetKey) refers to main.o(i.Convert_Name2Num) for Convert_Name2Num
+    main.o(i.Protocol_SetKey) refers to main.o(i.Key_PushEvent) for Key_PushEvent
+    main.o(i.Protocol_SetKey) refers to main.o(i.Protocol_SendOK) for Protocol_SendOK
+    main.o(i.Protocol_SetModeNight) refers to main.o(i.Protocol_ApplyMode) for Protocol_ApplyMode
+    main.o(i.Protocol_SetModeNight) refers to main.o(.data) for protocol_mode_night
+    main.o(i.Protocol_SetTime) refers to rt_memclr_w.o(.text) for __aeabi_memclr4
+    main.o(i.Protocol_SetTime) refers to main.o(i.Utils_NextToken) for Utils_NextToken
+    main.o(i.Protocol_SetTime) refers to main.o(i.Protocol_SendError) for Protocol_SendError
+    main.o(i.Protocol_SetTime) refers to main.o(i.Utils_StrCaseEq) for Utils_StrCaseEq
+    main.o(i.Protocol_SetTime) refers to main.o(i.Utils_StrToUint) for Utils_StrToUint
+    main.o(i.Protocol_SetTime) refers to main.o(i.Clock_CheckTime) for Clock_CheckTime
+    main.o(i.Protocol_SetTime) refers to main.o(i.Clock_SetTime) for Clock_SetTime
+    main.o(i.Protocol_SetTime) refers to main.o(i.Protocol_SendOK) for Protocol_SendOK
+    main.o(i.Protocol_SetTime) refers to main.o(.data) for g_time
+    main.o(i.Protocol_Task) refers to main.o(i.Serial_GetLine) for Serial_GetLine
+    main.o(i.Protocol_Task) refers to main.o(i.Protocol_ParseLine) for Protocol_ParseLine
+    main.o(i.Protocol_Task) refers to main.o(.bss) for protocol_line
+    main.o(i.S800_I2C0_Init) refers to sysctl.o(i.SysCtlPeripheralEnable) for SysCtlPeripheralEnable
+    main.o(i.S800_I2C0_Init) refers to sysctl.o(i.SysCtlPeripheralReady) for SysCtlPeripheralReady
+    main.o(i.S800_I2C0_Init) refers to gpio.o(i.GPIOPinConfigure) for GPIOPinConfigure
+    main.o(i.S800_I2C0_Init) refers to gpio.o(i.GPIOPinTypeI2CSCL) for GPIOPinTypeI2CSCL
+    main.o(i.S800_I2C0_Init) refers to gpio.o(i.GPIOPinTypeI2C) for GPIOPinTypeI2C
+    main.o(i.S800_I2C0_Init) refers to i2c.o(i.I2CMasterInitExpClk) for I2CMasterInitExpClk
+    main.o(i.S800_I2C0_Init) refers to i2c.o(i.I2CMasterEnable) for I2CMasterEnable
+    main.o(i.S800_I2C0_Init) refers to main.o(i.I2C0_WriteByte) for I2C0_WriteByte
+    main.o(i.S800_I2C0_Init) refers to main.o(.data) for g_sys_clock
+    main.o(i.Scroll_Init) refers to main.o(.bss) for scroll_buf
+    main.o(i.Scroll_Init) refers to main.o(.data) for scroll_len
+    main.o(i.Scroll_IsActive) refers to main.o(.data) for scroll_active
+    main.o(i.Scroll_Set) refers to main.o(i.Scroll_Stop) for Scroll_Stop
+    main.o(i.Scroll_Set) refers to main.o(i.Scroll_UpdateWindow) for Scroll_UpdateWindow
+    main.o(i.Scroll_Set) refers to main.o(.bss) for scroll_buf
+    main.o(i.Scroll_Set) refers to main.o(.data) for scroll_len
+    main.o(i.Scroll_SetSpeed) refers to main.o(.data) for scroll_speed_ms
+    main.o(i.Scroll_Stop) refers to main.o(.data) for scroll_active
+    main.o(i.Scroll_Tick) refers to main.o(i.Tick_TimedOut) for Tick_TimedOut
+    main.o(i.Scroll_Tick) refers to main.o(i.Scroll_Stop) for Scroll_Stop
+    main.o(i.Scroll_Tick) refers to main.o(i.Clock_Display) for Clock_Display
+    main.o(i.Scroll_Tick) refers to main.o(i.Scroll_UpdateWindow) for Scroll_UpdateWindow
+    main.o(i.Scroll_Tick) refers to main.o(.data) for scroll_active
+    main.o(i.Scroll_ToggleSpeed) refers to main.o(i.Scroll_SetSpeed) for Scroll_SetSpeed
+    main.o(i.Scroll_ToggleSpeed) refers to main.o(.data) for g_speed
+    main.o(i.Scroll_UpdateWindow) refers to main.o(i.Display_SetStr) for Display_SetStr
+    main.o(i.Scroll_UpdateWindow) refers to main.o(.data) for scroll_len
+    main.o(i.Scroll_UpdateWindow) refers to main.o(.bss) for scroll_buf
+    main.o(i.Serial_FinishLine) refers to main.o(i.Serial_SendLine) for Serial_SendLine
+    main.o(i.Serial_FinishLine) refers to main.o(.data) for line_overflow
+    main.o(i.Serial_FinishLine) refers to main.o(.bss) for line_buf
+    main.o(i.Serial_GetLine) refers to main.o(.data) for rx_line_ready
+    main.o(i.Serial_GetLine) refers to main.o(.bss) for cmd_line
+    main.o(i.Serial_Init) refers to sysctl.o(i.SysCtlPeripheralEnable) for SysCtlPeripheralEnable
+    main.o(i.Serial_Init) refers to sysctl.o(i.SysCtlPeripheralReady) for SysCtlPeripheralReady
+    main.o(i.Serial_Init) refers to gpio.o(i.GPIOPinConfigure) for GPIOPinConfigure
+    main.o(i.Serial_Init) refers to gpio.o(i.GPIOPinTypeUART) for GPIOPinTypeUART
+    main.o(i.Serial_Init) refers to uart.o(i.UARTConfigSetExpClk) for UARTConfigSetExpClk
+    main.o(i.Serial_Init) refers to uart.o(i.UARTFIFOEnable) for UARTFIFOEnable
+    main.o(i.Serial_Init) refers to uart.o(i.UARTIntEnable) for UARTIntEnable
+    main.o(i.Serial_Init) refers to interrupt.o(i.IntEnable) for IntEnable
+    main.o(i.Serial_Init) refers to uart.o(i.UARTEnable) for UARTEnable
+    main.o(i.Serial_Init) refers to main.o(.data) for g_sys_clock
+    main.o(i.Serial_RxIsrHandler) refers to main.o(i.LED_UartPulse) for LED_UartPulse
+    main.o(i.Serial_RxIsrHandler) refers to main.o(.data) for rx_head
+    main.o(i.Serial_RxIsrHandler) refers to main.o(.bss) for rx_buf
+    main.o(i.Serial_SecretlySendChar) refers to uart.o(i.UARTCharPut) for UARTCharPut
+    main.o(i.Serial_SecretlySendLine) refers to main.o(i.Serial_SecretlySendString) for Serial_SecretlySendString
+    main.o(i.Serial_SecretlySendString) refers to main.o(i.Serial_SecretlySendChar) for Serial_SecretlySendChar
+    main.o(i.Serial_SendChar) refers to uart.o(i.UARTCharPut) for UARTCharPut
+    main.o(i.Serial_SendChar) refers to main.o(i.LED_UartPulse) for LED_UartPulse
+    main.o(i.Serial_SendLine) refers to main.o(i.Serial_SendString) for Serial_SendString
+    main.o(i.Serial_SendString) refers to main.o(i.Serial_SendChar) for Serial_SendChar
+    main.o(i.Serial_Task) refers to main.o(i.Serial_FinishLine) for Serial_FinishLine
+    main.o(i.Serial_Task) refers to main.o(.bss) for rx_buf
+    main.o(i.Serial_Task) refers to main.o(.data) for rx_tail
+    main.o(i.SysTick_Handler) refers to main.o(.data) for g_tick_ms
+    main.o(i.Tick_GetMs) refers to main.o(.data) for g_tick_ms
+    main.o(i.Tick_Init) refers to systick.o(i.SysTickPeriodSet) for SysTickPeriodSet
+    main.o(i.Tick_Init) refers to interrupt.o(i.IntPrioritySet) for IntPrioritySet
+    main.o(i.Tick_Init) refers to systick.o(i.SysTickIntEnable) for SysTickIntEnable
+    main.o(i.Tick_Init) refers to systick.o(i.SysTickEnable) for SysTickEnable
+    main.o(i.Tick_Init) refers to main.o(.data) for g_tick_ms
+    main.o(i.Tick_TimedOut) refers to main.o(.data) for g_tick_ms
+    main.o(i.UART0_Handler) refers to uart.o(i.UARTIntStatus) for UARTIntStatus
+    main.o(i.UART0_Handler) refers to uart.o(i.UARTIntClear) for UARTIntClear
+    main.o(i.UART0_Handler) refers to uart.o(i.UARTCharGetNonBlocking) for UARTCharGetNonBlocking
+    main.o(i.UART0_Handler) refers to main.o(i.Serial_RxIsrHandler) for Serial_RxIsrHandler
+    main.o(i.UART0_Handler) refers to uart.o(i.UARTCharsAvail) for UARTCharsAvail
+    main.o(i.Utils_ByteToHex) refers to main.o(.constdata) for hex
+    main.o(i.Utils_HexToByte) refers to main.o(i.Utils_ToUpper) for Utils_ToUpper
+    main.o(i.Utils_NextToken) refers to main.o(i.Utils_IsSpace) for Utils_IsSpace
+    main.o(i.Utils_NormalizeCmd) refers to main.o(i.Utils_Trim) for Utils_Trim
+    main.o(i.Utils_NormalizeCmd) refers to main.o(i.Utils_IsSpace) for Utils_IsSpace
+    main.o(i.Utils_NormalizeCmd) refers to main.o(i.Utils_ToUpper) for Utils_ToUpper
+    main.o(i.Utils_StrCaseEq) refers to main.o(i.Utils_ToUpper) for Utils_ToUpper
+    main.o(i.Utils_StrStartsWithCase) refers to main.o(i.Utils_ToUpper) for Utils_ToUpper
+    main.o(i.Utils_StrToInt) refers to main.o(i.Utils_IsDigit) for Utils_IsDigit
+    main.o(i.Utils_StrToUint) refers to main.o(i.Utils_IsDigit) for Utils_IsDigit
+    main.o(i.Utils_Trim) refers to main.o(i.Utils_IsSpace) for Utils_IsSpace
+    main.o(i.Weather_GetCode) refers to main.o(.data) for weather_code
+    main.o(i.Weather_GetTemp) refers to main.o(.data) for weather_temp
+    main.o(i.Weather_HasData) refers to main.o(.data) for weather_has_data
+    main.o(i.Weather_Init) refers to main.o(.data) for weather_temp
+    main.o(i.Weather_ParseCode) refers to main.o(i.Utils_StrCaseEq) for Utils_StrCaseEq
+    main.o(i.Weather_Set) refers to main.o(i.Weather_UpdateLed) for Weather_UpdateLed
+    main.o(i.Weather_Set) refers to main.o(.data) for weather_temp
+    main.o(i.Weather_Show) refers to main.o(i.Display_SetStr) for Display_SetStr
+    main.o(i.Weather_Show) refers to main.o(i.Tick_TimedOut) for Tick_TimedOut
+    main.o(i.Weather_Show) refers to main.o(i.Weather_CodeToStr) for Weather_CodeToStr
+    main.o(i.Weather_Show) refers to main.o(.data) for weather_show_blink
+    main.o(i.Weather_ShowOver) refers to main.o(.data) for g_tick_ms
+    main.o(i.Weather_Task) refers to main.o(i.Weather_UpdateLed) for Weather_UpdateLed
+    main.o(i.Weather_Task) refers to main.o(.data) for weather_has_data
+    main.o(i.Weather_UpdateLed) refers to main.o(.data) for weather_has_data
+    main.o(i.main) refers to sysctl.o(i.SysCtlClockFreqSet) for SysCtlClockFreqSet
+    main.o(i.main) refers to main.o(i.Init) for Init
+    main.o(i.main) refers to interrupt.o(i.IntMasterEnable) for IntMasterEnable
+    main.o(i.main) refers to main.o(i.Display_Refresh) for Display_Refresh
+    main.o(i.main) refers to main.o(i.LED_Update) for LED_Update
+    main.o(i.main) refers to main.o(i.Key_Scan) for Key_Scan
+    main.o(i.main) refers to main.o(i.FSM_AddField) for FSM_AddField
+    main.o(i.main) refers to main.o(i.Display_GetDpBitmap) for Display_GetDpBitmap
+    main.o(i.main) refers to main.o(i.Display_GetStr) for Display_GetStr
+    main.o(i.main) refers to main.o(i.Protocol_SendEventDisp) for Protocol_SendEventDisp
+    main.o(i.main) refers to main.o(i.Serial_Task) for Serial_Task
+    main.o(i.main) refers to main.o(i.Protocol_Task) for Protocol_Task
+    main.o(i.main) refers to main.o(i.Clock_Task) for Clock_Task
+    main.o(i.main) refers to main.o(i.Beep_Task) for Beep_Task
+    main.o(i.main) refers to main.o(i.Weather_Task) for Weather_Task
+    main.o(i.main) refers to main.o(i.NTP_Task) for NTP_Task
+    main.o(i.main) refers to main.o(i.Beep_AlarmStart) for Beep_AlarmStart
+    main.o(i.main) refers to main.o(i.Protocol_SendEventAlarm) for Protocol_SendEventAlarm
+    main.o(i.main) refers to main.o(i.Beep_AlarmStop) for Beep_AlarmStop
+    main.o(i.main) refers to main.o(i.Boot_IsDone) for Boot_IsDone
+    main.o(i.main) refers to main.o(i.Boot_Run) for Boot_Run
+    main.o(i.main) refers to main.o(i.Protocol_Send1Second) for Protocol_Send1Second
+    main.o(i.main) refers to main.o(i.FSM_Task) for FSM_Task
+    main.o(i.main) refers to main.o(i.Key_GetVirtual) for Key_GetVirtual
+    main.o(i.main) refers to main.o(i.Key_GetEvent) for Key_GetEvent
+    main.o(i.main) refers to main.o(i.Main_KeyName) for Main_KeyName
+    main.o(i.main) refers to main.o(i.Protocol_SendEventKey) for Protocol_SendEventKey
+    main.o(i.main) refers to main.o(i.Scroll_IsActive) for Scroll_IsActive
+    main.o(i.main) refers to main.o(i.Scroll_Stop) for Scroll_Stop
+    main.o(i.main) refers to main.o(i.Clock_Display) for Clock_Display
+    main.o(i.main) refers to main.o(i.Clock_AlarmStop) for Clock_AlarmStop
+    main.o(i.main) refers to main.o(i.NTP_ShowState) for NTP_ShowState
+    main.o(i.main) refers to main.o(i.Weather_Show) for Weather_Show
+    main.o(i.main) refers to main.o(i.Clock_DisplayToggle) for Clock_DisplayToggle
+    main.o(i.main) refers to main.o(i.Scroll_ToggleSpeed) for Scroll_ToggleSpeed
+    main.o(i.main) refers to main.o(i.Display_ToggleFormat) for Display_ToggleFormat
+    main.o(i.main) refers to main.o(i.FSM_HandleKey) for FSM_HandleKey
+    main.o(i.main) refers to main.o(i.NTP_ShowOver) for NTP_ShowOver
+    main.o(i.main) refers to main.o(i.Weather_ShowOver) for Weather_ShowOver
+    main.o(i.main) refers to main.o(i.FSM_IsEditing) for FSM_IsEditing
+    main.o(i.main) refers to main.o(i.Scroll_Tick) for Scroll_Tick
+    main.o(i.main) refers to main.o(.data) for g_sys_clock
+    startup_tm4c129.o(STACK) refers (Special) to heapauxi.o(.text) for __use_two_region_memory
+    startup_tm4c129.o(HEAP) refers (Special) to heapauxi.o(.text) for __use_two_region_memory
+    startup_tm4c129.o(RESET) refers (Special) to heapauxi.o(.text) for __use_two_region_memory
+    startup_tm4c129.o(RESET) refers to startup_tm4c129.o(STACK) for __initial_sp
+    startup_tm4c129.o(RESET) refers to startup_tm4c129.o(.text) for Reset_Handler
+    startup_tm4c129.o(RESET) refers to main.o(i.SysTick_Handler) for SysTick_Handler
+    startup_tm4c129.o(RESET) refers to main.o(i.UART0_Handler) for UART0_Handler
+    startup_tm4c129.o(.text) refers (Special) to heapauxi.o(.text) for __use_two_region_memory
+    startup_tm4c129.o(.text) refers to system_tm4c129.o(i.SystemInit) for SystemInit
+    startup_tm4c129.o(.text) refers to __main.o(!!!main) for __main
+    startup_tm4c129.o(.text) refers to startup_tm4c129.o(HEAP) for Heap_Mem
+    startup_tm4c129.o(.text) refers to startup_tm4c129.o(STACK) for Stack_Mem
+    system_tm4c129.o(i.SystemCoreClockUpdate) refers to system_tm4c129.o(.data) for SystemCoreClock
+    system_tm4c129.o(i.SystemInit) refers to system_tm4c129.o(.data) for SystemCoreClock
+    gpio.o(i.GPIOIntRegister) refers to gpio.o(i._GPIOIntNumberGet) for _GPIOIntNumberGet
+    gpio.o(i.GPIOIntRegister) refers to interrupt.o(i.IntRegister) for IntRegister
+    gpio.o(i.GPIOIntRegister) refers to interrupt.o(i.IntEnable) for IntEnable
+    gpio.o(i.GPIOIntRegisterPin) refers to gpio.o(i._GPIOIntNumberGet) for _GPIOIntNumberGet
+    gpio.o(i.GPIOIntRegisterPin) refers to interrupt.o(i.IntRegister) for IntRegister
+    gpio.o(i.GPIOIntRegisterPin) refers to interrupt.o(i.IntEnable) for IntEnable
+    gpio.o(i.GPIOIntUnregister) refers to gpio.o(i._GPIOIntNumberGet) for _GPIOIntNumberGet
+    gpio.o(i.GPIOIntUnregister) refers to interrupt.o(i.IntDisable) for IntDisable
+    gpio.o(i.GPIOIntUnregister) refers to interrupt.o(i.IntUnregister) for IntUnregister
+    gpio.o(i.GPIOIntUnregisterPin) refers to gpio.o(i._GPIOIntNumberGet) for _GPIOIntNumberGet
+    gpio.o(i.GPIOIntUnregisterPin) refers to interrupt.o(i.IntDisable) for IntDisable
+    gpio.o(i.GPIOIntUnregisterPin) refers to interrupt.o(i.IntUnregister) for IntUnregister
+    gpio.o(i.GPIOPinConfigure) refers to gpio.o(.constdata) for .constdata
+    gpio.o(i.GPIOPinTypeADC) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeADC) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeCAN) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeCAN) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeComparator) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeComparator) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeComparatorOutput) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeComparatorOutput) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeDIVSCLK) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeDIVSCLK) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeEPI) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeEPI) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeEthernetLED) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeEthernetLED) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeEthernetMII) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeEthernetMII) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeGPIOInput) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeGPIOInput) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeGPIOOutput) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeGPIOOutput) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeGPIOOutputOD) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeGPIOOutputOD) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeHibernateRTCCLK) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeHibernateRTCCLK) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeI2C) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeI2C) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeI2CSCL) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeI2CSCL) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeLCD) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeLCD) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeOneWire) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeOneWire) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypePWM) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypePWM) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeQEI) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeQEI) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeSSI) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeSSI) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeTimer) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeTimer) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeTrace) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeTrace) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeUART) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeUART) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeUSBAnalog) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeUSBAnalog) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeUSBDigital) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeUSBDigital) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeWakeHigh) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeWakeHigh) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i.GPIOPinTypeWakeLow) refers to gpio.o(i.GPIODirModeSet) for GPIODirModeSet
+    gpio.o(i.GPIOPinTypeWakeLow) refers to gpio.o(i.GPIOPadConfigSet) for GPIOPadConfigSet
+    gpio.o(i._GPIOIntNumberGet) refers to gpio.o(.constdata) for .constdata
+    i2c.o(i.I2CIntRegister) refers to interrupt.o(i.IntRegister) for IntRegister
+    i2c.o(i.I2CIntRegister) refers to interrupt.o(i.IntEnable) for IntEnable
+    i2c.o(i.I2CIntRegister) refers to i2c.o(.constdata) for .constdata
+    i2c.o(i.I2CIntUnregister) refers to interrupt.o(i.IntDisable) for IntDisable
+    i2c.o(i.I2CIntUnregister) refers to interrupt.o(i.IntUnregister) for IntUnregister
+    i2c.o(i.I2CIntUnregister) refers to i2c.o(.constdata) for .constdata
+    interrupt.o(i.IntDisable) refers to interrupt.o(.constdata) for .constdata
+    interrupt.o(i.IntEnable) refers to interrupt.o(.constdata) for .constdata
+    interrupt.o(i.IntIsEnabled) refers to interrupt.o(.constdata) for .constdata
+    interrupt.o(i.IntMasterDisable) refers to cpu.o(.emb_text) for CPUcpsid
+    interrupt.o(i.IntMasterEnable) refers to cpu.o(.emb_text) for CPUcpsie
+    interrupt.o(i.IntPendClear) refers to interrupt.o(.constdata) for .constdata
+    interrupt.o(i.IntPendSet) refers to interrupt.o(.constdata) for .constdata
+    interrupt.o(i.IntPriorityGet) refers to interrupt.o(.constdata) for .constdata
+    interrupt.o(i.IntPriorityGroupingGet) refers to interrupt.o(.constdata) for .constdata
+    interrupt.o(i.IntPriorityGroupingSet) refers to interrupt.o(.constdata) for .constdata
+    interrupt.o(i.IntPriorityMaskGet) refers to cpu.o(.emb_text) for CPUbasepriGet
+    interrupt.o(i.IntPriorityMaskSet) refers to cpu.o(.emb_text) for CPUbasepriSet
+    interrupt.o(i.IntPrioritySet) refers to interrupt.o(.constdata) for .constdata
+    interrupt.o(i.IntRegister) refers to interrupt.o(vtable) for vtable
+    interrupt.o(i.IntUnregister) refers to interrupt.o(i._IntDefaultHandler) for _IntDefaultHandler
+    interrupt.o(i.IntUnregister) refers to interrupt.o(vtable) for vtable
+    sysctl.o(i.SysCtlClockFreqSet) refers to sysctl.o(.constdata) for .constdata
+    sysctl.o(i.SysCtlClockGet) refers to sysctl.o(.constdata) for .constdata
+    sysctl.o(i.SysCtlClockSet) refers to sysctl.o(.emb_text) for SysCtlDelay
+    sysctl.o(i.SysCtlDeepSleep) refers to cpu.o(.emb_text) for CPUwfi
+    sysctl.o(i.SysCtlIntRegister) refers to interrupt.o(i.IntRegister) for IntRegister
+    sysctl.o(i.SysCtlIntRegister) refers to interrupt.o(i.IntEnable) for IntEnable
+    sysctl.o(i.SysCtlIntUnregister) refers to interrupt.o(i.IntDisable) for IntDisable
+    sysctl.o(i.SysCtlIntUnregister) refers to interrupt.o(i.IntUnregister) for IntUnregister
+    sysctl.o(i.SysCtlSleep) refers to cpu.o(.emb_text) for CPUwfi
+    sysctl.o(i.SysCtlVCOGet) refers to sysctl.o(.constdata) for .constdata
+    systick.o(i.SysTickIntRegister) refers to interrupt.o(i.IntRegister) for IntRegister
+    systick.o(i.SysTickIntUnregister) refers to interrupt.o(i.IntUnregister) for IntUnregister
+    uart.o(i.UARTIntRegister) refers to interrupt.o(i.IntRegister) for IntRegister
+    uart.o(i.UARTIntRegister) refers to interrupt.o(i.IntEnable) for IntEnable
+    uart.o(i.UARTIntRegister) refers to uart.o(.constdata) for .constdata
+    uart.o(i.UARTIntUnregister) refers to interrupt.o(i.IntDisable) for IntDisable
+    uart.o(i.UARTIntUnregister) refers to interrupt.o(i.IntUnregister) for IntUnregister
+    uart.o(i.UARTIntUnregister) refers to uart.o(.constdata) for .constdata
+    strncpy.o(.text) refers to rt_memclr.o(.text) for __aeabi_memclr
+    __main.o(!!!main) refers to __rtentry.o(.ARM.Collect$$rtentry$$00000000) for __rt_entry
+    __rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to __rtentry2.o(.ARM.Collect$$rtentry$$0000000A) for __rt_entry_li
+    __rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to __rtentry2.o(.ARM.Collect$$rtentry$$0000000D) for __rt_entry_main
+    __rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to __rtentry2.o(.ARM.Collect$$rtentry$$0000000C) for __rt_entry_postli_1
+    __rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to __rtentry2.o(.ARM.Collect$$rtentry$$00000009) for __rt_entry_postsh_1
+    __rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to __rtentry2.o(.ARM.Collect$$rtentry$$00000002) for __rt_entry_presh_1
+    __rtentry.o(.ARM.Collect$$rtentry$$00000000) refers (Special) to __rtentry4.o(.ARM.Collect$$rtentry$$00000004) for __rt_entry_sh
+    rt_memclr.o(.text) refers to rt_memclr_w.o(.text) for _memset_w
+    __rtentry2.o(.ARM.Collect$$rtentry$$00000008) refers to boardinit2.o(.text) for _platform_post_stackheap_init
+    __rtentry2.o(.ARM.Collect$$rtentry$$0000000A) refers to libinit.o(.ARM.Collect$$libinit$$00000000) for __rt_lib_init
+    __rtentry2.o(.ARM.Collect$$rtentry$$0000000B) refers to boardinit3.o(.text) for _platform_post_lib_init
+    __rtentry2.o(.ARM.Collect$$rtentry$$0000000D) refers to main.o(i.main) for main
+    __rtentry2.o(.ARM.Collect$$rtentry$$0000000D) refers to exit.o(.text) for exit
+    __rtentry2.o(.ARM.exidx) refers to __rtentry2.o(.ARM.Collect$$rtentry$$00000001) for .ARM.Collect$$rtentry$$00000001
+    __rtentry2.o(.ARM.exidx) refers to __rtentry2.o(.ARM.Collect$$rtentry$$00000008) for .ARM.Collect$$rtentry$$00000008
+    __rtentry2.o(.ARM.exidx) refers to __rtentry2.o(.ARM.Collect$$rtentry$$0000000A) for .ARM.Collect$$rtentry$$0000000A
+    __rtentry2.o(.ARM.exidx) refers to __rtentry2.o(.ARM.Collect$$rtentry$$0000000B) for .ARM.Collect$$rtentry$$0000000B
+    __rtentry2.o(.ARM.exidx) refers to __rtentry2.o(.ARM.Collect$$rtentry$$0000000D) for .ARM.Collect$$rtentry$$0000000D
+    __rtentry4.o(.ARM.Collect$$rtentry$$00000004) refers to sys_stackheap_outer.o(.text) for __user_setup_stackheap
+    __rtentry4.o(.ARM.exidx) refers to __rtentry4.o(.ARM.Collect$$rtentry$$00000004) for .ARM.Collect$$rtentry$$00000004
+    sys_stackheap_outer.o(.text) refers to libspace.o(.text) for __user_perproc_libspace
+    sys_stackheap_outer.o(.text) refers to startup_tm4c129.o(.text) for __user_initial_stackheap
+    exit.o(.text) refers to rtexit.o(.ARM.Collect$$rtexit$$00000000) for __rt_exit
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000002E) for __rt_lib_init_alloca_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000002C) for __rt_lib_init_argv_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000001B) for __rt_lib_init_atexit_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000021) for __rt_lib_init_clock_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000032) for __rt_lib_init_cpp_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000030) for __rt_lib_init_exceptions_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000001) for __rt_lib_init_fp_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000001F) for __rt_lib_init_fp_trap_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000023) for __rt_lib_init_getenv_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000000A) for __rt_lib_init_heap_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000011) for __rt_lib_init_lc_collate_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000013) for __rt_lib_init_lc_ctype_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000015) for __rt_lib_init_lc_monetary_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000017) for __rt_lib_init_lc_numeric_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000019) for __rt_lib_init_lc_time_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000004) for __rt_lib_init_preinit_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000000E) for __rt_lib_init_rand_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000033) for __rt_lib_init_return
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000001D) for __rt_lib_init_signal_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$00000025) for __rt_lib_init_stdio_1
+    libinit.o(.ARM.Collect$$libinit$$00000000) refers (Special) to libinit2.o(.ARM.Collect$$libinit$$0000000C) for __rt_lib_init_user_alloc_1
+    libspace.o(.text) refers to libspace.o(.bss) for __libspace_start
+    rtexit.o(.ARM.Collect$$rtexit$$00000000) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000004) for __rt_exit_exit
+    rtexit.o(.ARM.Collect$$rtexit$$00000000) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000003) for __rt_exit_ls
+    rtexit.o(.ARM.Collect$$rtexit$$00000000) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000002) for __rt_exit_prels_1
+    rtexit.o(.ARM.exidx) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000004) for __rt_exit_exit
+    rtexit.o(.ARM.exidx) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000003) for __rt_exit_ls
+    rtexit.o(.ARM.exidx) refers (Special) to rtexit2.o(.ARM.Collect$$rtexit$$00000002) for __rt_exit_prels_1
+    rtexit.o(.ARM.exidx) refers to rtexit.o(.ARM.Collect$$rtexit$$00000000) for .ARM.Collect$$rtexit$$00000000
+    libinit2.o(.ARM.Collect$$libinit$$00000001) refers to fpinit.o(x$fpl$fpinit) for _fp_init
+    libinit2.o(.ARM.Collect$$libinit$$00000010) refers to libinit2.o(.ARM.Collect$$libinit$$0000000F) for .ARM.Collect$$libinit$$0000000F
+    libinit2.o(.ARM.Collect$$libinit$$00000012) refers to libinit2.o(.ARM.Collect$$libinit$$0000000F) for .ARM.Collect$$libinit$$0000000F
+    libinit2.o(.ARM.Collect$$libinit$$00000014) refers to libinit2.o(.ARM.Collect$$libinit$$0000000F) for .ARM.Collect$$libinit$$0000000F
+    libinit2.o(.ARM.Collect$$libinit$$00000016) refers to libinit2.o(.ARM.Collect$$libinit$$0000000F) for .ARM.Collect$$libinit$$0000000F
+    libinit2.o(.ARM.Collect$$libinit$$00000018) refers to libinit2.o(.ARM.Collect$$libinit$$0000000F) for .ARM.Collect$$libinit$$0000000F
+    libinit2.o(.ARM.Collect$$libinit$$00000026) refers to argv_veneer.o(.emb_text) for __ARM_argv_veneer
+    libinit2.o(.ARM.Collect$$libinit$$00000027) refers to argv_veneer.o(.emb_text) for __ARM_argv_veneer
+    rtexit2.o(.ARM.Collect$$rtexit$$00000003) refers to libshutdown.o(.ARM.Collect$$libshutdown$$00000000) for __rt_lib_shutdown
+    rtexit2.o(.ARM.Collect$$rtexit$$00000004) refers to sys_exit.o(.text) for _sys_exit
+    rtexit2.o(.ARM.exidx) refers to rtexit2.o(.ARM.Collect$$rtexit$$00000001) for .ARM.Collect$$rtexit$$00000001
+    rtexit2.o(.ARM.exidx) refers to rtexit2.o(.ARM.Collect$$rtexit$$00000003) for .ARM.Collect$$rtexit$$00000003
+    rtexit2.o(.ARM.exidx) refers to rtexit2.o(.ARM.Collect$$rtexit$$00000004) for .ARM.Collect$$rtexit$$00000004
+    argv_veneer.o(.emb_text) refers to no_argv.o(.text) for __ARM_get_argv
+    sys_exit.o(.text) refers (Special) to use_no_semi.o(.text) for __I$use$semihosting
+    sys_exit.o(.text) refers (Special) to indicate_semi.o(.text) for __semihosting_library_function
+    _get_argv_nomalloc.o(.text) refers (Special) to hrguard.o(.text) for __heap_region$guard
+    _get_argv_nomalloc.o(.text) refers to defsig_rtmem_outer.o(.text) for __rt_SIGRTMEM
+    _get_argv_nomalloc.o(.text) refers to sys_command.o(.text) for _sys_command_string
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$00000002) for __rt_lib_shutdown_cpp_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$00000007) for __rt_lib_shutdown_fp_trap_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$0000000F) for __rt_lib_shutdown_heap_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$00000010) for __rt_lib_shutdown_return
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$0000000A) for __rt_lib_shutdown_signal_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$00000004) for __rt_lib_shutdown_stdio_1
+    libshutdown.o(.ARM.Collect$$libshutdown$$00000000) refers (Special) to libshutdown2.o(.ARM.Collect$$libshutdown$$0000000C) for __rt_lib_shutdown_user_alloc_1
+    sys_command.o(.text) refers (Special) to use_no_semi.o(.text) for __I$use$semihosting
+    sys_command.o(.text) refers (Special) to indicate_semi.o(.text) for __semihosting_library_function
+    defsig_rtmem_outer.o(.text) refers to defsig_rtmem_inner.o(.text) for __rt_SIGRTMEM_inner
+    defsig_rtmem_outer.o(.text) refers to defsig_exit.o(.text) for __sig_exit
+    defsig_rtmem_formal.o(.text) refers to rt_raise.o(.text) for __rt_raise
+    rt_raise.o(.text) refers to __raise.o(.text) for __raise
+    rt_raise.o(.text) refers to sys_exit.o(.text) for _sys_exit
+    defsig_exit.o(.text) refers to sys_exit.o(.text) for _sys_exit
+    defsig_rtmem_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    __raise.o(.text) refers to defsig.o(CL$$defsig) for __default_signal_handler
+    defsig_general.o(.text) refers to sys_wrch.o(.text) for _ttywrch
+    sys_wrch.o(.text) refers (Special) to use_no_semi.o(.text) for __I$use$semihosting
+    sys_wrch.o(.text) refers (Special) to indicate_semi.o(.text) for __semihosting_library_function
+    defsig.o(CL$$defsig) refers to defsig_rtmem_inner.o(.text) for __rt_SIGRTMEM_inner
+    defsig_abrt_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_fpe_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_rtred_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_stak_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_pvfn_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_cppl_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_segv_inner.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+    defsig_other.o(.text) refers to defsig_general.o(.text) for __default_signal_display
+
+
+==============================================================================
+
+Removing Unused input sections from the image.
+
+    Removing main.o(i.Beep_IsActive), (12 bytes).
+    Removing main.o(i.Delay), (14 bytes).
+    Removing main.o(i.Display_SetRaw), (28 bytes).
+    Removing main.o(i.FSM_GetBlinkMask), (12 bytes).
+    Removing main.o(i.NTP_SetUnsynced), (28 bytes).
+    Removing main.o(i.Tick_GetMs), (12 bytes).
+    Removing system_tm4c129.o(.rev16_text), (4 bytes).
+    Removing system_tm4c129.o(.revsh_text), (4 bytes).
+    Removing system_tm4c129.o(.rrx_text), (6 bytes).
+    Removing system_tm4c129.o(i.SystemCoreClockUpdate), (16 bytes).
+    Removing gpio.o(i.GPIOADCTriggerDisable), (14 bytes).
+    Removing gpio.o(i.GPIOADCTriggerEnable), (12 bytes).
+    Removing gpio.o(i.GPIODMATriggerDisable), (14 bytes).
+    Removing gpio.o(i.GPIODMATriggerEnable), (12 bytes).
+    Removing gpio.o(i.GPIODirModeGet), (34 bytes).
+    Removing gpio.o(i.GPIOIntClear), (6 bytes).
+    Removing gpio.o(i.GPIOIntDisable), (14 bytes).
+    Removing gpio.o(i.GPIOIntEnable), (12 bytes).
+    Removing gpio.o(i.GPIOIntRegister), (26 bytes).
+    Removing gpio.o(i.GPIOIntRegisterPin), (30 bytes).
+    Removing gpio.o(i.GPIOIntStatus), (14 bytes).
+    Removing gpio.o(i.GPIOIntTypeGet), (68 bytes).
+    Removing gpio.o(i.GPIOIntTypeSet), (80 bytes).
+    Removing gpio.o(i.GPIOIntUnregister), (22 bytes).
+    Removing gpio.o(i.GPIOIntUnregisterPin), (26 bytes).
+    Removing gpio.o(i.GPIOPadConfigGet), (204 bytes).
+    Removing gpio.o(i.GPIOPinTypeADC), (28 bytes).
+    Removing gpio.o(i.GPIOPinTypeCAN), (28 bytes).
+    Removing gpio.o(i.GPIOPinTypeComparator), (28 bytes).
+    Removing gpio.o(i.GPIOPinTypeComparatorOutput), (28 bytes).
+    Removing gpio.o(i.GPIOPinTypeDIVSCLK), (28 bytes).
+    Removing gpio.o(i.GPIOPinTypeEPI), (28 bytes).
+    Removing gpio.o(i.GPIOPinTypeEthernetLED), (28 bytes).
+    Removing gpio.o(i.GPIOPinTypeEthernetMII), (28 bytes).
+    Removing gpio.o(i.GPIOPinTypeGPIOOutputOD), (28 bytes).
+    Removing gpio.o(i.GPIOPinTypeHibernateRTCCLK), (28 bytes).
+    Removing gpio.o(i.GPIOPinTypeLCD), (28 bytes).
+    Removing gpio.o(i.GPIOPinTypeOneWire), (28 bytes).
+    Removing gpio.o(i.GPIOPinTypePWM), (28 bytes).
+    Removing gpio.o(i.GPIOPinTypeQEI), (28 bytes).
+    Removing gpio.o(i.GPIOPinTypeSSI), (28 bytes).
+    Removing gpio.o(i.GPIOPinTypeTimer), (28 bytes).
+    Removing gpio.o(i.GPIOPinTypeTrace), (28 bytes).
+    Removing gpio.o(i.GPIOPinTypeUSBAnalog), (28 bytes).
+    Removing gpio.o(i.GPIOPinTypeUSBDigital), (28 bytes).
+    Removing gpio.o(i.GPIOPinTypeWakeHigh), (30 bytes).
+    Removing gpio.o(i.GPIOPinTypeWakeLow), (30 bytes).
+    Removing gpio.o(i.GPIOPinWakeStatus), (6 bytes).
+    Removing gpio.o(i._GPIOIntNumberGet), (80 bytes).
+    Removing i2c.o(i.I2CFIFODataGet), (16 bytes).
+    Removing i2c.o(i.I2CFIFODataGetNonBlocking), (24 bytes).
+    Removing i2c.o(i.I2CFIFODataPut), (16 bytes).
+    Removing i2c.o(i.I2CFIFODataPutNonBlocking), (20 bytes).
+    Removing i2c.o(i.I2CFIFOStatus), (6 bytes).
+    Removing i2c.o(i.I2CIntRegister), (96 bytes).
+    Removing i2c.o(i.I2CIntUnregister), (96 bytes).
+    Removing i2c.o(i.I2CLoopbackEnable), (10 bytes).
+    Removing i2c.o(i.I2CMasterBurstCountGet), (4 bytes).
+    Removing i2c.o(i.I2CMasterBurstLengthSet), (4 bytes).
+    Removing i2c.o(i.I2CMasterBusBusy), (12 bytes).
+    Removing i2c.o(i.I2CMasterDisable), (10 bytes).
+    Removing i2c.o(i.I2CMasterGlitchFilterConfigSet), (84 bytes).
+    Removing i2c.o(i.I2CMasterIntClear), (8 bytes).
+    Removing i2c.o(i.I2CMasterIntClearEx), (4 bytes).
+    Removing i2c.o(i.I2CMasterIntDisable), (6 bytes).
+    Removing i2c.o(i.I2CMasterIntDisableEx), (10 bytes).
+    Removing i2c.o(i.I2CMasterIntEnable), (6 bytes).
+    Removing i2c.o(i.I2CMasterIntEnableEx), (8 bytes).
+    Removing i2c.o(i.I2CMasterIntStatus), (24 bytes).
+    Removing i2c.o(i.I2CMasterIntStatusEx), (10 bytes).
+    Removing i2c.o(i.I2CMasterLineStateGet), (4 bytes).
+    Removing i2c.o(i.I2CMasterTimeoutSet), (4 bytes).
+    Removing i2c.o(i.I2CRxFIFOConfigSet), (22 bytes).
+    Removing i2c.o(i.I2CRxFIFOFlush), (14 bytes).
+    Removing i2c.o(i.I2CSlaveACKOverride), (22 bytes).
+    Removing i2c.o(i.I2CSlaveACKValueSet), (22 bytes).
+    Removing i2c.o(i.I2CSlaveAddressSet), (24 bytes).
+    Removing i2c.o(i.I2CSlaveDataGet), (6 bytes).
+    Removing i2c.o(i.I2CSlaveDataPut), (6 bytes).
+    Removing i2c.o(i.I2CSlaveDisable), (16 bytes).
+    Removing i2c.o(i.I2CSlaveEnable), (16 bytes).
+    Removing i2c.o(i.I2CSlaveFIFODisable), (8 bytes).
+    Removing i2c.o(i.I2CSlaveFIFOEnable), (10 bytes).
+    Removing i2c.o(i.I2CSlaveInit), (20 bytes).
+    Removing i2c.o(i.I2CSlaveIntClear), (8 bytes).
+    Removing i2c.o(i.I2CSlaveIntClearEx), (6 bytes).
+    Removing i2c.o(i.I2CSlaveIntDisable), (14 bytes).
+    Removing i2c.o(i.I2CSlaveIntDisableEx), (14 bytes).
+    Removing i2c.o(i.I2CSlaveIntEnable), (14 bytes).
+    Removing i2c.o(i.I2CSlaveIntEnableEx), (12 bytes).
+    Removing i2c.o(i.I2CSlaveIntStatus), (28 bytes).
+    Removing i2c.o(i.I2CSlaveIntStatusEx), (14 bytes).
+    Removing i2c.o(i.I2CSlaveStatus), (6 bytes).
+    Removing i2c.o(i.I2CTxFIFOConfigSet), (24 bytes).
+    Removing i2c.o(i.I2CTxFIFOFlush), (14 bytes).
+    Removing i2c.o(.constdata), (128 bytes).
+    Removing interrupt.o(i.IntDisable), (100 bytes).
+    Removing interrupt.o(i.IntIsEnabled), (96 bytes).
+    Removing interrupt.o(i.IntMasterDisable), (14 bytes).
+    Removing interrupt.o(i.IntPendClear), (68 bytes).
+    Removing interrupt.o(i.IntPendSet), (84 bytes).
+    Removing interrupt.o(i.IntPriorityGet), (28 bytes).
+    Removing interrupt.o(i.IntPriorityGroupingGet), (36 bytes).
+    Removing interrupt.o(i.IntPriorityGroupingSet), (28 bytes).
+    Removing interrupt.o(i.IntPriorityMaskGet), (4 bytes).
+    Removing interrupt.o(i.IntPriorityMaskSet), (4 bytes).
+    Removing interrupt.o(i.IntRegister), (52 bytes).
+    Removing interrupt.o(i.IntTrigger), (12 bytes).
+    Removing interrupt.o(i.IntUnregister), (20 bytes).
+    Removing interrupt.o(i._IntDefaultHandler), (2 bytes).
+    Removing interrupt.o(vtable), (620 bytes).
+    Removing sysctl.o(.emb_text), (6 bytes).
+    Removing sysctl.o(i.SysCtlAltClkConfig), (12 bytes).
+    Removing sysctl.o(i.SysCtlClockGet), (340 bytes).
+    Removing sysctl.o(i.SysCtlClockOutConfig), (20 bytes).
+    Removing sysctl.o(i.SysCtlClockSet), (288 bytes).
+    Removing sysctl.o(i.SysCtlDeepSleep), (32 bytes).
+    Removing sysctl.o(i.SysCtlDeepSleepClockConfigSet), (112 bytes).
+    Removing sysctl.o(i.SysCtlDeepSleepClockSet), (12 bytes).
+    Removing sysctl.o(i.SysCtlDeepSleepPowerSet), (12 bytes).
+    Removing sysctl.o(i.SysCtlFlashSectorSizeGet), (56 bytes).
+    Removing sysctl.o(i.SysCtlFlashSizeGet), (56 bytes).
+    Removing sysctl.o(i.SysCtlGPIOAHBDisable), (28 bytes).
+    Removing sysctl.o(i.SysCtlGPIOAHBEnable), (24 bytes).
+    Removing sysctl.o(i.SysCtlIntClear), (12 bytes).
+    Removing sysctl.o(i.SysCtlIntDisable), (16 bytes).
+    Removing sysctl.o(i.SysCtlIntEnable), (16 bytes).
+    Removing sysctl.o(i.SysCtlIntRegister), (20 bytes).
+    Removing sysctl.o(i.SysCtlIntStatus), (16 bytes).
+    Removing sysctl.o(i.SysCtlIntUnregister), (18 bytes).
+    Removing sysctl.o(i.SysCtlLDODeepSleepGet), (12 bytes).
+    Removing sysctl.o(i.SysCtlLDODeepSleepSet), (12 bytes).
+    Removing sysctl.o(i.SysCtlLDOSleepGet), (12 bytes).
+    Removing sysctl.o(i.SysCtlLDOSleepSet), (12 bytes).
+    Removing sysctl.o(i.SysCtlMOSCConfigSet), (12 bytes).
+    Removing sysctl.o(i.SysCtlNMIClear), (16 bytes).
+    Removing sysctl.o(i.SysCtlNMIStatus), (12 bytes).
+    Removing sysctl.o(i.SysCtlPIOSCCalibrate), (76 bytes).
+    Removing sysctl.o(i.SysCtlPWMClockGet), (24 bytes).
+    Removing sysctl.o(i.SysCtlPWMClockSet), (20 bytes).
+    Removing sysctl.o(i.SysCtlPeripheralClockGating), (68 bytes).
+    Removing sysctl.o(i.SysCtlPeripheralDeepSleepDisable), (40 bytes).
+    Removing sysctl.o(i.SysCtlPeripheralDeepSleepEnable), (40 bytes).
+    Removing sysctl.o(i.SysCtlPeripheralDisable), (40 bytes).
+    Removing sysctl.o(i.SysCtlPeripheralPowerOff), (40 bytes).
+    Removing sysctl.o(i.SysCtlPeripheralPowerOn), (40 bytes).
+    Removing sysctl.o(i.SysCtlPeripheralPresent), (44 bytes).
+    Removing sysctl.o(i.SysCtlPeripheralReset), (60 bytes).
+    Removing sysctl.o(i.SysCtlPeripheralSleepDisable), (40 bytes).
+    Removing sysctl.o(i.SysCtlPeripheralSleepEnable), (40 bytes).
+    Removing sysctl.o(i.SysCtlReset), (16 bytes).
+    Removing sysctl.o(i.SysCtlResetBehaviorGet), (12 bytes).
+    Removing sysctl.o(i.SysCtlResetBehaviorSet), (12 bytes).
+    Removing sysctl.o(i.SysCtlResetCauseClear), (16 bytes).
+    Removing sysctl.o(i.SysCtlResetCauseGet), (12 bytes).
+    Removing sysctl.o(i.SysCtlSRAMSizeGet), (16 bytes).
+    Removing sysctl.o(i.SysCtlSleep), (4 bytes).
+    Removing sysctl.o(i.SysCtlSleepPowerSet), (12 bytes).
+    Removing sysctl.o(i.SysCtlUSBPLLDisable), (16 bytes).
+    Removing sysctl.o(i.SysCtlUSBPLLEnable), (16 bytes).
+    Removing sysctl.o(i.SysCtlVCOGet), (120 bytes).
+    Removing sysctl.o(i.SysCtlVoltageEventClear), (16 bytes).
+    Removing sysctl.o(i.SysCtlVoltageEventConfig), (12 bytes).
+    Removing sysctl.o(i.SysCtlVoltageEventStatus), (12 bytes).
+    Removing systick.o(i.SysTickDisable), (14 bytes).
+    Removing systick.o(i.SysTickIntDisable), (14 bytes).
+    Removing systick.o(i.SysTickIntRegister), (24 bytes).
+    Removing systick.o(i.SysTickIntUnregister), (18 bytes).
+    Removing systick.o(i.SysTickPeriodGet), (10 bytes).
+    Removing systick.o(i.SysTickValueGet), (8 bytes).
+    Removing uart.o(i.UART9BitAddrSend), (38 bytes).
+    Removing uart.o(i.UART9BitAddrSet), (10 bytes).
+    Removing uart.o(i.UART9BitDisable), (14 bytes).
+    Removing uart.o(i.UART9BitEnable), (14 bytes).
+    Removing uart.o(i.UARTBreakCtl), (18 bytes).
+    Removing uart.o(i.UARTBusy), (8 bytes).
+    Removing uart.o(i.UARTCharGet), (12 bytes).
+    Removing uart.o(i.UARTCharPutNonBlocking), (16 bytes).
+    Removing uart.o(i.UARTClockSourceGet), (6 bytes).
+    Removing uart.o(i.UARTClockSourceSet), (6 bytes).
+    Removing uart.o(i.UARTConfigGetExpClk), (46 bytes).
+    Removing uart.o(i.UARTDMADisable), (10 bytes).
+    Removing uart.o(i.UARTDMAEnable), (8 bytes).
+    Removing uart.o(i.UARTDisable), (30 bytes).
+    Removing uart.o(i.UARTDisableSIR), (10 bytes).
+    Removing uart.o(i.UARTEnableSIR), (18 bytes).
+    Removing uart.o(i.UARTFIFODisable), (10 bytes).
+    Removing uart.o(i.UARTFIFOLevelGet), (16 bytes).
+    Removing uart.o(i.UARTFIFOLevelSet), (6 bytes).
+    Removing uart.o(i.UARTFlowControlGet), (8 bytes).
+    Removing uart.o(i.UARTFlowControlSet), (12 bytes).
+    Removing uart.o(i.UARTIntDisable), (10 bytes).
+    Removing uart.o(i.UARTIntRegister), (88 bytes).
+    Removing uart.o(i.UARTIntUnregister), (88 bytes).
+    Removing uart.o(i.UARTLoopbackEnable), (10 bytes).
+    Removing uart.o(i.UARTModemControlClear), (14 bytes).
+    Removing uart.o(i.UARTModemControlGet), (8 bytes).
+    Removing uart.o(i.UARTModemControlSet), (12 bytes).
+    Removing uart.o(i.UARTModemStatusGet), (10 bytes).
+    Removing uart.o(i.UARTParityModeGet), (8 bytes).
+    Removing uart.o(i.UARTParityModeSet), (12 bytes).
+    Removing uart.o(i.UARTRxErrorClear), (6 bytes).
+    Removing uart.o(i.UARTRxErrorGet), (8 bytes).
+    Removing uart.o(i.UARTSmartCardDisable), (10 bytes).
+    Removing uart.o(i.UARTSmartCardEnable), (22 bytes).
+    Removing uart.o(i.UARTSpaceAvail), (10 bytes).
+    Removing uart.o(i.UARTTxIntModeGet), (8 bytes).
+    Removing uart.o(i.UARTTxIntModeSet), (12 bytes).
+    Removing uart.o(.constdata), (128 bytes).
+
+209 unused section(s) (total 6436 bytes) removed from the image.
+
+==============================================================================
+
+Image Symbol Table
+
+    Local Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    RESET                                    0x00000000   Section      512  startup_tm4c129.o(RESET)
+    ../clib/angel/boardlib.s                 0x00000000   Number         0  boardinit1.o ABSOLUTE
+    ../clib/angel/boardlib.s                 0x00000000   Number         0  boardshut.o ABSOLUTE
+    ../clib/angel/boardlib.s                 0x00000000   Number         0  boardinit2.o ABSOLUTE
+    ../clib/angel/boardlib.s                 0x00000000   Number         0  boardinit3.o ABSOLUTE
+    ../clib/angel/handlers.s                 0x00000000   Number         0  __scatter_zi.o ABSOLUTE
+    ../clib/angel/handlers.s                 0x00000000   Number         0  __scatter_copy.o ABSOLUTE
+    ../clib/angel/kernel.s                   0x00000000   Number         0  __rtentry2.o ABSOLUTE
+    ../clib/angel/kernel.s                   0x00000000   Number         0  rtexit.o ABSOLUTE
+    ../clib/angel/kernel.s                   0x00000000   Number         0  __rtentry.o ABSOLUTE
+    ../clib/angel/kernel.s                   0x00000000   Number         0  __rtentry4.o ABSOLUTE
+    ../clib/angel/kernel.s                   0x00000000   Number         0  rtexit2.o ABSOLUTE
+    ../clib/angel/rt.s                       0x00000000   Number         0  rt_raise.o ABSOLUTE
+    ../clib/angel/scatter.s                  0x00000000   Number         0  __scatter.o ABSOLUTE
+    ../clib/angel/startup.s                  0x00000000   Number         0  __main.o ABSOLUTE
+    ../clib/angel/sys.s                      0x00000000   Number         0  libspace.o ABSOLUTE
+    ../clib/angel/sys.s                      0x00000000   Number         0  use_no_semi.o ABSOLUTE
+    ../clib/angel/sys.s                      0x00000000   Number         0  indicate_semi.o ABSOLUTE
+    ../clib/angel/sys.s                      0x00000000   Number         0  sys_stackheap_outer.o ABSOLUTE
+    ../clib/angel/sysapp.c                   0x00000000   Number         0  sys_wrch.o ABSOLUTE
+    ../clib/angel/sysapp.c                   0x00000000   Number         0  sys_exit.o ABSOLUTE
+    ../clib/angel/sysapp.c                   0x00000000   Number         0  sys_command.o ABSOLUTE
+    ../clib/armsys.c                         0x00000000   Number         0  _get_argv_nomalloc.o ABSOLUTE
+    ../clib/armsys.c                         0x00000000   Number         0  argv_veneer.o ABSOLUTE
+    ../clib/armsys.c                         0x00000000   Number         0  argv_veneer.o ABSOLUTE
+    ../clib/armsys.c                         0x00000000   Number         0  no_argv.o ABSOLUTE
+    ../clib/heapalloc.c                      0x00000000   Number         0  hrguard.o ABSOLUTE
+    ../clib/heapaux.c                        0x00000000   Number         0  heapauxi.o ABSOLUTE
+    ../clib/libinit.s                        0x00000000   Number         0  libinit2.o ABSOLUTE
+    ../clib/libinit.s                        0x00000000   Number         0  libshutdown2.o ABSOLUTE
+    ../clib/libinit.s                        0x00000000   Number         0  libshutdown.o ABSOLUTE
+    ../clib/libinit.s                        0x00000000   Number         0  libinit.o ABSOLUTE
+    ../clib/memcpset.s                       0x00000000   Number         0  rt_memclr_w.o ABSOLUTE
+    ../clib/memcpset.s                       0x00000000   Number         0  strcmpv7m.o ABSOLUTE
+    ../clib/memcpset.s                       0x00000000   Number         0  rt_memclr.o ABSOLUTE
+    ../clib/memcpset.s                       0x00000000   Number         0  strncpy.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_stak_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_cppl_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_segv_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_other.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_pvfn_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_rtmem_outer.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_rtmem_formal.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_exit.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_rtmem_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  __raise.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_general.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_abrt_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_fpe_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_rtred_inner.o ABSOLUTE
+    ../clib/signal.s                         0x00000000   Number         0  defsig.o ABSOLUTE
+    ../clib/stdlib.c                         0x00000000   Number         0  exit.o ABSOLUTE
+    ../fplib/fpinit.s                        0x00000000   Number         0  fpinit.o ABSOLUTE
+    RTE\Device\TM4C1294NCPDT\startup_TM4C129.s 0x00000000   Number         0  startup_tm4c129.o ABSOLUTE
+    RTE\Device\TM4C1294NCPDT\system_TM4C129.c 0x00000000   Number         0  system_tm4c129.o ABSOLUTE
+    RTE\\Device\\TM4C1294NCPDT\\system_TM4C129.c 0x00000000   Number         0  system_tm4c129.o ABSOLUTE
+    cpu.c                                    0x00000000   Number         0  cpu.o ABSOLUTE
+    cpu.c                                    0x00000000   Number         0  cpu.o ABSOLUTE
+    dc.s                                     0x00000000   Number         0  dc.o ABSOLUTE
+    gpio.c                                   0x00000000   Number         0  gpio.o ABSOLUTE
+    i2c.c                                    0x00000000   Number         0  i2c.o ABSOLUTE
+    interrupt.c                              0x00000000   Number         0  interrupt.o ABSOLUTE
+    main.c                                   0x00000000   Number         0  main.o ABSOLUTE
+    sysctl.c                                 0x00000000   Number         0  sysctl.o ABSOLUTE
+    sysctl.c                                 0x00000000   Number         0  sysctl.o ABSOLUTE
+    systick.c                                0x00000000   Number         0  systick.o ABSOLUTE
+    uart.c                                   0x00000000   Number         0  uart.o ABSOLUTE
+    !!!main                                  0x00000200   Section        8  __main.o(!!!main)
+    !!!scatter                               0x00000208   Section       52  __scatter.o(!!!scatter)
+    !!handler_copy                           0x0000023c   Section       26  __scatter_copy.o(!!handler_copy)
+    !!handler_zi                             0x00000258   Section       28  __scatter_zi.o(!!handler_zi)
+    .ARM.Collect$$libinit$$00000000          0x00000274   Section        2  libinit.o(.ARM.Collect$$libinit$$00000000)
+    .ARM.Collect$$libinit$$00000001          0x00000276   Section        4  libinit2.o(.ARM.Collect$$libinit$$00000001)
+    .ARM.Collect$$libinit$$00000004          0x0000027a   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000004)
+    .ARM.Collect$$libinit$$0000000A          0x0000027a   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000000A)
+    .ARM.Collect$$libinit$$0000000C          0x0000027a   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000000C)
+    .ARM.Collect$$libinit$$0000000E          0x0000027a   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000000E)
+    .ARM.Collect$$libinit$$00000011          0x0000027a   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000011)
+    .ARM.Collect$$libinit$$00000013          0x0000027a   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000013)
+    .ARM.Collect$$libinit$$00000015          0x0000027a   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000015)
+    .ARM.Collect$$libinit$$00000017          0x0000027a   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000017)
+    .ARM.Collect$$libinit$$00000019          0x0000027a   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000019)
+    .ARM.Collect$$libinit$$0000001B          0x0000027a   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000001B)
+    .ARM.Collect$$libinit$$0000001D          0x0000027a   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000001D)
+    .ARM.Collect$$libinit$$0000001F          0x0000027a   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000001F)
+    .ARM.Collect$$libinit$$00000021          0x0000027a   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000021)
+    .ARM.Collect$$libinit$$00000023          0x0000027a   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000023)
+    .ARM.Collect$$libinit$$00000025          0x0000027a   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000025)
+    .ARM.Collect$$libinit$$0000002C          0x0000027a   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000002C)
+    .ARM.Collect$$libinit$$0000002E          0x0000027a   Section        0  libinit2.o(.ARM.Collect$$libinit$$0000002E)
+    .ARM.Collect$$libinit$$00000030          0x0000027a   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000030)
+    .ARM.Collect$$libinit$$00000032          0x0000027a   Section        0  libinit2.o(.ARM.Collect$$libinit$$00000032)
+    .ARM.Collect$$libinit$$00000033          0x0000027a   Section        2  libinit2.o(.ARM.Collect$$libinit$$00000033)
+    .ARM.Collect$$libshutdown$$00000000      0x0000027c   Section        2  libshutdown.o(.ARM.Collect$$libshutdown$$00000000)
+    .ARM.Collect$$libshutdown$$00000002      0x0000027e   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000002)
+    .ARM.Collect$$libshutdown$$00000004      0x0000027e   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000004)
+    .ARM.Collect$$libshutdown$$00000007      0x0000027e   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000007)
+    .ARM.Collect$$libshutdown$$0000000A      0x0000027e   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000A)
+    .ARM.Collect$$libshutdown$$0000000C      0x0000027e   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000C)
+    .ARM.Collect$$libshutdown$$0000000F      0x0000027e   Section        0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000F)
+    .ARM.Collect$$libshutdown$$00000010      0x0000027e   Section        2  libshutdown2.o(.ARM.Collect$$libshutdown$$00000010)
+    .ARM.Collect$$rtentry$$00000000          0x00000280   Section        0  __rtentry.o(.ARM.Collect$$rtentry$$00000000)
+    .ARM.Collect$$rtentry$$00000002          0x00000280   Section        0  __rtentry2.o(.ARM.Collect$$rtentry$$00000002)
+    .ARM.Collect$$rtentry$$00000004          0x00000280   Section        6  __rtentry4.o(.ARM.Collect$$rtentry$$00000004)
+    .ARM.Collect$$rtentry$$00000009          0x00000286   Section        0  __rtentry2.o(.ARM.Collect$$rtentry$$00000009)
+    .ARM.Collect$$rtentry$$0000000A          0x00000286   Section        4  __rtentry2.o(.ARM.Collect$$rtentry$$0000000A)
+    .ARM.Collect$$rtentry$$0000000C          0x0000028a   Section        0  __rtentry2.o(.ARM.Collect$$rtentry$$0000000C)
+    .ARM.Collect$$rtentry$$0000000D          0x0000028a   Section        8  __rtentry2.o(.ARM.Collect$$rtentry$$0000000D)
+    .ARM.Collect$$rtexit$$00000000           0x00000292   Section        2  rtexit.o(.ARM.Collect$$rtexit$$00000000)
+    .ARM.Collect$$rtexit$$00000002           0x00000294   Section        0  rtexit2.o(.ARM.Collect$$rtexit$$00000002)
+    .ARM.Collect$$rtexit$$00000003           0x00000294   Section        4  rtexit2.o(.ARM.Collect$$rtexit$$00000003)
+    .ARM.Collect$$rtexit$$00000004           0x00000298   Section        6  rtexit2.o(.ARM.Collect$$rtexit$$00000004)
+    .emb_text                                0x000002a0   Section       38  cpu.o(.emb_text)
+    $v0                                      0x000002a0   Number         0  cpu.o(.emb_text)
+    .text                                    0x000002c8   Section      300  startup_tm4c129.o(.text)
+    $v0                                      0x000002c8   Number         0  startup_tm4c129.o(.text)
+    .text                                    0x000003f4   Section       78  rt_memclr_w.o(.text)
+    .text                                    0x00000442   Section       86  strncpy.o(.text)
+    .text                                    0x00000498   Section      128  strcmpv7m.o(.text)
+    .text                                    0x00000518   Section        0  heapauxi.o(.text)
+    .text                                    0x0000051e   Section       68  rt_memclr.o(.text)
+    .text                                    0x00000562   Section       74  sys_stackheap_outer.o(.text)
+    .text                                    0x000005ac   Section        0  exit.o(.text)
+    .text                                    0x000005c0   Section        8  libspace.o(.text)
+    .text                                    0x000005c8   Section        0  sys_exit.o(.text)
+    .text                                    0x000005d4   Section        2  use_no_semi.o(.text)
+    .text                                    0x000005d6   Section        0  indicate_semi.o(.text)
+    i.Beep_AlarmStart                        0x000005d8   Section        0  main.o(i.Beep_AlarmStart)
+    i.Beep_AlarmStop                         0x00000610   Section        0  main.o(i.Beep_AlarmStop)
+    i.Beep_Init                              0x00000618   Section        0  main.o(i.Beep_Init)
+    i.Beep_Off                               0x0000066c   Section        0  main.o(i.Beep_Off)
+    i.Beep_On                                0x00000688   Section        0  main.o(i.Beep_On)
+    i.Beep_Start                             0x000006a4   Section        0  main.o(i.Beep_Start)
+    i.Beep_Stop                              0x000006ec   Section        0  main.o(i.Beep_Stop)
+    i.Beep_Task                              0x00000720   Section        0  main.o(i.Beep_Task)
+    i.Boot_Init                              0x0000079c   Section        0  main.o(i.Boot_Init)
+    i.Boot_IsDone                            0x000007a4   Section        0  main.o(i.Boot_IsDone)
+    i.Boot_Reset                             0x000007b0   Section        0  main.o(i.Boot_Reset)
+    i.Boot_Run                               0x000007d8   Section        0  main.o(i.Boot_Run)
+    i.Clock_AlarmStop                        0x000009e0   Section        0  main.o(i.Clock_AlarmStop)
+    i.Clock_CheckDate                        0x00000a08   Section        0  main.o(i.Clock_CheckDate)
+    i.Clock_CheckTime                        0x00000a64   Section        0  main.o(i.Clock_CheckTime)
+    i.Clock_Display                          0x00000a8e   Section        0  main.o(i.Clock_Display)
+    i.Clock_DisplayToggle                    0x00000ab0   Section        0  main.o(i.Clock_DisplayToggle)
+    i.Clock_FormatTime                       0x00000ac8   Section        0  main.o(i.Clock_FormatTime)
+    i.Clock_GetMonthDays                     0x00000be8   Section        0  main.o(i.Clock_GetMonthDays)
+    i.Clock_Init                             0x00000c18   Section        0  main.o(i.Clock_Init)
+    i.Clock_IsLeapYear                       0x00000c84   Section        0  main.o(i.Clock_IsLeapYear)
+    i.Clock_SetAlarm                         0x00000cc0   Section        0  main.o(i.Clock_SetAlarm)
+    i.Clock_SetDate                          0x00000cf4   Section        0  main.o(i.Clock_SetDate)
+    i.Clock_SetTime                          0x00000d18   Section        0  main.o(i.Clock_SetTime)
+    i.Clock_Task                             0x00000d3c   Section        0  main.o(i.Clock_Task)
+    i.Clock_Tick1s                           0x00000d8c   Section        0  main.o(i.Clock_Tick1s)
+    i.Convert_Name2Num                       0x00000eac   Section        0  main.o(i.Convert_Name2Num)
+    Convert_Name2Num                         0x00000ead   Thumb Code   148  main.o(i.Convert_Name2Num)
+    i.Display_CharToSeg                      0x00000f88   Section        0  main.o(i.Display_CharToSeg)
+    i.Display_GetDpBitmap                    0x000010e4   Section        0  main.o(i.Display_GetDpBitmap)
+    i.Display_GetStr                         0x00001190   Section        0  main.o(i.Display_GetStr)
+    i.Display_Init                           0x0000125c   Section        0  main.o(i.Display_Init)
+    i.Display_Refresh                        0x00001280   Section        0  main.o(i.Display_Refresh)
+    i.Display_SetFormat                      0x00001440   Section        0  main.o(i.Display_SetFormat)
+    i.Display_SetOn                          0x00001460   Section        0  main.o(i.Display_SetOn)
+    i.Display_SetStr                         0x000014a0   Section        0  main.o(i.Display_SetStr)
+    i.Display_ToggleFormat                   0x000015ac   Section        0  main.o(i.Display_ToggleFormat)
+    i.FSM_AddField                           0x000015c8   Section        0  main.o(i.FSM_AddField)
+    i.FSM_Enter                              0x0000176c   Section        0  main.o(i.FSM_Enter)
+    FSM_Enter                                0x0000176d   Thumb Code    70  main.o(i.FSM_Enter)
+    i.FSM_ExitCancel                         0x000017dc   Section        0  main.o(i.FSM_ExitCancel)
+    i.FSM_ExitSave                           0x00001808   Section        0  main.o(i.FSM_ExitSave)
+    i.FSM_HandleKey                          0x0000188c   Section        0  main.o(i.FSM_HandleKey)
+    i.FSM_Init                               0x00001990   Section        0  main.o(i.FSM_Init)
+    i.FSM_IsEditing                          0x000019c4   Section        0  main.o(i.FSM_IsEditing)
+    i.FSM_Task                               0x000019d8   Section        0  main.o(i.FSM_Task)
+    i.FSM_UpdateDisplay                      0x00001a00   Section        0  main.o(i.FSM_UpdateDisplay)
+    FSM_UpdateDisplay                        0x00001a01   Thumb Code   640  main.o(i.FSM_UpdateDisplay)
+    i.GPIODirModeSet                         0x00001c9c   Section        0  gpio.o(i.GPIODirModeSet)
+    i.GPIOPadConfigSet                       0x00001cc4   Section        0  gpio.o(i.GPIOPadConfigSet)
+    i.GPIOPinConfigure                       0x00001dfc   Section        0  gpio.o(i.GPIOPinConfigure)
+    i.GPIOPinRead                            0x00001e40   Section        0  gpio.o(i.GPIOPinRead)
+    i.GPIOPinTypeGPIOInput                   0x00001e46   Section        0  gpio.o(i.GPIOPinTypeGPIOInput)
+    i.GPIOPinTypeGPIOOutput                  0x00001e62   Section        0  gpio.o(i.GPIOPinTypeGPIOOutput)
+    i.GPIOPinTypeI2C                         0x00001e7e   Section        0  gpio.o(i.GPIOPinTypeI2C)
+    i.GPIOPinTypeI2CSCL                      0x00001e9a   Section        0  gpio.o(i.GPIOPinTypeI2CSCL)
+    i.GPIOPinTypeUART                        0x00001eb6   Section        0  gpio.o(i.GPIOPinTypeUART)
+    i.GPIOPinWrite                           0x00001ed2   Section        0  gpio.o(i.GPIOPinWrite)
+    i.I2C0_ReadByte                          0x00001ed8   Section        0  main.o(i.I2C0_ReadByte)
+    i.I2C0_WriteByte                         0x00001f64   Section        0  main.o(i.I2C0_WriteByte)
+    i.I2CMasterBusy                          0x00001fe0   Section        0  i2c.o(i.I2CMasterBusy)
+    i.I2CMasterControl                       0x00001fec   Section        0  i2c.o(i.I2CMasterControl)
+    i.I2CMasterDataGet                       0x00001ff0   Section        0  i2c.o(i.I2CMasterDataGet)
+    i.I2CMasterDataPut                       0x00001ff4   Section        0  i2c.o(i.I2CMasterDataPut)
+    i.I2CMasterEnable                        0x00001ff8   Section        0  i2c.o(i.I2CMasterEnable)
+    i.I2CMasterErr                           0x00002002   Section        0  i2c.o(i.I2CMasterErr)
+    i.I2CMasterInitExpClk                    0x0000201c   Section        0  i2c.o(i.I2CMasterInitExpClk)
+    i.I2CMasterSlaveAddrSet                  0x00002070   Section        0  i2c.o(i.I2CMasterSlaveAddrSet)
+    i.Init                                   0x00002078   Section        0  main.o(i.Init)
+    i.IntEnable                              0x000020bc   Section        0  interrupt.o(i.IntEnable)
+    i.IntMasterEnable                        0x00002120   Section        0  interrupt.o(i.IntMasterEnable)
+    i.IntPrioritySet                         0x00002130   Section        0  interrupt.o(i.IntPrioritySet)
+    i.Key_GetEvent                           0x00002158   Section        0  main.o(i.Key_GetEvent)
+    i.Key_GetVirtual                         0x000021b8   Section        0  main.o(i.Key_GetVirtual)
+    i.Key_Init                               0x00002200   Section        0  main.o(i.Key_Init)
+    i.Key_PushEvent                          0x00002288   Section        0  main.o(i.Key_PushEvent)
+    i.Key_ReadRaw                            0x000022e4   Section        0  main.o(i.Key_ReadRaw)
+    i.Key_Scan                               0x00002384   Section        0  main.o(i.Key_Scan)
+    i.LED_GetState                           0x0000248c   Section        0  main.o(i.LED_GetState)
+    i.LED_Init                               0x00002498   Section        0  main.o(i.LED_Init)
+    i.LED_SetAlarm                           0x000024ec   Section        0  main.o(i.LED_SetAlarm)
+    i.LED_SetDirect                          0x00002500   Section        0  main.o(i.LED_SetDirect)
+    i.LED_SetEdit                            0x00002528   Section        0  main.o(i.LED_SetEdit)
+    i.LED_UartPulse                          0x00002534   Section        0  main.o(i.LED_UartPulse)
+    i.LED_Update                             0x00002548   Section        0  main.o(i.LED_Update)
+    i.Main_KeyName                           0x000026d4   Section        0  main.o(i.Main_KeyName)
+    Main_KeyName                             0x000026d5   Thumb Code    66  main.o(i.Main_KeyName)
+    i.NTP_GetSyncAgeHour                     0x00002768   Section        0  main.o(i.NTP_GetSyncAgeHour)
+    i.NTP_Init                               0x00002790   Section        0  main.o(i.NTP_Init)
+    i.NTP_SetSynced                          0x000027b4   Section        0  main.o(i.NTP_SetSynced)
+    i.NTP_ShowOver                           0x000027d8   Section        0  main.o(i.NTP_ShowOver)
+    i.NTP_ShowState                          0x00002800   Section        0  main.o(i.NTP_ShowState)
+    i.NTP_StateToStr                         0x0000289c   Section        0  main.o(i.NTP_StateToStr)
+    i.NTP_Task                               0x000028c0   Section        0  main.o(i.NTP_Task)
+    i.NTP_UpdateLed                          0x000028f0   Section        0  main.o(i.NTP_UpdateLed)
+    NTP_UpdateLed                            0x000028f1   Thumb Code    52  main.o(i.NTP_UpdateLed)
+    i.Protocol_ApplyMode                     0x00002930   Section        0  main.o(i.Protocol_ApplyMode)
+    Protocol_ApplyMode                       0x00002931   Thumb Code   114  main.o(i.Protocol_ApplyMode)
+    i.Protocol_FindChar                      0x000029b0   Section        0  main.o(i.Protocol_FindChar)
+    Protocol_FindChar                        0x000029b1   Thumb Code    32  main.o(i.Protocol_FindChar)
+    i.Protocol_HandleGet                     0x000029d0   Section        0  main.o(i.Protocol_HandleGet)
+    Protocol_HandleGet                       0x000029d1   Thumb Code   154  main.o(i.Protocol_HandleGet)
+    i.Protocol_HandleSet                     0x00002ad8   Section        0  main.o(i.Protocol_HandleSet)
+    Protocol_HandleSet                       0x00002ad9   Thumb Code   650  main.o(i.Protocol_HandleSet)
+    i.Protocol_Init                          0x00002e00   Section        0  main.o(i.Protocol_Init)
+    i.Protocol_IsNightMode                   0x00002e14   Section        0  main.o(i.Protocol_IsNightMode)
+    i.Protocol_ParseLine                     0x00002e20   Section        0  main.o(i.Protocol_ParseLine)
+    i.Protocol_SecretlySendEventLed          0x00002fc4   Section        0  main.o(i.Protocol_SecretlySendEventLed)
+    i.Protocol_Send1Second                   0x00002ff0   Section        0  main.o(i.Protocol_Send1Second)
+    i.Protocol_SendAlarm                     0x00003030   Section        0  main.o(i.Protocol_SendAlarm)
+    Protocol_SendAlarm                       0x00003031   Thumb Code   314  main.o(i.Protocol_SendAlarm)
+    i.Protocol_SendDate                      0x00003174   Section        0  main.o(i.Protocol_SendDate)
+    Protocol_SendDate                        0x00003175   Thumb Code   440  main.o(i.Protocol_SendDate)
+    i.Protocol_SendError                     0x00003334   Section        0  main.o(i.Protocol_SendError)
+    i.Protocol_SendEventAlarm                0x00003350   Section        0  main.o(i.Protocol_SendEventAlarm)
+    i.Protocol_SendEventDisp                 0x00003384   Section        0  main.o(i.Protocol_SendEventDisp)
+    i.Protocol_SendEventKey                  0x000033bc   Section        0  main.o(i.Protocol_SendEventKey)
+    i.Protocol_SendEventLed                  0x000033dc   Section        0  main.o(i.Protocol_SendEventLed)
+    i.Protocol_SendOK                        0x00003408   Section        0  main.o(i.Protocol_SendOK)
+    i.Protocol_SendPong                      0x00003418   Section        0  main.o(i.Protocol_SendPong)
+    i.Protocol_SendTime                      0x000034a8   Section        0  main.o(i.Protocol_SendTime)
+    Protocol_SendTime                        0x000034a9   Thumb Code   312  main.o(i.Protocol_SendTime)
+    i.Protocol_SetAlarm                      0x000035e8   Section        0  main.o(i.Protocol_SetAlarm)
+    Protocol_SetAlarm                        0x000035e9   Thumb Code   562  main.o(i.Protocol_SetAlarm)
+    i.Protocol_SetDate                       0x00003878   Section        0  main.o(i.Protocol_SetDate)
+    Protocol_SetDate                         0x00003879   Thumb Code   404  main.o(i.Protocol_SetDate)
+    i.Protocol_SetKey                        0x00003a30   Section        0  main.o(i.Protocol_SetKey)
+    Protocol_SetKey                          0x00003a31   Thumb Code    84  main.o(i.Protocol_SetKey)
+    i.Protocol_SetModeNight                  0x00003a94   Section        0  main.o(i.Protocol_SetModeNight)
+    Protocol_SetModeNight                    0x00003a95   Thumb Code    38  main.o(i.Protocol_SetModeNight)
+    i.Protocol_SetTime                       0x00003ac8   Section        0  main.o(i.Protocol_SetTime)
+    Protocol_SetTime                         0x00003ac9   Thumb Code   480  main.o(i.Protocol_SetTime)
+    i.Protocol_Task                          0x00003cfc   Section        0  main.o(i.Protocol_Task)
+    i.S800_I2C0_Init                         0x00003d14   Section        0  main.o(i.S800_I2C0_Init)
+    i.Scroll_Init                            0x00003db8   Section        0  main.o(i.Scroll_Init)
+    i.Scroll_IsActive                        0x00003e1c   Section        0  main.o(i.Scroll_IsActive)
+    i.Scroll_Set                             0x00003e28   Section        0  main.o(i.Scroll_Set)
+    i.Scroll_SetSpeed                        0x00003f3c   Section        0  main.o(i.Scroll_SetSpeed)
+    i.Scroll_Stop                            0x00003f4c   Section        0  main.o(i.Scroll_Stop)
+    i.Scroll_Tick                            0x00003f68   Section        0  main.o(i.Scroll_Tick)
+    i.Scroll_ToggleSpeed                     0x0000402c   Section        0  main.o(i.Scroll_ToggleSpeed)
+    i.Scroll_UpdateWindow                    0x00004060   Section        0  main.o(i.Scroll_UpdateWindow)
+    i.Serial_FinishLine                      0x000040e4   Section        0  main.o(i.Serial_FinishLine)
+    Serial_FinishLine                        0x000040e5   Thumb Code   106  main.o(i.Serial_FinishLine)
+    i.Serial_GetLine                         0x0000417c   Section        0  main.o(i.Serial_GetLine)
+    i.Serial_Init                            0x000041c0   Section        0  main.o(i.Serial_Init)
+    i.Serial_RxIsrHandler                    0x0000427c   Section        0  main.o(i.Serial_RxIsrHandler)
+    i.Serial_SecretlySendChar                0x000042dc   Section        0  main.o(i.Serial_SecretlySendChar)
+    i.Serial_SecretlySendLine                0x000042f0   Section        0  main.o(i.Serial_SecretlySendLine)
+    i.Serial_SecretlySendString              0x00004308   Section        0  main.o(i.Serial_SecretlySendString)
+    i.Serial_SendChar                        0x00004324   Section        0  main.o(i.Serial_SendChar)
+    i.Serial_SendLine                        0x0000433c   Section        0  main.o(i.Serial_SendLine)
+    i.Serial_SendString                      0x00004354   Section        0  main.o(i.Serial_SendString)
+    i.Serial_Task                            0x00004370   Section        0  main.o(i.Serial_Task)
+    i.SysCtlClockFreqSet                     0x00004454   Section        0  sysctl.o(i.SysCtlClockFreqSet)
+    i.SysCtlPeripheralEnable                 0x00004738   Section        0  sysctl.o(i.SysCtlPeripheralEnable)
+    i.SysCtlPeripheralReady                  0x00004760   Section        0  sysctl.o(i.SysCtlPeripheralReady)
+    i.SysTickEnable                          0x0000478c   Section        0  systick.o(i.SysTickEnable)
+    i.SysTickIntEnable                       0x0000479a   Section        0  systick.o(i.SysTickIntEnable)
+    i.SysTickPeriodSet                       0x000047a8   Section        0  systick.o(i.SysTickPeriodSet)
+    i.SysTick_Handler                        0x000047b4   Section        0  main.o(i.SysTick_Handler)
+    i.SystemInit                             0x00004864   Section        0  system_tm4c129.o(i.SystemInit)
+    i.Tick_Init                              0x00004884   Section        0  main.o(i.Tick_Init)
+    i.Tick_TimedOut                          0x000048e4   Section        0  main.o(i.Tick_TimedOut)
+    i.UART0_Handler                          0x00004900   Section        0  main.o(i.UART0_Handler)
+    i.UARTCharGetNonBlocking                 0x0000493c   Section        0  uart.o(i.UARTCharGetNonBlocking)
+    i.UARTCharPut                            0x0000494c   Section        0  uart.o(i.UARTCharPut)
+    i.UARTCharsAvail                         0x00004958   Section        0  uart.o(i.UARTCharsAvail)
+    i.UARTConfigSetExpClk                    0x00004962   Section        0  uart.o(i.UARTConfigSetExpClk)
+    i.UARTEnable                             0x000049d0   Section        0  uart.o(i.UARTEnable)
+    i.UARTFIFOEnable                         0x000049e4   Section        0  uart.o(i.UARTFIFOEnable)
+    i.UARTIntClear                           0x000049ee   Section        0  uart.o(i.UARTIntClear)
+    i.UARTIntEnable                          0x000049f2   Section        0  uart.o(i.UARTIntEnable)
+    i.UARTIntStatus                          0x000049fa   Section        0  uart.o(i.UARTIntStatus)
+    i.Utils_ByteToHex                        0x00004a04   Section        0  main.o(i.Utils_ByteToHex)
+    i.Utils_HexToByte                        0x00004a28   Section        0  main.o(i.Utils_HexToByte)
+    i.Utils_IsDigit                          0x00004a82   Section        0  main.o(i.Utils_IsDigit)
+    i.Utils_IsSpace                          0x00004a94   Section        0  main.o(i.Utils_IsSpace)
+    i.Utils_NextToken                        0x00004aa6   Section        0  main.o(i.Utils_NextToken)
+    i.Utils_NormalizeCmd                     0x00004b06   Section        0  main.o(i.Utils_NormalizeCmd)
+    i.Utils_StrCaseEq                        0x00004b62   Section        0  main.o(i.Utils_StrCaseEq)
+    i.Utils_StrStartsWithCase                0x00004bac   Section        0  main.o(i.Utils_StrStartsWithCase)
+    i.Utils_StrToInt                         0x00004be6   Section        0  main.o(i.Utils_StrToInt)
+    i.Utils_StrToUint                        0x00004c2e   Section        0  main.o(i.Utils_StrToUint)
+    i.Utils_ToUpper                          0x00004c5a   Section        0  main.o(i.Utils_ToUpper)
+    i.Utils_Trim                             0x00004c70   Section        0  main.o(i.Utils_Trim)
+    i.Weather_CodeToStr                      0x00004cd0   Section        0  main.o(i.Weather_CodeToStr)
+    i.Weather_GetCode                        0x00004d1c   Section        0  main.o(i.Weather_GetCode)
+    i.Weather_GetTemp                        0x00004d28   Section        0  main.o(i.Weather_GetTemp)
+    i.Weather_HasData                        0x00004d34   Section        0  main.o(i.Weather_HasData)
+    i.Weather_Init                           0x00004d40   Section        0  main.o(i.Weather_Init)
+    i.Weather_ParseCode                      0x00004d7c   Section        0  main.o(i.Weather_ParseCode)
+    i.Weather_Set                            0x00004df0   Section        0  main.o(i.Weather_Set)
+    i.Weather_Show                           0x00004e38   Section        0  main.o(i.Weather_Show)
+    i.Weather_ShowOver                       0x00004f58   Section        0  main.o(i.Weather_ShowOver)
+    i.Weather_Task                           0x00004f90   Section        0  main.o(i.Weather_Task)
+    i.Weather_UpdateLed                      0x00004fa4   Section        0  main.o(i.Weather_UpdateLed)
+    Weather_UpdateLed                        0x00004fa5   Thumb Code   104  main.o(i.Weather_UpdateLed)
+    i.main                                   0x00005028   Section        0  main.o(i.main)
+    x$fpl$fpinit                             0x000052bc   Section       10  fpinit.o(x$fpl$fpinit)
+    $v0                                      0x000052bc   Number         0  fpinit.o(x$fpl$fpinit)
+    .constdata                               0x000052c6   Section       37  main.o(.constdata)
+    display_pos_table                        0x000052c6   Data           8  main.o(.constdata)
+    month_days                               0x000052ce   Data          12  main.o(.constdata)
+    hex                                      0x000052da   Data          17  main.o(.constdata)
+    .constdata                               0x000052ec   Section      552  gpio.o(.constdata)
+    g_ppui32GPIOIntMapBlizzard               0x000052ec   Data         192  gpio.o(.constdata)
+    g_ppui32GPIOIntMapSnowflake              0x000053ac   Data         216  gpio.o(.constdata)
+    g_pui32GPIOBaseAddrs                     0x00005484   Data         144  gpio.o(.constdata)
+    .constdata                               0x00005514   Section      268  interrupt.o(.constdata)
+    g_pui32Priority                          0x00005514   Data          32  interrupt.o(.constdata)
+    g_pui32Regs                              0x00005534   Data         156  interrupt.o(.constdata)
+    g_pui32EnRegs                            0x000055d0   Data          20  interrupt.o(.constdata)
+    g_pui32Dii16Regs                         0x000055e4   Data          20  interrupt.o(.constdata)
+    g_pui32PendRegs                          0x000055f8   Data          20  interrupt.o(.constdata)
+    g_pui32UnpendRegs                        0x0000560c   Data          20  interrupt.o(.constdata)
+    .constdata                               0x00005620   Section      596  sysctl.o(.constdata)
+    g_pui32VCOFrequencies                    0x00005620   Data           8  sysctl.o(.constdata)
+    g_pui32Xtals                             0x00005628   Data         108  sysctl.o(.constdata)
+    g_pppui32XTALtoVCO                       0x00005694   Data         432  sysctl.o(.constdata)
+    g_sXTALtoMEMTIM                          0x00005844   Data          48  sysctl.o(.constdata)
+    .data                                    0x20000000   Section      201  main.o(.data)
+    display_pos                              0x20000023   Data           1  main.o(.data)
+    led_state                                0x20000025   Data           1  main.o(.data)
+    last_led_state                           0x20000026   Data           1  main.o(.data)
+    led_direct_enable                        0x20000027   Data           1  main.o(.data)
+    led_direct_value                         0x20000028   Data           1  main.o(.data)
+    led_alarm_enabled                        0x20000029   Data           1  main.o(.data)
+    led_alarm_ringing                        0x2000002a   Data           1  main.o(.data)
+    led_editing                              0x2000002b   Data           1  main.o(.data)
+    led_uart_until                           0x2000002c   Data           4  main.o(.data)
+    key_last_raw                             0x20000034   Data           2  main.o(.data)
+    key_stable_raw                           0x20000036   Data           2  main.o(.data)
+    key_change_tick                          0x20000038   Data           4  main.o(.data)
+    key_queue_head                           0x2000003c   Data           1  main.o(.data)
+    key_queue_tail                           0x2000003d   Data           1  main.o(.data)
+    rx_head                                  0x20000040   Data           2  main.o(.data)
+    rx_tail                                  0x20000042   Data           2  main.o(.data)
+    line_len                                 0x20000044   Data           1  main.o(.data)
+    line_overflow                            0x20000045   Data           1  main.o(.data)
+    last_is_cr                               0x20000046   Data           1  main.o(.data)
+    last_rx_tick                             0x20000048   Data           4  main.o(.data)
+    rx_active                                0x2000004c   Data           1  main.o(.data)
+    clock_last_tick                          0x2000005c   Data           4  main.o(.data)
+    alarm_start_tick                         0x20000060   Data           4  main.o(.data)
+    alarm_extra_ms                           0x20000064   Data           4  main.o(.data)
+    scroll_len                               0x2000006c   Data           1  main.o(.data)
+    scroll_offset                            0x2000006d   Data           1  main.o(.data)
+    scroll_speed_ms                          0x2000006e   Data           2  main.o(.data)
+    scroll_last_tick                         0x20000070   Data           4  main.o(.data)
+    scroll_active                            0x20000074   Data           1  main.o(.data)
+    scroll_once_count                        0x20000075   Data           1  main.o(.data)
+    scroll_start_time                        0x20000078   Data           4  main.o(.data)
+    beep_active                              0x2000007c   Data           1  main.o(.data)
+    beep_alarm_mode                          0x2000007d   Data           1  main.o(.data)
+    beep_output                              0x2000007e   Data           1  main.o(.data)
+    beep_start_tick                          0x20000080   Data           4  main.o(.data)
+    beep_span_ms                             0x20000084   Data           4  main.o(.data)
+    beep_toggle_tick                         0x20000088   Data           4  main.o(.data)
+    edit_date                                0x2000008e   Data           6  main.o(.data)
+    edit_time                                0x20000094   Data           3  main.o(.data)
+    edit_alarm                               0x20000097   Data           5  main.o(.data)
+    edit_index                               0x2000009c   Data           1  main.o(.data)
+    edit_last_key_tick                       0x200000a0   Data           4  main.o(.data)
+    edit_blink_mask                          0x200000a4   Data           1  main.o(.data)
+    boot_stage                               0x200000a6   Data           1  main.o(.data)
+    boot_stage_tick                          0x200000a8   Data           4  main.o(.data)
+    protocol_mode_night                      0x200000ad   Data           1  main.o(.data)
+    protocol_alarm_enabled                   0x200000ae   Data           1  main.o(.data)
+    weather_temp                             0x200000af   Data           1  main.o(.data)
+    weather_code                             0x200000b0   Data           1  main.o(.data)
+    weather_has_data                         0x200000b1   Data           1  main.o(.data)
+    weather_update_tick                      0x200000b4   Data           4  main.o(.data)
+    weather_show_until                       0x200000b8   Data           4  main.o(.data)
+    weather_showing                          0x200000bc   Data           1  main.o(.data)
+    weather_show_blink                       0x200000bd   Data           1  main.o(.data)
+    ntp_sync_tick                            0x200000c0   Data           4  main.o(.data)
+    ntp_show_until                           0x200000c4   Data           4  main.o(.data)
+    ntp_showing                              0x200000c8   Data           1  main.o(.data)
+    .data                                    0x200000cc   Section        4  system_tm4c129.o(.data)
+    .bss                                     0x200000d0   Section      549  main.o(.bss)
+    key_down_tick                            0x200000ec   Data          44  main.o(.bss)
+    key_long_sent                            0x20000118   Data          11  main.o(.bss)
+    key_queue                                0x20000123   Data          48  main.o(.bss)
+    rx_buf                                   0x20000193   Data         128  main.o(.bss)
+    line_buf                                 0x20000213   Data          64  main.o(.bss)
+    scroll_buf                               0x20000253   Data          40  main.o(.bss)
+    scroll_dp_buf                            0x2000027b   Data          40  main.o(.bss)
+    protocol_line                            0x200002a3   Data          64  main.o(.bss)
+    right_disp_text                          0x200002e3   Data           9  main.o(.bss)
+    left_disp_text                           0x200002ec   Data           9  main.o(.bss)
+    .bss                                     0x200002f8   Section       96  libspace.o(.bss)
+    HEAP                                     0x20000358   Section        0  startup_tm4c129.o(HEAP)
+    STACK                                    0x20000358   Section      512  startup_tm4c129.o(STACK)
+    Heap_Mem                                 0x20000358   Data           0  startup_tm4c129.o(HEAP)
+    Stack_Mem                                0x20000358   Data         512  startup_tm4c129.o(STACK)
+    __initial_sp                             0x20000558   Data           0  startup_tm4c129.o(STACK)
+
+    Global Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    BuildAttributes$$THM_ISAv4$E$P$D$K$B$S$7EM$VFPi3$EXTD16$VFPS$VFMA$PE$A:L22UL41UL21$X:L11$S22US41US21$IEEE1$IW$USESV6$~STKCKD$USESV7$~SHL$OTIME$ROPI$EBA8$UX$STANDARDLIB$REQ8$PRES8$EABIv2 0x00000000   Number         0  anon$$obj.o ABSOLUTE
+    __ARM_use_no_argv                        0x00000000   Number         0  main.o ABSOLUTE
+    __Vectors                                0x00000000   Data           4  startup_tm4c129.o(RESET)
+    __ARM_exceptions_init                     - Undefined Weak Reference
+    __alloca_initialize                       - Undefined Weak Reference
+    __arm_preinit_                            - Undefined Weak Reference
+    __cpp_initialize__aeabi_                  - Undefined Weak Reference
+    __cxa_finalize                            - Undefined Weak Reference
+    __rt_locale                               - Undefined Weak Reference
+    __sigvec_lookup                           - Undefined Weak Reference
+    _atexit_init                              - Undefined Weak Reference
+    _call_atexit_fns                          - Undefined Weak Reference
+    _clock_init                               - Undefined Weak Reference
+    _fp_trap_init                             - Undefined Weak Reference
+    _fp_trap_shutdown                         - Undefined Weak Reference
+    _get_lc_collate                           - Undefined Weak Reference
+    _get_lc_ctype                             - Undefined Weak Reference
+    _get_lc_monetary                          - Undefined Weak Reference
+    _get_lc_numeric                           - Undefined Weak Reference
+    _get_lc_time                              - Undefined Weak Reference
+    _getenv_init                              - Undefined Weak Reference
+    _handle_redirection                       - Undefined Weak Reference
+    _init_alloc                               - Undefined Weak Reference
+    _init_user_alloc                          - Undefined Weak Reference
+    _initio                                   - Undefined Weak Reference
+    _rand_init                                - Undefined Weak Reference
+    _signal_finish                            - Undefined Weak Reference
+    _signal_init                              - Undefined Weak Reference
+    _terminate_alloc                          - Undefined Weak Reference
+    _terminate_user_alloc                     - Undefined Weak Reference
+    _terminateio                              - Undefined Weak Reference
+    __Vectors_End                            0x00000200   Data           0  startup_tm4c129.o(RESET)
+    __Vectors_Size                           0x00000200   Number         0  startup_tm4c129.o ABSOLUTE
+    __main                                   0x00000201   Thumb Code     8  __main.o(!!!main)
+    __scatterload                            0x00000209   Thumb Code     0  __scatter.o(!!!scatter)
+    __scatterload_rt2                        0x00000209   Thumb Code    44  __scatter.o(!!!scatter)
+    __scatterload_rt2_thumb_only             0x00000209   Thumb Code     0  __scatter.o(!!!scatter)
+    __scatterload_null                       0x00000217   Thumb Code     0  __scatter.o(!!!scatter)
+    __scatterload_copy                       0x0000023d   Thumb Code    26  __scatter_copy.o(!!handler_copy)
+    __scatterload_zeroinit                   0x00000259   Thumb Code    28  __scatter_zi.o(!!handler_zi)
+    __rt_lib_init                            0x00000275   Thumb Code     0  libinit.o(.ARM.Collect$$libinit$$00000000)
+    __rt_lib_init_fp_1                       0x00000277   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000001)
+    __rt_lib_init_alloca_1                   0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000002E)
+    __rt_lib_init_argv_1                     0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000002C)
+    __rt_lib_init_atexit_1                   0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000001B)
+    __rt_lib_init_clock_1                    0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000021)
+    __rt_lib_init_cpp_1                      0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000032)
+    __rt_lib_init_exceptions_1               0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000030)
+    __rt_lib_init_fp_trap_1                  0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000001F)
+    __rt_lib_init_getenv_1                   0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000023)
+    __rt_lib_init_heap_1                     0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000000A)
+    __rt_lib_init_lc_collate_1               0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000011)
+    __rt_lib_init_lc_ctype_1                 0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000013)
+    __rt_lib_init_lc_monetary_1              0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000015)
+    __rt_lib_init_lc_numeric_1               0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000017)
+    __rt_lib_init_lc_time_1                  0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000019)
+    __rt_lib_init_preinit_1                  0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000004)
+    __rt_lib_init_rand_1                     0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000000E)
+    __rt_lib_init_return                     0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000033)
+    __rt_lib_init_signal_1                   0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000001D)
+    __rt_lib_init_stdio_1                    0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$00000025)
+    __rt_lib_init_user_alloc_1               0x0000027b   Thumb Code     0  libinit2.o(.ARM.Collect$$libinit$$0000000C)
+    __rt_lib_shutdown                        0x0000027d   Thumb Code     0  libshutdown.o(.ARM.Collect$$libshutdown$$00000000)
+    __rt_lib_shutdown_cpp_1                  0x0000027f   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000002)
+    __rt_lib_shutdown_fp_trap_1              0x0000027f   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000007)
+    __rt_lib_shutdown_heap_1                 0x0000027f   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000F)
+    __rt_lib_shutdown_return                 0x0000027f   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000010)
+    __rt_lib_shutdown_signal_1               0x0000027f   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000A)
+    __rt_lib_shutdown_stdio_1                0x0000027f   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$00000004)
+    __rt_lib_shutdown_user_alloc_1           0x0000027f   Thumb Code     0  libshutdown2.o(.ARM.Collect$$libshutdown$$0000000C)
+    __rt_entry                               0x00000281   Thumb Code     0  __rtentry.o(.ARM.Collect$$rtentry$$00000000)
+    __rt_entry_presh_1                       0x00000281   Thumb Code     0  __rtentry2.o(.ARM.Collect$$rtentry$$00000002)
+    __rt_entry_sh                            0x00000281   Thumb Code     0  __rtentry4.o(.ARM.Collect$$rtentry$$00000004)
+    __rt_entry_li                            0x00000287   Thumb Code     0  __rtentry2.o(.ARM.Collect$$rtentry$$0000000A)
+    __rt_entry_postsh_1                      0x00000287   Thumb Code     0  __rtentry2.o(.ARM.Collect$$rtentry$$00000009)
+    __rt_entry_main                          0x0000028b   Thumb Code     0  __rtentry2.o(.ARM.Collect$$rtentry$$0000000D)
+    __rt_entry_postli_1                      0x0000028b   Thumb Code     0  __rtentry2.o(.ARM.Collect$$rtentry$$0000000C)
+    __rt_exit                                0x00000293   Thumb Code     0  rtexit.o(.ARM.Collect$$rtexit$$00000000)
+    __rt_exit_ls                             0x00000295   Thumb Code     0  rtexit2.o(.ARM.Collect$$rtexit$$00000003)
+    __rt_exit_prels_1                        0x00000295   Thumb Code     0  rtexit2.o(.ARM.Collect$$rtexit$$00000002)
+    __rt_exit_exit                           0x00000299   Thumb Code     0  rtexit2.o(.ARM.Collect$$rtexit$$00000004)
+    CPUcpsid                                 0x000002a1   Thumb Code     8  cpu.o(.emb_text)
+    CPUprimask                               0x000002a9   Thumb Code     6  cpu.o(.emb_text)
+    CPUcpsie                                 0x000002af   Thumb Code     8  cpu.o(.emb_text)
+    CPUwfi                                   0x000002b7   Thumb Code     4  cpu.o(.emb_text)
+    CPUbasepriSet                            0x000002bb   Thumb Code     6  cpu.o(.emb_text)
+    CPUbasepriGet                            0x000002c1   Thumb Code     6  cpu.o(.emb_text)
+    Reset_Handler                            0x000002c9   Thumb Code     8  startup_tm4c129.o(.text)
+    NMI_Handler                              0x000002d1   Thumb Code     2  startup_tm4c129.o(.text)
+    HardFault_Handler                        0x000002d3   Thumb Code     2  startup_tm4c129.o(.text)
+    MemManage_Handler                        0x000002d5   Thumb Code     2  startup_tm4c129.o(.text)
+    BusFault_Handler                         0x000002d7   Thumb Code     2  startup_tm4c129.o(.text)
+    UsageFault_Handler                       0x000002d9   Thumb Code     2  startup_tm4c129.o(.text)
+    SVC_Handler                              0x000002db   Thumb Code     2  startup_tm4c129.o(.text)
+    DebugMon_Handler                         0x000002dd   Thumb Code     2  startup_tm4c129.o(.text)
+    PendSV_Handler                           0x000002df   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOA_Handler                            0x000002e3   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOB_Handler                            0x000002e5   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOC_Handler                            0x000002e7   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOD_Handler                            0x000002e9   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOE_Handler                            0x000002eb   Thumb Code     2  startup_tm4c129.o(.text)
+    UART1_Handler                            0x000002ef   Thumb Code     2  startup_tm4c129.o(.text)
+    SSI0_Handler                             0x000002f1   Thumb Code     2  startup_tm4c129.o(.text)
+    I2C0_Handler                             0x000002f3   Thumb Code     2  startup_tm4c129.o(.text)
+    PMW0_FAULT_Handler                       0x000002f5   Thumb Code     2  startup_tm4c129.o(.text)
+    PWM0_0_Handler                           0x000002f7   Thumb Code     2  startup_tm4c129.o(.text)
+    PWM0_1_Handler                           0x000002f9   Thumb Code     2  startup_tm4c129.o(.text)
+    PWM0_2_Handler                           0x000002fb   Thumb Code     2  startup_tm4c129.o(.text)
+    QEI0_Handler                             0x000002fd   Thumb Code     2  startup_tm4c129.o(.text)
+    ADC0SS0_Handler                          0x000002ff   Thumb Code     2  startup_tm4c129.o(.text)
+    ADC0SS1_Handler                          0x00000301   Thumb Code     2  startup_tm4c129.o(.text)
+    ADC0SS2_Handler                          0x00000303   Thumb Code     2  startup_tm4c129.o(.text)
+    ADC0SS3_Handler                          0x00000305   Thumb Code     2  startup_tm4c129.o(.text)
+    WDT0_Handler                             0x00000307   Thumb Code     2  startup_tm4c129.o(.text)
+    TIMER0A_Handler                          0x00000309   Thumb Code     2  startup_tm4c129.o(.text)
+    TIMER0B_Handler                          0x0000030b   Thumb Code     2  startup_tm4c129.o(.text)
+    TIMER1A_Handler                          0x0000030d   Thumb Code     2  startup_tm4c129.o(.text)
+    TIMER1B_Handler                          0x0000030f   Thumb Code     2  startup_tm4c129.o(.text)
+    TIMER2A_Handler                          0x00000311   Thumb Code     2  startup_tm4c129.o(.text)
+    TIMER2B_Handler                          0x00000313   Thumb Code     2  startup_tm4c129.o(.text)
+    COMP0_Handler                            0x00000315   Thumb Code     2  startup_tm4c129.o(.text)
+    COMP1_Handler                            0x00000317   Thumb Code     2  startup_tm4c129.o(.text)
+    COMP2_Handler                            0x00000319   Thumb Code     2  startup_tm4c129.o(.text)
+    SYSCTL_Handler                           0x0000031b   Thumb Code     2  startup_tm4c129.o(.text)
+    FLASH_Handler                            0x0000031d   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOF_Handler                            0x0000031f   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOG_Handler                            0x00000321   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOH_Handler                            0x00000323   Thumb Code     2  startup_tm4c129.o(.text)
+    UART2_Handler                            0x00000325   Thumb Code     2  startup_tm4c129.o(.text)
+    SSI1_Handler                             0x00000327   Thumb Code     2  startup_tm4c129.o(.text)
+    TIMER3A_Handler                          0x00000329   Thumb Code     2  startup_tm4c129.o(.text)
+    TIMER3B_Handler                          0x0000032b   Thumb Code     2  startup_tm4c129.o(.text)
+    I2C1_Handler                             0x0000032d   Thumb Code     2  startup_tm4c129.o(.text)
+    CAN0_Handler                             0x0000032f   Thumb Code     2  startup_tm4c129.o(.text)
+    CAN1_Handler                             0x00000331   Thumb Code     2  startup_tm4c129.o(.text)
+    ETH_Handler                              0x00000333   Thumb Code     2  startup_tm4c129.o(.text)
+    HIB_Handler                              0x00000335   Thumb Code     2  startup_tm4c129.o(.text)
+    USB0_Handler                             0x00000337   Thumb Code     2  startup_tm4c129.o(.text)
+    PWM0_3_Handler                           0x00000339   Thumb Code     2  startup_tm4c129.o(.text)
+    UDMA_Handler                             0x0000033b   Thumb Code     2  startup_tm4c129.o(.text)
+    UDMAERR_Handler                          0x0000033d   Thumb Code     2  startup_tm4c129.o(.text)
+    ADC1SS0_Handler                          0x0000033f   Thumb Code     2  startup_tm4c129.o(.text)
+    ADC1SS1_Handler                          0x00000341   Thumb Code     2  startup_tm4c129.o(.text)
+    ADC1SS2_Handler                          0x00000343   Thumb Code     2  startup_tm4c129.o(.text)
+    ADC1SS3_Handler                          0x00000345   Thumb Code     2  startup_tm4c129.o(.text)
+    EBI0_Handler                             0x00000347   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOJ_Handler                            0x00000349   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOK_Handler                            0x0000034b   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOL_Handler                            0x0000034d   Thumb Code     2  startup_tm4c129.o(.text)
+    SSI2_Handler                             0x0000034f   Thumb Code     2  startup_tm4c129.o(.text)
+    SSI3_Handler                             0x00000351   Thumb Code     2  startup_tm4c129.o(.text)
+    UART3_Handler                            0x00000353   Thumb Code     2  startup_tm4c129.o(.text)
+    UART4_Handler                            0x00000355   Thumb Code     2  startup_tm4c129.o(.text)
+    UART5_Handler                            0x00000357   Thumb Code     2  startup_tm4c129.o(.text)
+    UART6_Handler                            0x00000359   Thumb Code     2  startup_tm4c129.o(.text)
+    UART7_Handler                            0x0000035b   Thumb Code     2  startup_tm4c129.o(.text)
+    I2C2_Handler                             0x0000035d   Thumb Code     2  startup_tm4c129.o(.text)
+    I2C3_Handler                             0x0000035f   Thumb Code     2  startup_tm4c129.o(.text)
+    TIMER4A_Handler                          0x00000361   Thumb Code     2  startup_tm4c129.o(.text)
+    TIMER4B_Handler                          0x00000363   Thumb Code     2  startup_tm4c129.o(.text)
+    TIMER5A_Handler                          0x00000365   Thumb Code     2  startup_tm4c129.o(.text)
+    TIMER5B_Handler                          0x00000367   Thumb Code     2  startup_tm4c129.o(.text)
+    WTIMER0A_Handler                         0x00000369   Thumb Code     2  startup_tm4c129.o(.text)
+    WTIMER0B_Handler                         0x0000036b   Thumb Code     2  startup_tm4c129.o(.text)
+    WTIMER1A_Handler                         0x0000036d   Thumb Code     2  startup_tm4c129.o(.text)
+    WTIMER1B_Handler                         0x0000036f   Thumb Code     2  startup_tm4c129.o(.text)
+    WTIMER2A_Handler                         0x00000371   Thumb Code     2  startup_tm4c129.o(.text)
+    WTIMER2B_Handler                         0x00000373   Thumb Code     2  startup_tm4c129.o(.text)
+    WTIMER3A_Handler                         0x00000375   Thumb Code     2  startup_tm4c129.o(.text)
+    WTIMER3B_Handler                         0x00000377   Thumb Code     2  startup_tm4c129.o(.text)
+    WTIMER4A_Handler                         0x00000379   Thumb Code     2  startup_tm4c129.o(.text)
+    WTIMER4B_Handler                         0x0000037b   Thumb Code     2  startup_tm4c129.o(.text)
+    WTIMER5A_Handler                         0x0000037d   Thumb Code     2  startup_tm4c129.o(.text)
+    WTIMER5B_Handler                         0x0000037f   Thumb Code     2  startup_tm4c129.o(.text)
+    FPU_Handler                              0x00000381   Thumb Code     2  startup_tm4c129.o(.text)
+    I2C4_Handler                             0x00000383   Thumb Code     2  startup_tm4c129.o(.text)
+    I2C5_Handler                             0x00000385   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOM_Handler                            0x00000387   Thumb Code     2  startup_tm4c129.o(.text)
+    GPION_Handler                            0x00000389   Thumb Code     2  startup_tm4c129.o(.text)
+    TAMPER_Handler                           0x0000038b   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOP0_Handler                           0x0000038d   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOP1_Handler                           0x0000038f   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOP2_Handler                           0x00000391   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOP3_Handler                           0x00000393   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOP4_Handler                           0x00000395   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOP5_Handler                           0x00000397   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOP6_Handler                           0x00000399   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOP7_Handler                           0x0000039b   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOQ0_Handler                           0x0000039d   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOQ1_Handler                           0x0000039f   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOQ2_Handler                           0x000003a1   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOQ3_Handler                           0x000003a3   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOQ4_Handler                           0x000003a5   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOQ5_Handler                           0x000003a7   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOQ6_Handler                           0x000003a9   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOQ7_Handler                           0x000003ab   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOR_Handler                            0x000003ad   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOS_Handler                            0x000003af   Thumb Code     2  startup_tm4c129.o(.text)
+    SHAMD5_Handler                           0x000003b1   Thumb Code     2  startup_tm4c129.o(.text)
+    AES_Handler                              0x000003b3   Thumb Code     2  startup_tm4c129.o(.text)
+    DES3DES_Handler                          0x000003b5   Thumb Code     2  startup_tm4c129.o(.text)
+    LCDCONTROLLER_Handler                    0x000003b7   Thumb Code     2  startup_tm4c129.o(.text)
+    TIMER6A_Handler                          0x000003b9   Thumb Code     2  startup_tm4c129.o(.text)
+    TIMER6B_Handler                          0x000003bb   Thumb Code     2  startup_tm4c129.o(.text)
+    TIMER7A_Handler                          0x000003bd   Thumb Code     2  startup_tm4c129.o(.text)
+    TIMER7B_Handler                          0x000003bf   Thumb Code     2  startup_tm4c129.o(.text)
+    I2C6_Handler                             0x000003c1   Thumb Code     2  startup_tm4c129.o(.text)
+    I2C7_Handler                             0x000003c3   Thumb Code     2  startup_tm4c129.o(.text)
+    HIMSCANKEYBOARD_Handler                  0x000003c5   Thumb Code     2  startup_tm4c129.o(.text)
+    ONEWIRE_Handler                          0x000003c7   Thumb Code     2  startup_tm4c129.o(.text)
+    HIMPS2_Handler                           0x000003c9   Thumb Code     2  startup_tm4c129.o(.text)
+    HIMLEDSEQUENCER_Handler                  0x000003cb   Thumb Code     2  startup_tm4c129.o(.text)
+    HIMCONSUMERIR_Handler                    0x000003cd   Thumb Code     2  startup_tm4c129.o(.text)
+    I2C8_Handler                             0x000003cf   Thumb Code     2  startup_tm4c129.o(.text)
+    I2C9_Handler                             0x000003d1   Thumb Code     2  startup_tm4c129.o(.text)
+    GPIOT_Handler                            0x000003d3   Thumb Code     2  startup_tm4c129.o(.text)
+    __user_initial_stackheap                 0x000003d5   Thumb Code     0  startup_tm4c129.o(.text)
+    __aeabi_memclr4                          0x000003f5   Thumb Code     0  rt_memclr_w.o(.text)
+    __aeabi_memclr8                          0x000003f5   Thumb Code     0  rt_memclr_w.o(.text)
+    __rt_memclr_w                            0x000003f5   Thumb Code    78  rt_memclr_w.o(.text)
+    _memset_w                                0x000003f9   Thumb Code     0  rt_memclr_w.o(.text)
+    strncpy                                  0x00000443   Thumb Code    86  strncpy.o(.text)
+    strcmp                                   0x00000499   Thumb Code   128  strcmpv7m.o(.text)
+    __use_two_region_memory                  0x00000519   Thumb Code     2  heapauxi.o(.text)
+    __rt_heap_escrow$2region                 0x0000051b   Thumb Code     2  heapauxi.o(.text)
+    __rt_heap_expand$2region                 0x0000051d   Thumb Code     2  heapauxi.o(.text)
+    __aeabi_memclr                           0x0000051f   Thumb Code     0  rt_memclr.o(.text)
+    __rt_memclr                              0x0000051f   Thumb Code    68  rt_memclr.o(.text)
+    _memset                                  0x00000523   Thumb Code     0  rt_memclr.o(.text)
+    __user_setup_stackheap                   0x00000563   Thumb Code    74  sys_stackheap_outer.o(.text)
+    exit                                     0x000005ad   Thumb Code    18  exit.o(.text)
+    __user_libspace                          0x000005c1   Thumb Code     8  libspace.o(.text)
+    __user_perproc_libspace                  0x000005c1   Thumb Code     0  libspace.o(.text)
+    __user_perthread_libspace                0x000005c1   Thumb Code     0  libspace.o(.text)
+    _sys_exit                                0x000005c9   Thumb Code     8  sys_exit.o(.text)
+    __I$use$semihosting                      0x000005d5   Thumb Code     0  use_no_semi.o(.text)
+    __use_no_semihosting_swi                 0x000005d5   Thumb Code     2  use_no_semi.o(.text)
+    __semihosting_library_function           0x000005d7   Thumb Code     0  indicate_semi.o(.text)
+    Beep_AlarmStart                          0x000005d9   Thumb Code    34  main.o(i.Beep_AlarmStart)
+    Beep_AlarmStop                           0x00000611   Thumb Code     8  main.o(i.Beep_AlarmStop)
+    Beep_Init                                0x00000619   Thumb Code    56  main.o(i.Beep_Init)
+    Beep_Off                                 0x0000066d   Thumb Code    20  main.o(i.Beep_Off)
+    Beep_On                                  0x00000689   Thumb Code    20  main.o(i.Beep_On)
+    Beep_Start                               0x000006a5   Thumb Code    50  main.o(i.Beep_Start)
+    Beep_Stop                                0x000006ed   Thumb Code    30  main.o(i.Beep_Stop)
+    Beep_Task                                0x00000721   Thumb Code    96  main.o(i.Beep_Task)
+    Boot_Init                                0x0000079d   Thumb Code     8  main.o(i.Boot_Init)
+    Boot_IsDone                              0x000007a5   Thumb Code     6  main.o(i.Boot_IsDone)
+    Boot_Reset                               0x000007b1   Thumb Code    22  main.o(i.Boot_Reset)
+    Boot_Run                                 0x000007d9   Thumb Code   448  main.o(i.Boot_Run)
+    Clock_AlarmStop                          0x000009e1   Thumb Code    28  main.o(i.Clock_AlarmStop)
+    Clock_CheckDate                          0x00000a09   Thumb Code    92  main.o(i.Clock_CheckDate)
+    Clock_CheckTime                          0x00000a65   Thumb Code    42  main.o(i.Clock_CheckTime)
+    Clock_Display                            0x00000a8f   Thumb Code    32  main.o(i.Clock_Display)
+    Clock_DisplayToggle                      0x00000ab1   Thumb Code    20  main.o(i.Clock_DisplayToggle)
+    Clock_FormatTime                         0x00000ac9   Thumb Code   274  main.o(i.Clock_FormatTime)
+    Clock_GetMonthDays                       0x00000be9   Thumb Code    42  main.o(i.Clock_GetMonthDays)
+    Clock_Init                               0x00000c19   Thumb Code    80  main.o(i.Clock_Init)
+    Clock_IsLeapYear                         0x00000c85   Thumb Code    58  main.o(i.Clock_IsLeapYear)
+    Clock_SetAlarm                           0x00000cc1   Thumb Code    48  main.o(i.Clock_SetAlarm)
+    Clock_SetDate                            0x00000cf5   Thumb Code    30  main.o(i.Clock_SetDate)
+    Clock_SetTime                            0x00000d19   Thumb Code    30  main.o(i.Clock_SetTime)
+    Clock_Task                               0x00000d3d   Thumb Code    64  main.o(i.Clock_Task)
+    Clock_Tick1s                             0x00000d8d   Thumb Code   262  main.o(i.Clock_Tick1s)
+    Display_CharToSeg                        0x00000f89   Thumb Code   346  main.o(i.Display_CharToSeg)
+    Display_GetDpBitmap                      0x000010e5   Thumb Code   150  main.o(i.Display_GetDpBitmap)
+    Display_GetStr                           0x00001191   Thumb Code   180  main.o(i.Display_GetStr)
+    Display_Init                             0x0000125d   Thumb Code    24  main.o(i.Display_Init)
+    Display_Refresh                          0x00001281   Thumb Code   410  main.o(i.Display_Refresh)
+    Display_SetFormat                        0x00001441   Thumb Code    26  main.o(i.Display_SetFormat)
+    Display_SetOn                            0x00001461   Thumb Code    48  main.o(i.Display_SetOn)
+    Display_SetStr                           0x000014a1   Thumb Code   234  main.o(i.Display_SetStr)
+    Display_ToggleFormat                     0x000015ad   Thumb Code    24  main.o(i.Display_ToggleFormat)
+    FSM_AddField                             0x000015c9   Thumb Code   392  main.o(i.FSM_AddField)
+    FSM_ExitCancel                           0x000017dd   Thumb Code    26  main.o(i.FSM_ExitCancel)
+    FSM_ExitSave                             0x00001809   Thumb Code   104  main.o(i.FSM_ExitSave)
+    FSM_HandleKey                            0x0000188d   Thumb Code   238  main.o(i.FSM_HandleKey)
+    FSM_Init                                 0x00001991   Thumb Code    30  main.o(i.FSM_Init)
+    FSM_IsEditing                            0x000019c5   Thumb Code    14  main.o(i.FSM_IsEditing)
+    FSM_Task                                 0x000019d9   Thumb Code    32  main.o(i.FSM_Task)
+    GPIODirModeSet                           0x00001c9d   Thumb Code    40  gpio.o(i.GPIODirModeSet)
+    GPIOPadConfigSet                         0x00001cc5   Thumb Code   312  gpio.o(i.GPIOPadConfigSet)
+    GPIOPinConfigure                         0x00001dfd   Thumb Code    60  gpio.o(i.GPIOPinConfigure)
+    GPIOPinRead                              0x00001e41   Thumb Code     6  gpio.o(i.GPIOPinRead)
+    GPIOPinTypeGPIOInput                     0x00001e47   Thumb Code    28  gpio.o(i.GPIOPinTypeGPIOInput)
+    GPIOPinTypeGPIOOutput                    0x00001e63   Thumb Code    28  gpio.o(i.GPIOPinTypeGPIOOutput)
+    GPIOPinTypeI2C                           0x00001e7f   Thumb Code    28  gpio.o(i.GPIOPinTypeI2C)
+    GPIOPinTypeI2CSCL                        0x00001e9b   Thumb Code    28  gpio.o(i.GPIOPinTypeI2CSCL)
+    GPIOPinTypeUART                          0x00001eb7   Thumb Code    28  gpio.o(i.GPIOPinTypeUART)
+    GPIOPinWrite                             0x00001ed3   Thumb Code     6  gpio.o(i.GPIOPinWrite)
+    I2C0_ReadByte                            0x00001ed9   Thumb Code   136  main.o(i.I2C0_ReadByte)
+    I2C0_WriteByte                           0x00001f65   Thumb Code   118  main.o(i.I2C0_WriteByte)
+    I2CMasterBusy                            0x00001fe1   Thumb Code    12  i2c.o(i.I2CMasterBusy)
+    I2CMasterControl                         0x00001fed   Thumb Code     4  i2c.o(i.I2CMasterControl)
+    I2CMasterDataGet                         0x00001ff1   Thumb Code     4  i2c.o(i.I2CMasterDataGet)
+    I2CMasterDataPut                         0x00001ff5   Thumb Code     4  i2c.o(i.I2CMasterDataPut)
+    I2CMasterEnable                          0x00001ff9   Thumb Code    10  i2c.o(i.I2CMasterEnable)
+    I2CMasterErr                             0x00002003   Thumb Code    24  i2c.o(i.I2CMasterErr)
+    I2CMasterInitExpClk                      0x0000201d   Thumb Code    72  i2c.o(i.I2CMasterInitExpClk)
+    I2CMasterSlaveAddrSet                    0x00002071   Thumb Code     8  i2c.o(i.I2CMasterSlaveAddrSet)
+    Init                                     0x00002079   Thumb Code    64  main.o(i.Init)
+    IntEnable                                0x000020bd   Thumb Code    92  interrupt.o(i.IntEnable)
+    IntMasterEnable                          0x00002121   Thumb Code    14  interrupt.o(i.IntMasterEnable)
+    IntPrioritySet                           0x00002131   Thumb Code    36  interrupt.o(i.IntPrioritySet)
+    Key_GetEvent                             0x00002159   Thumb Code    84  main.o(i.Key_GetEvent)
+    Key_GetVirtual                           0x000021b9   Thumb Code    60  main.o(i.Key_GetVirtual)
+    Key_Init                                 0x00002201   Thumb Code    96  main.o(i.Key_Init)
+    Key_PushEvent                            0x00002289   Thumb Code    80  main.o(i.Key_PushEvent)
+    Key_ReadRaw                              0x000022e5   Thumb Code   156  main.o(i.Key_ReadRaw)
+    Key_Scan                                 0x00002385   Thumb Code   240  main.o(i.Key_Scan)
+    LED_GetState                             0x0000248d   Thumb Code     6  main.o(i.LED_GetState)
+    LED_Init                                 0x00002499   Thumb Code    54  main.o(i.LED_Init)
+    LED_SetAlarm                             0x000024ed   Thumb Code    10  main.o(i.LED_SetAlarm)
+    LED_SetDirect                            0x00002501   Thumb Code    30  main.o(i.LED_SetDirect)
+    LED_SetEdit                              0x00002529   Thumb Code     6  main.o(i.LED_SetEdit)
+    LED_UartPulse                            0x00002535   Thumb Code    10  main.o(i.LED_UartPulse)
+    LED_Update                               0x00002549   Thumb Code   336  main.o(i.LED_Update)
+    NTP_GetSyncAgeHour                       0x00002769   Thumb Code    28  main.o(i.NTP_GetSyncAgeHour)
+    NTP_Init                                 0x00002791   Thumb Code    20  main.o(i.NTP_Init)
+    NTP_SetSynced                            0x000027b5   Thumb Code    22  main.o(i.NTP_SetSynced)
+    NTP_ShowOver                             0x000027d9   Thumb Code    26  main.o(i.NTP_ShowOver)
+    NTP_ShowState                            0x00002801   Thumb Code   138  main.o(i.NTP_ShowState)
+    NTP_StateToStr                           0x0000289d   Thumb Code    24  main.o(i.NTP_StateToStr)
+    NTP_Task                                 0x000028c1   Thumb Code    34  main.o(i.NTP_Task)
+    Protocol_Init                            0x00002e01   Thumb Code    16  main.o(i.Protocol_Init)
+    Protocol_IsNightMode                     0x00002e15   Thumb Code     6  main.o(i.Protocol_IsNightMode)
+    Protocol_ParseLine                       0x00002e21   Thumb Code   334  main.o(i.Protocol_ParseLine)
+    Protocol_SecretlySendEventLed            0x00002fc5   Thumb Code    30  main.o(i.Protocol_SecretlySendEventLed)
+    Protocol_Send1Second                     0x00002ff1   Thumb Code    48  main.o(i.Protocol_Send1Second)
+    Protocol_SendError                       0x00003335   Thumb Code    18  main.o(i.Protocol_SendError)
+    Protocol_SendEventAlarm                  0x00003351   Thumb Code    22  main.o(i.Protocol_SendEventAlarm)
+    Protocol_SendEventDisp                   0x00003385   Thumb Code    44  main.o(i.Protocol_SendEventDisp)
+    Protocol_SendEventKey                    0x000033bd   Thumb Code    18  main.o(i.Protocol_SendEventKey)
+    Protocol_SendEventLed                    0x000033dd   Thumb Code    30  main.o(i.Protocol_SendEventLed)
+    Protocol_SendOK                          0x00003409   Thumb Code    10  main.o(i.Protocol_SendOK)
+    Protocol_SendPong                        0x00003419   Thumb Code   126  main.o(i.Protocol_SendPong)
+    Protocol_Task                            0x00003cfd   Thumb Code    18  main.o(i.Protocol_Task)
+    S800_I2C0_Init                           0x00003d15   Thumb Code   136  main.o(i.S800_I2C0_Init)
+    Scroll_Init                              0x00003db9   Thumb Code    62  main.o(i.Scroll_Init)
+    Scroll_IsActive                          0x00003e1d   Thumb Code     6  main.o(i.Scroll_IsActive)
+    Scroll_Set                               0x00003e29   Thumb Code   244  main.o(i.Scroll_Set)
+    Scroll_SetSpeed                          0x00003f3d   Thumb Code    12  main.o(i.Scroll_SetSpeed)
+    Scroll_Stop                              0x00003f4d   Thumb Code    16  main.o(i.Scroll_Stop)
+    Scroll_Tick                              0x00003f69   Thumb Code   164  main.o(i.Scroll_Tick)
+    Scroll_ToggleSpeed                       0x0000402d   Thumb Code    46  main.o(i.Scroll_ToggleSpeed)
+    Scroll_UpdateWindow                      0x00004061   Thumb Code   104  main.o(i.Scroll_UpdateWindow)
+    Serial_GetLine                           0x0000417d   Thumb Code    58  main.o(i.Serial_GetLine)
+    Serial_Init                              0x000041c1   Thumb Code   140  main.o(i.Serial_Init)
+    Serial_RxIsrHandler                      0x0000427d   Thumb Code    70  main.o(i.Serial_RxIsrHandler)
+    Serial_SecretlySendChar                  0x000042dd   Thumb Code    14  main.o(i.Serial_SecretlySendChar)
+    Serial_SecretlySendLine                  0x000042f1   Thumb Code    18  main.o(i.Serial_SecretlySendLine)
+    Serial_SecretlySendString                0x00004309   Thumb Code    28  main.o(i.Serial_SecretlySendString)
+    Serial_SendChar                          0x00004325   Thumb Code    18  main.o(i.Serial_SendChar)
+    Serial_SendLine                          0x0000433d   Thumb Code    18  main.o(i.Serial_SendLine)
+    Serial_SendString                        0x00004355   Thumb Code    28  main.o(i.Serial_SendString)
+    Serial_Task                              0x00004371   Thumb Code   184  main.o(i.Serial_Task)
+    SysCtlClockFreqSet                       0x00004455   Thumb Code   700  sysctl.o(i.SysCtlClockFreqSet)
+    SysCtlPeripheralEnable                   0x00004739   Thumb Code    36  sysctl.o(i.SysCtlPeripheralEnable)
+    SysCtlPeripheralReady                    0x00004761   Thumb Code    40  sysctl.o(i.SysCtlPeripheralReady)
+    SysTickEnable                            0x0000478d   Thumb Code    14  systick.o(i.SysTickEnable)
+    SysTickIntEnable                         0x0000479b   Thumb Code    14  systick.o(i.SysTickIntEnable)
+    SysTickPeriodSet                         0x000047a9   Thumb Code    10  systick.o(i.SysTickPeriodSet)
+    SysTick_Handler                          0x000047b5   Thumb Code   148  main.o(i.SysTick_Handler)
+    SystemInit                               0x00004865   Thumb Code    20  system_tm4c129.o(i.SystemInit)
+    Tick_Init                                0x00004885   Thumb Code    66  main.o(i.Tick_Init)
+    Tick_TimedOut                            0x000048e5   Thumb Code    22  main.o(i.Tick_TimedOut)
+    UART0_Handler                            0x00004901   Thumb Code    56  main.o(i.UART0_Handler)
+    UARTCharGetNonBlocking                   0x0000493d   Thumb Code    16  uart.o(i.UARTCharGetNonBlocking)
+    UARTCharPut                              0x0000494d   Thumb Code    12  uart.o(i.UARTCharPut)
+    UARTCharsAvail                           0x00004959   Thumb Code    10  uart.o(i.UARTCharsAvail)
+    UARTConfigSetExpClk                      0x00004963   Thumb Code   110  uart.o(i.UARTConfigSetExpClk)
+    UARTEnable                               0x000049d1   Thumb Code    20  uart.o(i.UARTEnable)
+    UARTFIFOEnable                           0x000049e5   Thumb Code    10  uart.o(i.UARTFIFOEnable)
+    UARTIntClear                             0x000049ef   Thumb Code     4  uart.o(i.UARTIntClear)
+    UARTIntEnable                            0x000049f3   Thumb Code     8  uart.o(i.UARTIntEnable)
+    UARTIntStatus                            0x000049fb   Thumb Code    10  uart.o(i.UARTIntStatus)
+    Utils_ByteToHex                          0x00004a05   Thumb Code    32  main.o(i.Utils_ByteToHex)
+    Utils_HexToByte                          0x00004a29   Thumb Code    90  main.o(i.Utils_HexToByte)
+    Utils_IsDigit                            0x00004a83   Thumb Code    18  main.o(i.Utils_IsDigit)
+    Utils_IsSpace                            0x00004a95   Thumb Code    18  main.o(i.Utils_IsSpace)
+    Utils_NextToken                          0x00004aa7   Thumb Code    96  main.o(i.Utils_NextToken)
+    Utils_NormalizeCmd                       0x00004b07   Thumb Code    92  main.o(i.Utils_NormalizeCmd)
+    Utils_StrCaseEq                          0x00004b63   Thumb Code    74  main.o(i.Utils_StrCaseEq)
+    Utils_StrStartsWithCase                  0x00004bad   Thumb Code    58  main.o(i.Utils_StrStartsWithCase)
+    Utils_StrToInt                           0x00004be7   Thumb Code    72  main.o(i.Utils_StrToInt)
+    Utils_StrToUint                          0x00004c2f   Thumb Code    44  main.o(i.Utils_StrToUint)
+    Utils_ToUpper                            0x00004c5b   Thumb Code    22  main.o(i.Utils_ToUpper)
+    Utils_Trim                               0x00004c71   Thumb Code    96  main.o(i.Utils_Trim)
+    Weather_CodeToStr                        0x00004cd1   Thumb Code    46  main.o(i.Weather_CodeToStr)
+    Weather_GetCode                          0x00004d1d   Thumb Code     6  main.o(i.Weather_GetCode)
+    Weather_GetTemp                          0x00004d29   Thumb Code     8  main.o(i.Weather_GetTemp)
+    Weather_HasData                          0x00004d35   Thumb Code     6  main.o(i.Weather_HasData)
+    Weather_Init                             0x00004d41   Thumb Code    32  main.o(i.Weather_Init)
+    Weather_ParseCode                        0x00004d7d   Thumb Code    92  main.o(i.Weather_ParseCode)
+    Weather_Set                              0x00004df1   Thumb Code    50  main.o(i.Weather_Set)
+    Weather_Show                             0x00004e39   Thumb Code   236  main.o(i.Weather_Show)
+    Weather_ShowOver                         0x00004f59   Thumb Code    34  main.o(i.Weather_ShowOver)
+    Weather_Task                             0x00004f91   Thumb Code    14  main.o(i.Weather_Task)
+    main                                     0x00005029   Thumb Code   614  main.o(i.main)
+    _fp_init                                 0x000052bd   Thumb Code    10  fpinit.o(x$fpl$fpinit)
+    __fplib_config_fpu_vfp                   0x000052c5   Thumb Code     0  fpinit.o(x$fpl$fpinit)
+    __fplib_config_pureend_doubles           0x000052c5   Thumb Code     0  fpinit.o(x$fpl$fpinit)
+    Region$$Table$$Base                      0x00005874   Number         0  anon$$obj.o(Region$$Table)
+    Region$$Table$$Limit                     0x00005894   Number         0  anon$$obj.o(Region$$Table)
+    g_sys_clock                              0x20000000   Data           4  main.o(.data)
+    g_tick_ms                                0x20000004   Data           4  main.o(.data)
+    flag_5ms                                 0x20000008   Data           1  main.o(.data)
+    flag_10ms                                0x20000009   Data           1  main.o(.data)
+    flag_100ms                               0x2000000a   Data           1  main.o(.data)
+    flag_200ms                               0x2000000b   Data           1  main.o(.data)
+    flag_500ms                               0x2000000c   Data           1  main.o(.data)
+    flag_1s                                  0x2000000d   Data           1  main.o(.data)
+    disp_buf                                 0x2000000e   Data           8  main.o(.data)
+    disp_dp                                  0x20000016   Data           8  main.o(.data)
+    disp_blink_mask                          0x2000001e   Data           1  main.o(.data)
+    disp_on                                  0x2000001f   Data           1  main.o(.data)
+    last_disp_on                             0x20000020   Data           1  main.o(.data)
+    now_dp_bitmap                            0x20000021   Data           1  main.o(.data)
+    last_dp_bitmap                           0x20000022   Data           1  main.o(.data)
+    g_format                                 0x20000024   Data           1  main.o(.data)
+    ntp_led                                  0x20000030   Data           1  main.o(.data)
+    weather_led4                             0x20000031   Data           1  main.o(.data)
+    weather_led5                             0x20000032   Data           1  main.o(.data)
+    weather_led6                             0x20000033   Data           1  main.o(.data)
+    rx_line_ready                            0x2000003e   Data           1  main.o(.data)
+    g_date                                   0x2000004e   Data           6  main.o(.data)
+    g_time                                   0x20000054   Data           3  main.o(.data)
+    g_alarm                                  0x20000057   Data           5  main.o(.data)
+    display_mode                             0x20000068   Data           1  main.o(.data)
+    g_speed                                  0x2000006a   Data           2  main.o(.data)
+    g_edit_state                             0x2000008c   Data           1  main.o(.data)
+    fast_add                                 0x200000a5   Data           1  main.o(.data)
+    boot_done                                0x200000ac   Data           1  main.o(.data)
+    g_ntp_state                              0x200000be   Data           1  main.o(.data)
+    SystemCoreClock                          0x200000cc   Data           4  system_tm4c129.o(.data)
+    disp_text                                0x200000d0   Data           9  main.o(.bss)
+    now_disp_str                             0x200000d9   Data           9  main.o(.bss)
+    last_disp_str                            0x200000e2   Data           9  main.o(.bss)
+    cmd_line                                 0x20000153   Data          64  main.o(.bss)
+    __libspace_start                         0x200002f8   Data          96  libspace.o(.bss)
+    __temporary_stack_top$libspace           0x20000358   Data           0  libspace.o(.bss)
+
+
+
+==============================================================================
+
+Memory Map of the image
+
+  Image Entry point : 0x00000201
+
+  Load Region LR_IROM1 (Base: 0x00000000, Size: 0x00005964, Max: 0x00100000, ABSOLUTE)
+
+    Execution Region ER_IROM1 (Exec base: 0x00000000, Load base: 0x00000000, Size: 0x00005894, Max: 0x00100000, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x00000000   0x00000000   0x00000200   Data   RO          936    RESET               startup_tm4c129.o
+    0x00000200   0x00000200   0x00000008   Code   RO         2507  * !!!main             c_w.l(__main.o)
+    0x00000208   0x00000208   0x00000034   Code   RO         2666    !!!scatter          c_w.l(__scatter.o)
+    0x0000023c   0x0000023c   0x0000001a   Code   RO         2668    !!handler_copy      c_w.l(__scatter_copy.o)
+    0x00000256   0x00000256   0x00000002   PAD
+    0x00000258   0x00000258   0x0000001c   Code   RO         2670    !!handler_zi        c_w.l(__scatter_zi.o)
+    0x00000274   0x00000274   0x00000002   Code   RO         2536    .ARM.Collect$$libinit$$00000000  c_w.l(libinit.o)
+    0x00000276   0x00000276   0x00000004   Code   RO         2542    .ARM.Collect$$libinit$$00000001  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000000   Code   RO         2545    .ARM.Collect$$libinit$$00000004  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000000   Code   RO         2548    .ARM.Collect$$libinit$$0000000A  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000000   Code   RO         2550    .ARM.Collect$$libinit$$0000000C  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000000   Code   RO         2552    .ARM.Collect$$libinit$$0000000E  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000000   Code   RO         2555    .ARM.Collect$$libinit$$00000011  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000000   Code   RO         2557    .ARM.Collect$$libinit$$00000013  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000000   Code   RO         2559    .ARM.Collect$$libinit$$00000015  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000000   Code   RO         2561    .ARM.Collect$$libinit$$00000017  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000000   Code   RO         2563    .ARM.Collect$$libinit$$00000019  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000000   Code   RO         2565    .ARM.Collect$$libinit$$0000001B  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000000   Code   RO         2567    .ARM.Collect$$libinit$$0000001D  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000000   Code   RO         2569    .ARM.Collect$$libinit$$0000001F  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000000   Code   RO         2571    .ARM.Collect$$libinit$$00000021  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000000   Code   RO         2573    .ARM.Collect$$libinit$$00000023  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000000   Code   RO         2575    .ARM.Collect$$libinit$$00000025  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000000   Code   RO         2579    .ARM.Collect$$libinit$$0000002C  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000000   Code   RO         2581    .ARM.Collect$$libinit$$0000002E  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000000   Code   RO         2583    .ARM.Collect$$libinit$$00000030  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000000   Code   RO         2585    .ARM.Collect$$libinit$$00000032  c_w.l(libinit2.o)
+    0x0000027a   0x0000027a   0x00000002   Code   RO         2586    .ARM.Collect$$libinit$$00000033  c_w.l(libinit2.o)
+    0x0000027c   0x0000027c   0x00000002   Code   RO         2606    .ARM.Collect$$libshutdown$$00000000  c_w.l(libshutdown.o)
+    0x0000027e   0x0000027e   0x00000000   Code   RO         2619    .ARM.Collect$$libshutdown$$00000002  c_w.l(libshutdown2.o)
+    0x0000027e   0x0000027e   0x00000000   Code   RO         2621    .ARM.Collect$$libshutdown$$00000004  c_w.l(libshutdown2.o)
+    0x0000027e   0x0000027e   0x00000000   Code   RO         2624    .ARM.Collect$$libshutdown$$00000007  c_w.l(libshutdown2.o)
+    0x0000027e   0x0000027e   0x00000000   Code   RO         2627    .ARM.Collect$$libshutdown$$0000000A  c_w.l(libshutdown2.o)
+    0x0000027e   0x0000027e   0x00000000   Code   RO         2629    .ARM.Collect$$libshutdown$$0000000C  c_w.l(libshutdown2.o)
+    0x0000027e   0x0000027e   0x00000000   Code   RO         2632    .ARM.Collect$$libshutdown$$0000000F  c_w.l(libshutdown2.o)
+    0x0000027e   0x0000027e   0x00000002   Code   RO         2633    .ARM.Collect$$libshutdown$$00000010  c_w.l(libshutdown2.o)
+    0x00000280   0x00000280   0x00000000   Code   RO         2509    .ARM.Collect$$rtentry$$00000000  c_w.l(__rtentry.o)
+    0x00000280   0x00000280   0x00000000   Code   RO         2513    .ARM.Collect$$rtentry$$00000002  c_w.l(__rtentry2.o)
+    0x00000280   0x00000280   0x00000006   Code   RO         2525    .ARM.Collect$$rtentry$$00000004  c_w.l(__rtentry4.o)
+    0x00000286   0x00000286   0x00000000   Code   RO         2515    .ARM.Collect$$rtentry$$00000009  c_w.l(__rtentry2.o)
+    0x00000286   0x00000286   0x00000004   Code   RO         2516    .ARM.Collect$$rtentry$$0000000A  c_w.l(__rtentry2.o)
+    0x0000028a   0x0000028a   0x00000000   Code   RO         2518    .ARM.Collect$$rtentry$$0000000C  c_w.l(__rtentry2.o)
+    0x0000028a   0x0000028a   0x00000008   Code   RO         2519    .ARM.Collect$$rtentry$$0000000D  c_w.l(__rtentry2.o)
+    0x00000292   0x00000292   0x00000002   Code   RO         2540    .ARM.Collect$$rtexit$$00000000  c_w.l(rtexit.o)
+    0x00000294   0x00000294   0x00000000   Code   RO         2588    .ARM.Collect$$rtexit$$00000002  c_w.l(rtexit2.o)
+    0x00000294   0x00000294   0x00000004   Code   RO         2589    .ARM.Collect$$rtexit$$00000003  c_w.l(rtexit2.o)
+    0x00000298   0x00000298   0x00000006   Code   RO         2590    .ARM.Collect$$rtexit$$00000004  c_w.l(rtexit2.o)
+    0x0000029e   0x0000029e   0x00000002   PAD
+    0x000002a0   0x000002a0   0x00000026   Code   RO         2487    .emb_text           driverlib.lib(cpu.o)
+    0x000002c6   0x000002c6   0x00000002   PAD
+    0x000002c8   0x000002c8   0x0000012c   Code   RO          937    .text               startup_tm4c129.o
+    0x000003f4   0x000003f4   0x0000004e   Code   RO         2499    .text               c_w.l(rt_memclr_w.o)
+    0x00000442   0x00000442   0x00000056   Code   RO         2501    .text               c_w.l(strncpy.o)
+    0x00000498   0x00000498   0x00000080   Code   RO         2503    .text               c_w.l(strcmpv7m.o)
+    0x00000518   0x00000518   0x00000006   Code   RO         2505    .text               c_w.l(heapauxi.o)
+    0x0000051e   0x0000051e   0x00000044   Code   RO         2510    .text               c_w.l(rt_memclr.o)
+    0x00000562   0x00000562   0x0000004a   Code   RO         2527    .text               c_w.l(sys_stackheap_outer.o)
+    0x000005ac   0x000005ac   0x00000012   Code   RO         2529    .text               c_w.l(exit.o)
+    0x000005be   0x000005be   0x00000002   PAD
+    0x000005c0   0x000005c0   0x00000008   Code   RO         2537    .text               c_w.l(libspace.o)
+    0x000005c8   0x000005c8   0x0000000c   Code   RO         2598    .text               c_w.l(sys_exit.o)
+    0x000005d4   0x000005d4   0x00000002   Code   RO         2609    .text               c_w.l(use_no_semi.o)
+    0x000005d6   0x000005d6   0x00000000   Code   RO         2611    .text               c_w.l(indicate_semi.o)
+    0x000005d6   0x000005d6   0x00000002   PAD
+    0x000005d8   0x000005d8   0x00000038   Code   RO            1    i.Beep_AlarmStart   main.o
+    0x00000610   0x00000610   0x00000008   Code   RO            2    i.Beep_AlarmStop    main.o
+    0x00000618   0x00000618   0x00000054   Code   RO            3    i.Beep_Init         main.o
+    0x0000066c   0x0000066c   0x0000001c   Code   RO            5    i.Beep_Off          main.o
+    0x00000688   0x00000688   0x0000001c   Code   RO            6    i.Beep_On           main.o
+    0x000006a4   0x000006a4   0x00000048   Code   RO            7    i.Beep_Start        main.o
+    0x000006ec   0x000006ec   0x00000034   Code   RO            8    i.Beep_Stop         main.o
+    0x00000720   0x00000720   0x0000007c   Code   RO            9    i.Beep_Task         main.o
+    0x0000079c   0x0000079c   0x00000008   Code   RO           10    i.Boot_Init         main.o
+    0x000007a4   0x000007a4   0x0000000c   Code   RO           11    i.Boot_IsDone       main.o
+    0x000007b0   0x000007b0   0x00000028   Code   RO           12    i.Boot_Reset        main.o
+    0x000007d8   0x000007d8   0x00000208   Code   RO           13    i.Boot_Run          main.o
+    0x000009e0   0x000009e0   0x00000028   Code   RO           14    i.Clock_AlarmStop   main.o
+    0x00000a08   0x00000a08   0x0000005c   Code   RO           15    i.Clock_CheckDate   main.o
+    0x00000a64   0x00000a64   0x0000002a   Code   RO           16    i.Clock_CheckTime   main.o
+    0x00000a8e   0x00000a8e   0x00000020   Code   RO           17    i.Clock_Display     main.o
+    0x00000aae   0x00000aae   0x00000002   PAD
+    0x00000ab0   0x00000ab0   0x00000018   Code   RO           18    i.Clock_DisplayToggle  main.o
+    0x00000ac8   0x00000ac8   0x00000120   Code   RO           19    i.Clock_FormatTime  main.o
+    0x00000be8   0x00000be8   0x00000030   Code   RO           20    i.Clock_GetMonthDays  main.o
+    0x00000c18   0x00000c18   0x0000006c   Code   RO           21    i.Clock_Init        main.o
+    0x00000c84   0x00000c84   0x0000003a   Code   RO           22    i.Clock_IsLeapYear  main.o
+    0x00000cbe   0x00000cbe   0x00000002   PAD
+    0x00000cc0   0x00000cc0   0x00000034   Code   RO           23    i.Clock_SetAlarm    main.o
+    0x00000cf4   0x00000cf4   0x00000024   Code   RO           24    i.Clock_SetDate     main.o
+    0x00000d18   0x00000d18   0x00000024   Code   RO           25    i.Clock_SetTime     main.o
+    0x00000d3c   0x00000d3c   0x00000050   Code   RO           26    i.Clock_Task        main.o
+    0x00000d8c   0x00000d8c   0x00000120   Code   RO           27    i.Clock_Tick1s      main.o
+    0x00000eac   0x00000eac   0x000000dc   Code   RO           28    i.Convert_Name2Num  main.o
+    0x00000f88   0x00000f88   0x0000015a   Code   RO           30    i.Display_CharToSeg  main.o
+    0x000010e2   0x000010e2   0x00000002   PAD
+    0x000010e4   0x000010e4   0x000000ac   Code   RO           31    i.Display_GetDpBitmap  main.o
+    0x00001190   0x00001190   0x000000cc   Code   RO           32    i.Display_GetStr    main.o
+    0x0000125c   0x0000125c   0x00000024   Code   RO           33    i.Display_Init      main.o
+    0x00001280   0x00001280   0x000001c0   Code   RO           34    i.Display_Refresh   main.o
+    0x00001440   0x00001440   0x00000020   Code   RO           35    i.Display_SetFormat  main.o
+    0x00001460   0x00001460   0x00000040   Code   RO           36    i.Display_SetOn     main.o
+    0x000014a0   0x000014a0   0x0000010c   Code   RO           38    i.Display_SetStr    main.o
+    0x000015ac   0x000015ac   0x0000001c   Code   RO           39    i.Display_ToggleFormat  main.o
+    0x000015c8   0x000015c8   0x000001a4   Code   RO           40    i.FSM_AddField      main.o
+    0x0000176c   0x0000176c   0x00000070   Code   RO           41    i.FSM_Enter         main.o
+    0x000017dc   0x000017dc   0x0000002c   Code   RO           42    i.FSM_ExitCancel    main.o
+    0x00001808   0x00001808   0x00000084   Code   RO           43    i.FSM_ExitSave      main.o
+    0x0000188c   0x0000188c   0x00000104   Code   RO           45    i.FSM_HandleKey     main.o
+    0x00001990   0x00001990   0x00000034   Code   RO           46    i.FSM_Init          main.o
+    0x000019c4   0x000019c4   0x00000014   Code   RO           47    i.FSM_IsEditing     main.o
+    0x000019d8   0x000019d8   0x00000028   Code   RO           48    i.FSM_Task          main.o
+    0x00001a00   0x00001a00   0x0000029c   Code   RO           49    i.FSM_UpdateDisplay  main.o
+    0x00001c9c   0x00001c9c   0x00000028   Code   RO         1002    i.GPIODirModeSet    driverlib.lib(gpio.o)
+    0x00001cc4   0x00001cc4   0x00000138   Code   RO         1014    i.GPIOPadConfigSet  driverlib.lib(gpio.o)
+    0x00001dfc   0x00001dfc   0x00000044   Code   RO         1015    i.GPIOPinConfigure  driverlib.lib(gpio.o)
+    0x00001e40   0x00001e40   0x00000006   Code   RO         1016    i.GPIOPinRead       driverlib.lib(gpio.o)
+    0x00001e46   0x00001e46   0x0000001c   Code   RO         1025    i.GPIOPinTypeGPIOInput  driverlib.lib(gpio.o)
+    0x00001e62   0x00001e62   0x0000001c   Code   RO         1026    i.GPIOPinTypeGPIOOutput  driverlib.lib(gpio.o)
+    0x00001e7e   0x00001e7e   0x0000001c   Code   RO         1029    i.GPIOPinTypeI2C    driverlib.lib(gpio.o)
+    0x00001e9a   0x00001e9a   0x0000001c   Code   RO         1030    i.GPIOPinTypeI2CSCL  driverlib.lib(gpio.o)
+    0x00001eb6   0x00001eb6   0x0000001c   Code   RO         1038    i.GPIOPinTypeUART   driverlib.lib(gpio.o)
+    0x00001ed2   0x00001ed2   0x00000006   Code   RO         1044    i.GPIOPinWrite      driverlib.lib(gpio.o)
+    0x00001ed8   0x00001ed8   0x0000008c   Code   RO           50    i.I2C0_ReadByte     main.o
+    0x00001f64   0x00001f64   0x0000007c   Code   RO           51    i.I2C0_WriteByte    main.o
+    0x00001fe0   0x00001fe0   0x0000000c   Code   RO         1339    i.I2CMasterBusy     driverlib.lib(i2c.o)
+    0x00001fec   0x00001fec   0x00000004   Code   RO         1340    i.I2CMasterControl  driverlib.lib(i2c.o)
+    0x00001ff0   0x00001ff0   0x00000004   Code   RO         1341    i.I2CMasterDataGet  driverlib.lib(i2c.o)
+    0x00001ff4   0x00001ff4   0x00000004   Code   RO         1342    i.I2CMasterDataPut  driverlib.lib(i2c.o)
+    0x00001ff8   0x00001ff8   0x0000000a   Code   RO         1344    i.I2CMasterEnable   driverlib.lib(i2c.o)
+    0x00002002   0x00002002   0x00000018   Code   RO         1345    i.I2CMasterErr      driverlib.lib(i2c.o)
+    0x0000201a   0x0000201a   0x00000002   PAD
+    0x0000201c   0x0000201c   0x00000054   Code   RO         1347    i.I2CMasterInitExpClk  driverlib.lib(i2c.o)
+    0x00002070   0x00002070   0x00000008   Code   RO         1357    i.I2CMasterSlaveAddrSet  driverlib.lib(i2c.o)
+    0x00002078   0x00002078   0x00000044   Code   RO           52    i.Init              main.o
+    0x000020bc   0x000020bc   0x00000064   Code   RO         1666    i.IntEnable         driverlib.lib(interrupt.o)
+    0x00002120   0x00002120   0x0000000e   Code   RO         1669    i.IntMasterEnable   driverlib.lib(interrupt.o)
+    0x0000212e   0x0000212e   0x00000002   PAD
+    0x00002130   0x00002130   0x00000028   Code   RO         1677    i.IntPrioritySet    driverlib.lib(interrupt.o)
+    0x00002158   0x00002158   0x00000060   Code   RO           53    i.Key_GetEvent      main.o
+    0x000021b8   0x000021b8   0x00000048   Code   RO           54    i.Key_GetVirtual    main.o
+    0x00002200   0x00002200   0x00000088   Code   RO           55    i.Key_Init          main.o
+    0x00002288   0x00002288   0x0000005c   Code   RO           56    i.Key_PushEvent     main.o
+    0x000022e4   0x000022e4   0x000000a0   Code   RO           57    i.Key_ReadRaw       main.o
+    0x00002384   0x00002384   0x00000108   Code   RO           58    i.Key_Scan          main.o
+    0x0000248c   0x0000248c   0x0000000c   Code   RO           59    i.LED_GetState      main.o
+    0x00002498   0x00002498   0x00000054   Code   RO           60    i.LED_Init          main.o
+    0x000024ec   0x000024ec   0x00000014   Code   RO           61    i.LED_SetAlarm      main.o
+    0x00002500   0x00002500   0x00000028   Code   RO           62    i.LED_SetDirect     main.o
+    0x00002528   0x00002528   0x0000000c   Code   RO           63    i.LED_SetEdit       main.o
+    0x00002534   0x00002534   0x00000014   Code   RO           64    i.LED_UartPulse     main.o
+    0x00002548   0x00002548   0x0000018c   Code   RO           65    i.LED_Update        main.o
+    0x000026d4   0x000026d4   0x00000094   Code   RO           66    i.Main_KeyName      main.o
+    0x00002768   0x00002768   0x00000028   Code   RO           67    i.NTP_GetSyncAgeHour  main.o
+    0x00002790   0x00002790   0x00000024   Code   RO           68    i.NTP_Init          main.o
+    0x000027b4   0x000027b4   0x00000024   Code   RO           69    i.NTP_SetSynced     main.o
+    0x000027d8   0x000027d8   0x00000028   Code   RO           71    i.NTP_ShowOver      main.o
+    0x00002800   0x00002800   0x0000009c   Code   RO           72    i.NTP_ShowState     main.o
+    0x0000289c   0x0000289c   0x00000024   Code   RO           73    i.NTP_StateToStr    main.o
+    0x000028c0   0x000028c0   0x00000030   Code   RO           74    i.NTP_Task          main.o
+    0x000028f0   0x000028f0   0x00000040   Code   RO           75    i.NTP_UpdateLed     main.o
+    0x00002930   0x00002930   0x00000080   Code   RO           76    i.Protocol_ApplyMode  main.o
+    0x000029b0   0x000029b0   0x00000020   Code   RO           77    i.Protocol_FindChar  main.o
+    0x000029d0   0x000029d0   0x00000108   Code   RO           78    i.Protocol_HandleGet  main.o
+    0x00002ad8   0x00002ad8   0x00000328   Code   RO           79    i.Protocol_HandleSet  main.o
+    0x00002e00   0x00002e00   0x00000014   Code   RO           80    i.Protocol_Init     main.o
+    0x00002e14   0x00002e14   0x0000000c   Code   RO           81    i.Protocol_IsNightMode  main.o
+    0x00002e20   0x00002e20   0x000001a4   Code   RO           82    i.Protocol_ParseLine  main.o
+    0x00002fc4   0x00002fc4   0x0000002c   Code   RO           83    i.Protocol_SecretlySendEventLed  main.o
+    0x00002ff0   0x00002ff0   0x00000040   Code   RO           84    i.Protocol_Send1Second  main.o
+    0x00003030   0x00003030   0x00000144   Code   RO           85    i.Protocol_SendAlarm  main.o
+    0x00003174   0x00003174   0x000001c0   Code   RO           86    i.Protocol_SendDate  main.o
+    0x00003334   0x00003334   0x0000001c   Code   RO           87    i.Protocol_SendError  main.o
+    0x00003350   0x00003350   0x00000034   Code   RO           88    i.Protocol_SendEventAlarm  main.o
+    0x00003384   0x00003384   0x00000038   Code   RO           89    i.Protocol_SendEventDisp  main.o
+    0x000033bc   0x000033bc   0x00000020   Code   RO           90    i.Protocol_SendEventKey  main.o
+    0x000033dc   0x000033dc   0x0000002c   Code   RO           91    i.Protocol_SendEventLed  main.o
+    0x00003408   0x00003408   0x00000010   Code   RO           92    i.Protocol_SendOK   main.o
+    0x00003418   0x00003418   0x00000090   Code   RO           93    i.Protocol_SendPong  main.o
+    0x000034a8   0x000034a8   0x00000140   Code   RO           94    i.Protocol_SendTime  main.o
+    0x000035e8   0x000035e8   0x00000290   Code   RO           95    i.Protocol_SetAlarm  main.o
+    0x00003878   0x00003878   0x000001b8   Code   RO           96    i.Protocol_SetDate  main.o
+    0x00003a30   0x00003a30   0x00000064   Code   RO           97    i.Protocol_SetKey   main.o
+    0x00003a94   0x00003a94   0x00000034   Code   RO           98    i.Protocol_SetModeNight  main.o
+    0x00003ac8   0x00003ac8   0x00000234   Code   RO           99    i.Protocol_SetTime  main.o
+    0x00003cfc   0x00003cfc   0x00000018   Code   RO          100    i.Protocol_Task     main.o
+    0x00003d14   0x00003d14   0x000000a4   Code   RO          101    i.S800_I2C0_Init    main.o
+    0x00003db8   0x00003db8   0x00000064   Code   RO          102    i.Scroll_Init       main.o
+    0x00003e1c   0x00003e1c   0x0000000c   Code   RO          103    i.Scroll_IsActive   main.o
+    0x00003e28   0x00003e28   0x00000114   Code   RO          104    i.Scroll_Set        main.o
+    0x00003f3c   0x00003f3c   0x00000010   Code   RO          105    i.Scroll_SetSpeed   main.o
+    0x00003f4c   0x00003f4c   0x0000001c   Code   RO          106    i.Scroll_Stop       main.o
+    0x00003f68   0x00003f68   0x000000c4   Code   RO          107    i.Scroll_Tick       main.o
+    0x0000402c   0x0000402c   0x00000034   Code   RO          108    i.Scroll_ToggleSpeed  main.o
+    0x00004060   0x00004060   0x00000084   Code   RO          109    i.Scroll_UpdateWindow  main.o
+    0x000040e4   0x000040e4   0x00000098   Code   RO          110    i.Serial_FinishLine  main.o
+    0x0000417c   0x0000417c   0x00000044   Code   RO          111    i.Serial_GetLine    main.o
+    0x000041c0   0x000041c0   0x000000bc   Code   RO          112    i.Serial_Init       main.o
+    0x0000427c   0x0000427c   0x00000060   Code   RO          113    i.Serial_RxIsrHandler  main.o
+    0x000042dc   0x000042dc   0x00000014   Code   RO          114    i.Serial_SecretlySendChar  main.o
+    0x000042f0   0x000042f0   0x00000018   Code   RO          115    i.Serial_SecretlySendLine  main.o
+    0x00004308   0x00004308   0x0000001c   Code   RO          116    i.Serial_SecretlySendString  main.o
+    0x00004324   0x00004324   0x00000018   Code   RO          117    i.Serial_SendChar   main.o
+    0x0000433c   0x0000433c   0x00000018   Code   RO          118    i.Serial_SendLine   main.o
+    0x00004354   0x00004354   0x0000001c   Code   RO          119    i.Serial_SendString  main.o
+    0x00004370   0x00004370   0x000000e4   Code   RO          120    i.Serial_Task       main.o
+    0x00004454   0x00004454   0x000002e4   Code   RO         1783    i.SysCtlClockFreqSet  driverlib.lib(sysctl.o)
+    0x00004738   0x00004738   0x00000028   Code   RO         1815    i.SysCtlPeripheralEnable  driverlib.lib(sysctl.o)
+    0x00004760   0x00004760   0x0000002c   Code   RO         1819    i.SysCtlPeripheralReady  driverlib.lib(sysctl.o)
+    0x0000478c   0x0000478c   0x0000000e   Code   RO         2130    i.SysTickEnable     driverlib.lib(systick.o)
+    0x0000479a   0x0000479a   0x0000000e   Code   RO         2132    i.SysTickIntEnable  driverlib.lib(systick.o)
+    0x000047a8   0x000047a8   0x0000000a   Code   RO         2136    i.SysTickPeriodSet  driverlib.lib(systick.o)
+    0x000047b2   0x000047b2   0x00000002   PAD
+    0x000047b4   0x000047b4   0x000000b0   Code   RO          121    i.SysTick_Handler   main.o
+    0x00004864   0x00004864   0x00000020   Code   RO          946    i.SystemInit        system_tm4c129.o
+    0x00004884   0x00004884   0x00000060   Code   RO          123    i.Tick_Init         main.o
+    0x000048e4   0x000048e4   0x0000001c   Code   RO          124    i.Tick_TimedOut     main.o
+    0x00004900   0x00004900   0x0000003c   Code   RO          125    i.UART0_Handler     main.o
+    0x0000493c   0x0000493c   0x00000010   Code   RO         2199    i.UARTCharGetNonBlocking  driverlib.lib(uart.o)
+    0x0000494c   0x0000494c   0x0000000c   Code   RO         2200    i.UARTCharPut       driverlib.lib(uart.o)
+    0x00004958   0x00004958   0x0000000a   Code   RO         2202    i.UARTCharsAvail    driverlib.lib(uart.o)
+    0x00004962   0x00004962   0x0000006e   Code   RO         2206    i.UARTConfigSetExpClk  driverlib.lib(uart.o)
+    0x000049d0   0x000049d0   0x00000014   Code   RO         2211    i.UARTEnable        driverlib.lib(uart.o)
+    0x000049e4   0x000049e4   0x0000000a   Code   RO         2214    i.UARTFIFOEnable    driverlib.lib(uart.o)
+    0x000049ee   0x000049ee   0x00000004   Code   RO         2219    i.UARTIntClear      driverlib.lib(uart.o)
+    0x000049f2   0x000049f2   0x00000008   Code   RO         2221    i.UARTIntEnable     driverlib.lib(uart.o)
+    0x000049fa   0x000049fa   0x0000000a   Code   RO         2223    i.UARTIntStatus     driverlib.lib(uart.o)
+    0x00004a04   0x00004a04   0x00000024   Code   RO          126    i.Utils_ByteToHex   main.o
+    0x00004a28   0x00004a28   0x0000005a   Code   RO          127    i.Utils_HexToByte   main.o
+    0x00004a82   0x00004a82   0x00000012   Code   RO          128    i.Utils_IsDigit     main.o
+    0x00004a94   0x00004a94   0x00000012   Code   RO          129    i.Utils_IsSpace     main.o
+    0x00004aa6   0x00004aa6   0x00000060   Code   RO          130    i.Utils_NextToken   main.o
+    0x00004b06   0x00004b06   0x0000005c   Code   RO          131    i.Utils_NormalizeCmd  main.o
+    0x00004b62   0x00004b62   0x0000004a   Code   RO          132    i.Utils_StrCaseEq   main.o
+    0x00004bac   0x00004bac   0x0000003a   Code   RO          133    i.Utils_StrStartsWithCase  main.o
+    0x00004be6   0x00004be6   0x00000048   Code   RO          134    i.Utils_StrToInt    main.o
+    0x00004c2e   0x00004c2e   0x0000002c   Code   RO          135    i.Utils_StrToUint   main.o
+    0x00004c5a   0x00004c5a   0x00000016   Code   RO          136    i.Utils_ToUpper     main.o
+    0x00004c70   0x00004c70   0x00000060   Code   RO          137    i.Utils_Trim        main.o
+    0x00004cd0   0x00004cd0   0x0000004c   Code   RO          138    i.Weather_CodeToStr  main.o
+    0x00004d1c   0x00004d1c   0x0000000c   Code   RO          139    i.Weather_GetCode   main.o
+    0x00004d28   0x00004d28   0x0000000c   Code   RO          140    i.Weather_GetTemp   main.o
+    0x00004d34   0x00004d34   0x0000000c   Code   RO          141    i.Weather_HasData   main.o
+    0x00004d40   0x00004d40   0x0000003c   Code   RO          142    i.Weather_Init      main.o
+    0x00004d7c   0x00004d7c   0x00000074   Code   RO          143    i.Weather_ParseCode  main.o
+    0x00004df0   0x00004df0   0x00000048   Code   RO          144    i.Weather_Set       main.o
+    0x00004e38   0x00004e38   0x00000120   Code   RO          145    i.Weather_Show      main.o
+    0x00004f58   0x00004f58   0x00000038   Code   RO          146    i.Weather_ShowOver  main.o
+    0x00004f90   0x00004f90   0x00000014   Code   RO          147    i.Weather_Task      main.o
+    0x00004fa4   0x00004fa4   0x00000084   Code   RO          148    i.Weather_UpdateLed  main.o
+    0x00005028   0x00005028   0x00000294   Code   RO          149    i.main              main.o
+    0x000052bc   0x000052bc   0x0000000a   Code   RO         2596    x$fpl$fpinit        fz_wm.l(fpinit.o)
+    0x000052c6   0x000052c6   0x00000025   Data   RO          151    .constdata          main.o
+    0x000052eb   0x000052eb   0x00000001   PAD
+    0x000052ec   0x000052ec   0x00000228   Data   RO         1046    .constdata          driverlib.lib(gpio.o)
+    0x00005514   0x00005514   0x0000010c   Data   RO         1682    .constdata          driverlib.lib(interrupt.o)
+    0x00005620   0x00005620   0x00000254   Data   RO         1837    .constdata          driverlib.lib(sysctl.o)
+    0x00005874   0x00005874   0x00000020   Data   RO         2664    Region$$Table       anon$$obj.o
+
+
+    Execution Region RW_IRAM1 (Exec base: 0x20000000, Load base: 0x00005894, Size: 0x00000558, Max: 0x00040000, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x20000000   0x00005894   0x000000c9   Data   RW          152    .data               main.o
+    0x200000c9   0x0000595d   0x00000003   PAD
+    0x200000cc   0x00005960   0x00000004   Data   RW          947    .data               system_tm4c129.o
+    0x200000d0        -       0x00000225   Zero   RW          150    .bss                main.o
+    0x200002f5   0x00005964   0x00000003   PAD
+    0x200002f8        -       0x00000060   Zero   RW         2538    .bss                c_w.l(libspace.o)
+    0x20000358        -       0x00000000   Zero   RW          935    HEAP                startup_tm4c129.o
+    0x20000358        -       0x00000200   Zero   RW          934    STACK               startup_tm4c129.o
+
+
+==============================================================================
+
+Image component sizes
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
+
+     17702       2804         37        201        549      97033   main.o
+       300         22        512          0        512       6068   startup_tm4c129.o
+        32         12          0          4          0        779   system_tm4c129.o
+
+    ----------------------------------------------------------------------
+     18040       2838        582        208       1064     103880   Object Totals
+         0          0         32          0          0          0   (incl. Generated)
+         6          0          1          3          3          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Member Name
+
+         8          0          0          0          0         68   __main.o
+         0          0          0          0          0          0   __rtentry.o
+        12          0          0          0          0          0   __rtentry2.o
+         6          0          0          0          0          0   __rtentry4.o
+        52          8          0          0          0          0   __scatter.o
+        26          0          0          0          0          0   __scatter_copy.o
+        28          0          0          0          0          0   __scatter_zi.o
+        18          0          0          0          0         80   exit.o
+         6          0          0          0          0        152   heapauxi.o
+         0          0          0          0          0          0   indicate_semi.o
+         2          0          0          0          0          0   libinit.o
+         6          0          0          0          0          0   libinit2.o
+         2          0          0          0          0          0   libshutdown.o
+         2          0          0          0          0          0   libshutdown2.o
+         8          4          0          0         96         68   libspace.o
+        68          0          0          0          0         68   rt_memclr.o
+        78          0          0          0          0         80   rt_memclr_w.o
+         2          0          0          0          0          0   rtexit.o
+        10          0          0          0          0          0   rtexit2.o
+       128          0          0          0          0         68   strcmpv7m.o
+        86          0          0          0          0         76   strncpy.o
+        12          4          0          0          0         68   sys_exit.o
+        74          0          0          0          0         80   sys_stackheap_outer.o
+         2          0          0          0          0         68   use_no_semi.o
+        38          0          0          0          0        572   cpu.o
+       572          8        552          0          0       9794   gpio.o
+       150         12          0          0          0       4943   i2c.o
+       154         12        268          0          0       2571   interrupt.o
+       824         48        596          0          0       4490   sysctl.o
+        38          0          0          0          0       1410   systick.o
+       200          0          0          0          0       5467   uart.o
+        10          0          0          0          0        116   fpinit.o
+
+    ----------------------------------------------------------------------
+      2638         96       1416          0         96      30239   Library Totals
+        16          0          0          0          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Name
+
+       636         16          0          0         96        876   c_w.l
+      1976         80       1416          0          0      29247   driverlib.lib
+        10          0          0          0          0        116   fz_wm.l
+
+    ----------------------------------------------------------------------
+      2638         96       1416          0         96      30239   Library Totals
+
+    ----------------------------------------------------------------------
+
+==============================================================================
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
+
+     20678       2934       1998        208       1160     116755   Grand Totals
+     20678       2934       1998        208       1160     116755   ELF Image Totals
+     20678       2934       1998        208          0          0   ROM Totals
+
+==============================================================================
+
+    Total RO  Size (Code + RO Data)                22676 (  22.14kB)
+    Total RW  Size (RW Data + ZI Data)              1368 (   1.34kB)
+    Total ROM Size (Code + RO Data + RW Data)      22884 (  22.35kB)
+
+==============================================================================
+

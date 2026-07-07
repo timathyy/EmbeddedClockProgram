@@ -1,0 +1,12 @@
+// 文件名：settings.json
+{
+    "multiCommand.commands": [
+        {
+            "command": "multiCommand.keilBuildDownload",
+            "sequence": [
+                "project.build",
+                "project.download"
+            ]
+        }
+    ]
+}

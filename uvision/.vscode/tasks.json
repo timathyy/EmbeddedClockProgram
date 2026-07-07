@@ -1,0 +1,61 @@
+// 文件名：.vscode/tasks.json
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "keil_assistant_build",
+            "type": "process",
+            "command": "C:\\Users\\ASUS\\.vscode\\extensions\\cl.keil-assistant-1.7.0\\bin\\Uv4Caller.exe",
+            "args": [
+                "-o",
+                "${workspaceFolder}\\.vscode\\uv4.log",
+                "--uv4Path",
+                "C:\\ProgramData\\KEIL\\UV4\\UV4.exe",
+                "--prjPath",
+                "${workspaceFolder}\\exp1.uvprojx",
+                "--targetName",
+                "Target 1",
+                "-c",
+                "${uv4Path} -b ${prjPath} -j0 -t ${targetName}"
+            ],
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        },
+        {
+            "label": "keil_assistant_download",
+            "type": "process",
+            "command": "C:\\Users\\ASUS\\.vscode\\extensions\\cl.keil-assistant-1.7.0\\bin\\Uv4Caller.exe",
+            "args": [
+                "-o",
+                "${workspaceFolder}\\.vscode\\uv4.log",
+                "--uv4Path",
+                "C:\\ProgramData\\KEIL\\UV4\\UV4.exe",
+                "--prjPath",
+                "${workspaceFolder}\\exp1.uvprojx",
+                "--targetName",
+                "Target 1",
+                "-c",
+                "${uv4Path} -f ${prjPath} -j0 -t ${targetName}"
+            ],
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        },
+        {
+            "label": "build_and_download",
+            "dependsOrder": "sequence",
+            "dependsOn": [
+                "keil_assistant_build",
+                "keil_assistant_download"
+            ],
+            "problemMatcher": []
+        }
+    ]
+}

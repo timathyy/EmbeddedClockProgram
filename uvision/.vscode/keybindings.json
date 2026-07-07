@@ -1,0 +1,7 @@
+// 文件名：keybindings.json
+[
+    {
+        "key": "alt+b",
+        "command": "multiCommand.keilBuildDownload"
+    }
+]

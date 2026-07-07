@@ -1,0 +1,13 @@
+// 文件名：.vscode/launch.json
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Build + Download to S800",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "cmd /c exit 0",
+            "preLaunchTask": "build_and_download"
+        }
+    ]
+}

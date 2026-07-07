@@ -1,0 +1,90 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ÂµVision V5.27.0.0
+Copyright (C) 2018 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: Timathy Tu, SJTU, LIC=VGXG8-3RKGD-74RS0-BQYD6-CELB7-Y8HR9
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.27.0.0
+Toolchain Path:  C:\ProgramData\KEIL\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 6 (build 750)
+Assembler:       Armasm.exe V5.06 update 6 (build 750)
+Linker/Locator:  ArmLink.exe V5.06 update 6 (build 750)
+Library Manager: ArmAr.exe V5.06 update 6 (build 750)
+Hex Converter:   FromElf.exe V5.06 update 6 (build 750)
+CPU DLL:         SARMCM3.DLL V5.27.0.0
+Dialog DLL:      DCM.DLL V1.17.2.0
+Target DLL:      lmidk-agdi.dll V???
+Dialog DLL:      TCM.DLL V1.36.1.0
+ 
+<h2>Project:</h2>
+C:\Users\ASUS\SchoolWork\EmbeddedSystemCourse2026\Design\uvision\exp1.uvprojx
+Project File Date:  06/16/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 6 (build 750)', folder: 'C:\ProgramData\KEIL\ARM\ARMCC\Bin'
+*** Note: Rebuilding project, since 'Options->Output->Create Batch File' is selected.
+Rebuild target 'Target 1'
+compiling main.c...
+main.c(2474): warning:  #177-D: variable "yy"  was declared but never referenced
+          uint8_t yy = 0;                          // ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+main.c(2517): warning:  #188-D: enumerated type mixed with another type
+      display_mode = 1 - display_mode; // ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+main.c(2530): warning:  #177-D: variable "dp"  was declared but never referenced
+      uint8_t dp = 0;                          // ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+main.c(2531): warning:  #177-D: variable "out_pos"  was declared but never referenced
+      uint8_t out_pos = 0;                     // ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+main.c(4126): warning:  #188-D: enumerated type mixed with another type
+      return 0;                               // ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½0
+main.c(4175): warning:  #177-D: variable "ctx_raw"  was declared but never referenced
+      char *ctx_raw = 0;                         // ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+main.c(4390): warning:  #177-D: variable "ctx_raw"  was declared but never referenced
+      char *ctx_raw = 0;                       // ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+main.c(4605): warning:  #550-D: variable "text"  was set but never used
+      char text[20] = {0};                     // ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+main.c(257): warning:  #550-D: variable "weather_showing"  was set but never used
+  static uint8_t weather_showing = 0;         // ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+main.c(262): warning:  #550-D: variable "ntp_showing"  was set but never used
+  static uint8_t ntp_showing = 0;             // ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+main.c: 10 warnings, 0 errors
+assembling startup_TM4C129.s...
+compiling system_TM4C129.c...
+linking...
+Program Size: Code=20678 RO-data=1998 RW-data=208 ZI-data=1160  
+FromELF: creating hex file...
+".\Objects\exp1.axf" - 0 Error(s), 10 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.4.0.pack
+                ARM.CMSIS.5.4.0
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.1.2
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.TM4C_DFP.1.1.0.pack
+                Keil.TM4C_DFP.1.1.0
+                Texas Instruments Tiva C Series Device Support and Examples
+   * Component: Startup Version: 1.0.0
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_Target_1
+  C:\ProgramData\KEIL\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include
+  C:\ProgramData\KEIL\ARM\PACK\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C129
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.1.2
+
+   * Component: Keil::Device:Startup:1.0.0
+      Include file:  Device\Include\TM4C129\TM4C129.h
+      Source file:   Device\Source\ARM\startup_TM4C129.s
+      Source file:   Device\Source\system_TM4C129.c
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>

@@ -1,0 +1,6 @@
+--cpu Cortex-M4.fp -g --apcs=interwork 
+-I.\RTE\_Target_1
+-IC:\ProgramData\KEIL\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include
+-IC:\ProgramData\KEIL\ARM\PACK\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C129
+--pd "__UVISION_VERSION SETA 527" --pd "_RTE_ SETA 1" --pd "TM4C1294NCPDT SETA 1"
+--list .\listings\startup_tm4c129.lst --xref -o .\objects\startup_tm4c129.o --depend .\objects\startup_tm4c129.d "RTE\Device\TM4C1294NCPDT\startup_TM4C129.s"

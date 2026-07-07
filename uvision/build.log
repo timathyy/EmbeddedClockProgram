@@ -1,0 +1,210 @@
+*** Using Compiler 'V5.06 update 6 (build 750)', folder: 'C:\ProgramData\KEIL\ARM\ARMCC\Bin'
+*** Note: Rebuilding project, since 'Options->Output->Create Batch File' is selected.
+Rebuild target 'Target 1'
+compiling main.c...
+tick.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+display.h(53): warning:  #1-D: last line of file ends without a newline
+  #endif
+led.h(24): warning:  #1-D: last line of file ends without a newline
+  #endif
+key.h(47): warning:  #1-D: last line of file ends without a newline
+  #endif
+serial.h(32): warning:  #1-D: last line of file ends without a newline
+  #endif
+clock.h(47): warning:  #1-D: last line of file ends without a newline
+  #endif
+scroll.h(25): warning:  #1-D: last line of file ends without a newline
+  #endif
+beep.h(24): warning:  #1-D: last line of file ends without a newline
+  #endif
+fsm_edit.h(28): warning:  #1-D: last line of file ends without a newline
+  #endif
+boot.h(12): warning:  #1-D: last line of file ends without a newline
+  #endif
+protocol.h(18): warning:  #1-D: last line of file ends without a newline
+  #endif
+weather.h(28): warning:  #1-D: last line of file ends without a newline
+  #endif
+ntp.h(24): warning:  #1-D: last line of file ends without a newline
+  #endif
+utils.h(21): warning:  #1-D: last line of file ends without a newline
+  #endif
+main.c(244): warning:  #1-D: last line of file ends without a newline
+  }
+main.c: 15 warnings, 0 errors
+compiling tick.c...
+tick.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+tick.c(80): warning:  #1-D: last line of file ends without a newline
+  }
+tick.c: 2 warnings, 0 errors
+compiling display.c...
+display.h(53): warning:  #1-D: last line of file ends without a newline
+  #endif
+tick.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+display.c(372): warning:  #1-D: last line of file ends without a newline
+  }
+display.c: 3 warnings, 0 errors
+compiling led.c...
+led.h(24): warning:  #1-D: last line of file ends without a newline
+  #endif
+display.h(53): warning:  #1-D: last line of file ends without a newline
+  #endif
+tick.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+boot.h(12): warning:  #1-D: last line of file ends without a newline
+  #endif
+serial.h(32): warning:  #1-D: last line of file ends without a newline
+  #endif
+led.c(145): warning:  #1-D: last line of file ends without a newline
+  }
+led.c: 6 warnings, 0 errors
+compiling key.c...
+key.h(47): warning:  #1-D: last line of file ends without a newline
+  #endif
+display.h(53): warning:  #1-D: last line of file ends without a newline
+  #endif
+tick.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+key.c(225): warning:  #1-D: last line of file ends without a newline
+  }
+key.c: 4 warnings, 0 errors
+compiling serial.c...
+serial.h(32): warning:  #1-D: last line of file ends without a newline
+  #endif
+led.h(24): warning:  #1-D: last line of file ends without a newline
+  #endif
+serial.c(298): warning:  #1-D: last line of file ends without a newline
+  }
+serial.c: 3 warnings, 0 errors
+compiling clock.c...
+clock.h(47): warning:  #1-D: last line of file ends without a newline
+  #endif
+tick.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+led.h(24): warning:  #1-D: last line of file ends without a newline
+  #endif
+clock.c(354): warning:  #1-D: last line of file ends without a newline
+  }
+clock.c: 4 warnings, 0 errors
+compiling scroll.c...
+scroll.h(25): warning:  #1-D: last line of file ends without a newline
+  #endif
+display.h(53): warning:  #1-D: last line of file ends without a newline
+  #endif
+tick.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+scroll.c(233): warning:  #1-D: last line of file ends without a newline
+  }
+scroll.c: 4 warnings, 0 errors
+compiling fsm_edit.c...
+clock.h(47): warning:  #1-D: last line of file ends without a newline
+  #endif
+key.h(47): warning:  #1-D: last line of file ends without a newline
+  #endif
+fsm_edit.h(28): warning:  #1-D: last line of file ends without a newline
+  #endif
+display.h(53): warning:  #1-D: last line of file ends without a newline
+  #endif
+led.h(24): warning:  #1-D: last line of file ends without a newline
+  #endif
+tick.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+fsm_edit.c(395): warning:  #1-D: last line of file ends without a newline
+  }
+fsm_edit.c: 7 warnings, 0 errors
+compiling protocol.c...
+protocol.h(18): warning:  #1-D: last line of file ends without a newline
+  #endif
+serial.h(32): warning:  #1-D: last line of file ends without a newline
+  #endif
+clock.h(47): warning:  #1-D: last line of file ends without a newline
+  #endif
+display.h(53): warning:  #1-D: last line of file ends without a newline
+  #endif
+led.h(24): warning:  #1-D: last line of file ends without a newline
+  #endif
+scroll.h(25): warning:  #1-D: last line of file ends without a newline
+  #endif
+beep.h(24): warning:  #1-D: last line of file ends without a newline
+  #endif
+key.h(47): warning:  #1-D: last line of file ends without a newline
+  #endif
+weather.h(28): warning:  #1-D: last line of file ends without a newline
+  #endif
+ntp.h(24): warning:  #1-D: last line of file ends without a newline
+  #endif
+tick.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+utils.h(21): warning:  #1-D: last line of file ends without a newline
+  #endif
+protocol.c(736): warning:  #1-D: last line of file ends without a newline
+  }
+protocol.c(700): warning:  #550-D: variable "text"  was set but never used
+      char text[20] = {0};                     // ����������
+protocol.c(15): warning:  #550-D: variable "protocol_mode_night"  was set but never used
+  static uint8_t protocol_mode_night = 0;     // ������������0�������1�����
+protocol.c: 15 warnings, 0 errors
+compiling beep.c...
+beep.h(24): warning:  #1-D: last line of file ends without a newline
+  #endif
+tick.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+beep.c(171): warning:  #1-D: last line of file ends without a newline
+  }
+beep.c: 3 warnings, 0 errors
+compiling weather.c...
+weather.h(28): warning:  #1-D: last line of file ends without a newline
+  #endif
+display.h(53): warning:  #1-D: last line of file ends without a newline
+  #endif
+led.h(24): warning:  #1-D: last line of file ends without a newline
+  #endif
+tick.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+utils.h(21): warning:  #1-D: last line of file ends without a newline
+  #endif
+weather.c(254): warning:  #1-D: last line of file ends without a newline
+  }
+weather.c(10): warning:  #550-D: variable "weather_update_tick"  was set but never used
+  static uint32_t weather_update_tick = 0;    // ���������������
+weather.c: 7 warnings, 0 errors
+compiling ntp.c...
+ntp.h(24): warning:  #1-D: last line of file ends without a newline
+  #endif
+display.h(53): warning:  #1-D: last line of file ends without a newline
+  #endif
+led.h(24): warning:  #1-D: last line of file ends without a newline
+  #endif
+tick.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+ntp.c(156): warning:  #1-D: last line of file ends without a newline
+  }
+ntp.c: 5 warnings, 0 errors
+compiling utils.c...
+utils.h(21): warning:  #1-D: last line of file ends without a newline
+  #endif
+utils.c(349): warning:  #1-D: last line of file ends without a newline
+  }
+utils.c: 2 warnings, 0 errors
+compiling boot.c...
+boot.h(12): warning:  #1-D: last line of file ends without a newline
+  #endif
+display.h(53): warning:  #1-D: last line of file ends without a newline
+  #endif
+led.h(24): warning:  #1-D: last line of file ends without a newline
+  #endif
+tick.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+boot.c(198): warning:  #1-D: last line of file ends without a newline
+  }
+boot.c: 5 warnings, 0 errors
+assembling startup_TM4C129.s...
+compiling system_TM4C129.c...
+linking...
+Program Size: Code=15530 RO-data=1982 RW-data=212 ZI-data=1100  
+FromELF: creating hex file...
+".\Objects\exp1.axf" - 0 Error(s), 85 Warning(s).
+Build Time Elapsed:  00:00:04

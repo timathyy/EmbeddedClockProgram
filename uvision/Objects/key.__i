@@ -1,0 +1,6 @@
+--c99 --gnu -c --cpu Cortex-M4.fp -g -O0 --apcs=interwork --split_sections -I .\inc -I .\driverlib
+-I.\RTE\_Target_1
+-IC:\ProgramData\KEIL\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include
+-IC:\ProgramData\KEIL\ARM\PACK\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C129
+-D__UVISION_VERSION="527" -D_RTE_ -DTM4C1294NCPDT -DPART_TM4C1294NCPDT
+-o .\objects\key.o --omf_browse .\objects\key.crf --depend .\objects\key.d "key.c"
